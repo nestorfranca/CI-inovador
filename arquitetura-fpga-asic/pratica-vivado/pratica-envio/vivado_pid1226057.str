@@ -1,0 +1,500 @@
+/*
+
+AMD Vivado v2026.1 (64-bit) [Major: 2026, Minor: 1]
+SW Build: 6511674 on Tue Jun 16 11:01:26 MDT 2026
+IP Build: 6504888 on Tue Jun 09 09:05:25 MDT 2026
+IP Build: 6504888 on Tue Jun 09 09:05:25 MDT 2026
+
+Process ID (PID): 1226057
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Tue Nov 10 16:43:59 GMT-03:00 2026
+Time zone: 	Brasilia Standard Time (America/Recife)
+
+OS: Rocky Linux release 8.10 (Green Obsidian)
+OS Version: 4.18.0-553.183.1.el8_10.x86_64
+OS Architecture: amd64
+Available processors (cores): 20
+LSB Release Description: Rocky Linux release 8.10 (Green Obsidian)
+
+Display: 0
+Screen size: 1920x1080
+Local screen bounds: x = 0, y = 0, width = 1920, height = 1054
+Screen resolution (DPI): 100
+Available screens: 2
+Default font: family=Open Sans,name=Open Sans,style=plain,size=13
+Scale size: 13
+OS font scaling: 100%
+Anti-Alias Enabled: true
+
+Java version: 	24.0.2 64-bit
+
+Java home: 	/Tools/vivado/2026.1/tps/lnx64/jre24.0.2_12
+Java executable: 	/Tools/vivado/2026.1/tps/lnx64/jre24.0.2_12/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --sun-misc-unsafe-memory-access=allow, --enable-native-access=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	aluno
+User home directory: /home/aluno
+User working directory: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /Tools/vivado/2026.1
+HDI_APPROOT: /Tools/vivado/2026.1/Vivado
+RDI_DATADIR: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/:/Tools/vivado/2026.1/data
+RDI_BINDIR: /Tools/vivado/2026.1/Vivado/bin
+
+Vivado preferences file: /home/aluno/.Xilinx/Vivado/2026.1/newvivado.xml
+Vivado preferences directory: /home/aluno/.Xilinx/Vivado/2026.1/
+Vivado layouts directory: /home/aluno/.Xilinx/Vivado/2026.1/data/layouts
+PlanAhead jar file: 	/Tools/vivado/2026.1/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.log
+Vivado journal file: 	/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-1226057-lad-09
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+RDI_APPROOT: /Tools/vivado/2026.1/Vivado
+RDI_BASEROOT: /Tools/vivado/2026.1
+RDI_BINROOT: /Tools/vivado/2026.1/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/Tools/vivado/2026.1/data
+RDI_INSTALLROOT: /Tools/vivado
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 24.0.2_12
+RDI_LIBDIR: /Tools/vivado/2026.1/Vivado/lib/lnx64.o/Rhel/8:/Tools/vivado/2026.1/Vivado/lib/lnx64.o/Rhel:/Tools/vivado/2026.1/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /Tools/vivado/2026.1/Vitis/bin:/Tools/vivado/2026.1/Vivado/ids_lite/ISE/bin/lin64
+RDI_PROG: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio:lad-09_1794339829_1225926
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /Tools/vivado/2026.1/Vivado/tps/lnx64
+RDI_USE_JDK24: True
+SHELL: /bin/bash
+XILINX: /Tools/vivado/2026.1/Vivado/ids_lite/ISE
+XILINX_DSP: /Tools/vivado/2026.1/Vivado/ids_lite/ISE
+XILINX_HLS: /Tools/vivado/2026.1/Vitis
+XILINX_PLANAHEAD: /Tools/vivado/2026.1/Vivado
+XILINX_SDK: /Tools/vivado/2026.1/Vitis
+XILINX_VITIS: /Tools/vivado/2026.1/Vitis
+XILINX_VIVADO: /Tools/vivado/2026.1/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 1,923 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027. 
+// Tcl Message: start_gui 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,923 MB. GUI used memory: 62 MB. Current time: 11/10/26, 4:44:01 PM GMT-03:00
+selectButton(PAResourceTtoZ.UpgradedSyntheticaGettingStartedView_CREATE_NEW_PROJECT, "New Project"); // a (PAResourceTtoZ.UpgradedSyntheticaGettingStartedView_CREATE_NEW_PROJECT)
+// Run Command: PAResourceCommand.PACommandNames_NEW_PROJECT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,922 MB. GUI used memory: 71 MB. Current time: 11/10/26, 4:44:33 PM GMT-03:00
+// Elapsed time: 21 seconds
+setText(PAResourceOtoP.ProjectNameChooser_PROJECT_NAME, "ula"); // ad (PAResourceOtoP.ProjectNameChooser_PROJECT_NAME)
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", false); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): FALSE
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", true); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): TRUE
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", false); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): FALSE
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", true); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): TRUE
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+// [GUI Memory]: 115 MB (+117675kb) [00:01:07]
+// [Engine Memory]: 1,928 MB (+1870055kb) [00:01:07]
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,943 MB. GUI used memory: 73 MB. Current time: 11/10/26, 4:45:01 PM GMT-03:00
+selectButton("BACK", "Back", "New Project"); // JButton (BACK)
+setText("PAResourceEtoH.FPGAChooser_FPGA_TABLE_SEARCH_FIELD", "xc7a100tcsg324-1"); // OverlayTextField (PAResourceEtoH.FPGAChooser_FPGA_TABLE_SEARCH_FIELD)
+selectTable(PAResourceEtoH.FPGAChooser_FPGA_TABLE, "xc7a100tcsg324-1 ; 324 ; 210 ; 63400 ; 126800 ; 135 ; 0 ; 240 ; 32 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 1 ; 6 ;  ;  ;  ;  ; 0 ;  ;  ;  ;  ;  ;  ; 0.95 ; 0.95 ; 1.05", 0, "xc7a100tcsg324-1", 0); // e (PAResourceEtoH.FPGAChooser_FPGA_TABLE)
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,944 MB. GUI used memory: 73 MB. Current time: 11/10/26, 4:45:13 PM GMT-03:00
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_ADD
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// [Engine Memory]: 2,026 MB (+1858kb) [00:01:24]
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: create_project ula /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula -part xc7a100tcsg324-1 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/Tools/vivado/2026.1/data/ip'. 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+selectButton("FINISH", "Finish", "New Project"); // JButton (FINISH)
+// 'g' command handler elapsed time: 55 seconds
+dismissDialog("Create Project"); // bk (Create Project Progress)
+dismissDialog("New Project"); // f (dialog0)
+// [GUI Memory]: 140 MB (+20625kb) [00:01:25]
+// TclEventType: DG_GRAPH_GENERATED
+// [GUI Memory]: 157 MB (+10294kb) [00:01:28]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,082 MB. GUI used memory: 78 MB. Current time: 11/10/26, 4:45:53 PM GMT-03:00
+// Elapsed time: 58 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Project Manager, Add Sources]", 2, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectButton("NEXT", "Next", "Add Sources"); // JButton (NEXT)
+selectButton(PAResourceQtoS.SrcChooserPanel_CREATE_FILE, "Create File", "Add Sources"); // h (PAResourceQtoS.SrcChooserPanel_CREATE_FILE)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,083 MB. GUI used memory: 81 MB. Current time: 11/10/26, 4:46:33 PM GMT-03:00
+selectComboBox(PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE, "SystemVerilog", 2); // be (PAResourceAtoD.CreateSrcFileDialog_FILE_TYPE)
+// Elapsed time: 10 seconds
+setText(PAResourceAtoD.CreateSrcFileDialog_FILE_NAME, "ula"); // ad (PAResourceAtoD.CreateSrcFileDialog_FILE_NAME)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Create Source File"); // f (RDIResource.BaseDialog_OK)
+// Tcl Command: 'file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new'
+dismissDialog("Create Source File"); // l (dialog1)
+// Tcl Message: file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new 
+selectButton("FINISH", "Finish", "Add Sources"); // JButton (FINISH)
+// 'f' command handler elapsed time: 29 seconds
+dismissDialog("Add Sources"); // d (dialog2)
+// Tcl Message: close [ open /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new/ula.sv w ] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new/ula.sv 
+// Elapsed time: 11 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Define Module"); // f (RDIResource.BaseDialog_OK)
+// TclEventType: FILE_SET_CHANGE
+selectButton("YES", "Yes", "Define Module"); // JButton (YES)
+dismissDialog("Define Module"); // o (dialog3)
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 01m:42s
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_GENERATED
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 01m:44s
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: update_compile_order -fileset sources_1 
+// TclEventType: DG_GRAPH_GENERATED
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 01m:46s
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 01m:48s
+// HMemoryUtils.trashcanNow. Engine heap size: 2,121 MB. GUI used memory: 83 MB. Current time: 11/10/26, 4:47:06 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,121 MB. GUI used memory: 83 MB. Current time: 11/10/26, 4:47:13 PM GMT-03:00
+// Elapsed time: 37 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ula (ula.sv)]", 1, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ula (ula.sv)]", 1, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ula (ula.sv)]", 1, false, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click
+// [Engine Memory]: 2,142 MB (+15588kb) [00:03:47]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,182 MB. GUI used memory: 84 MB. Current time: 11/10/26, 4:47:41 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,170 MB. GUI used memory: 84 MB. Current time: 11/10/26, 4:47:53 PM GMT-03:00
+// Elapsed time: 24 seconds
+selectCodeEditor("ula.sv", 78, 381); // ae (ula.sv)
+typeControlKey((HResource) null, "ula.sv", 'v'); // ae (ula.sv)
+// Elapsed time: 18 seconds
+selectCodeEditor("ula.sv", 529, 170); // ae (ula.sv)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 03m:08s
+// TclEventType: DG_GRAPH_GENERATED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,195 MB. GUI used memory: 85 MB. Current time: 11/10/26, 4:48:26 PM GMT-03:00
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 03m:10s
+// HMemoryUtils.trashcanNow. Engine heap size: 2,185 MB. GUI used memory: 85 MB. Current time: 11/10/26, 4:48:33 PM GMT-03:00
+// Elapsed time: 11 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ula (ula.sv)]", 1, false, false, false, false, true, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Popup Trigger
+selectMenu(PAResourceCommand.PACommandNames_OPEN_FILE_WITH, "Open With"); // am (PAResourceCommand.PACommandNames_OPEN_FILE_WITH, Open With)
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // am (PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, Hierarchy Update)
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // am (PAResourceQtoS.SrcMenu_IP_HIERARCHY, IP Hierarchy)
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // am (PAResourceQtoS.SrcMenu_IP_HIERARCHY, IP Hierarchy)
+selectMenuItem(PAResourceCommand.PACommandNames_SET_AS_TOP, "Set as Top"); // ap (PAResourceCommand.PACommandNames_SET_AS_TOP, set_as_top_menu)
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // am (PAResourceQtoS.SrcMenu_IP_HIERARCHY, IP Hierarchy)
+// Elapsed time: 27 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Project Manager, Add Sources]", 2, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+selectRadioButton(PAResourceAtoD.AddSrcWizard_SPECIFY_OR_CREATE_CONSTRAINT_FILES, "Add or create constraints"); // a (PAResourceAtoD.AddSrcWizard_SPECIFY_OR_CREATE_CONSTRAINT_FILES)
+selectButton("NEXT", "Next", "Add Sources"); // JButton (NEXT)
+selectButton(PAResourceAtoD.ConstraintsChooserPanel_CREATE_FILE, "Create File", "Add Sources"); // h (PAResourceAtoD.ConstraintsChooserPanel_CREATE_FILE)
+// Tcl Command: 'file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1'
+// Tcl Message: file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,189 MB. GUI used memory: 88 MB. Current time: 11/10/26, 4:49:13 PM GMT-03:00
+// Elapsed time: 21 seconds
+setText(PAResourceAtoD.CreateConstraintsFilePanel_FILE_NAME, "nexys_a7"); // ad (PAResourceAtoD.CreateConstraintsFilePanel_FILE_NAME)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Create Constraints File"); // f (RDIResource.BaseDialog_OK)
+dismissDialog("Create Constraints File"); // u (dialog4)
+selectButton("FINISH", "Finish", "Add Sources"); // JButton (FINISH)
+// 'f' command handler elapsed time: 28 seconds
+// Tcl Command: 'file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new'
+dismissDialog("Add Sources"); // d (dialog5)
+// Tcl Message: file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new 
+// Tcl Message: close [ open /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new/nexys_a7.xdc w ] 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files -fileset constrs_1 /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new/nexys_a7.xdc 
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, nexys_a7.xdc]", 4, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, nexys_a7.xdc]", 4, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, nexys_a7.xdc]", 4, false, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,219 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:49:53 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,219 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:50:33 PM GMT-03:00
+// Elapsed time: 70 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, ula (ula.sv)]", 1, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ula.sv", 1); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,220 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:51:13 PM GMT-03:00
+// Elapsed time: 40 seconds
+typeControlKey((HResource) null, "ula.sv", 'c'); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,220 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:51:53 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,220 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:52:33 PM GMT-03:00
+// Elapsed time: 80 seconds
+selectCodeEditor("ula.sv", 349, 253); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,220 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:53:13 PM GMT-03:00
+// Elapsed time: 26 seconds
+selectCodeEditor("ula.sv", 307, 166); // ae (ula.sv)
+selectCodeEditor("ula.sv", 1, 286); // ae (ula.sv)
+typeControlKey((HResource) null, "ula.sv", 'v'); // ae (ula.sv)
+// Elapsed time: 12 seconds
+selectCodeEditor("ula.sv", 455, 428); // ae (ula.sv)
+selectCodeEditor("ula.sv", 455, 428); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,230 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:53:53 PM GMT-03:00
+selectCodeEditor("ula.sv", 55, 384); // ae (ula.sv)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "nexys_a7.xdc", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// Elapsed time: 27 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,230 MB. GUI used memory: 86 MB. Current time: 11/10/26, 4:54:33 PM GMT-03:00
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // am (RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, Custom Commands)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // am (RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, Custom Commands)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+selectMenu(PAResourceItoN.MainMenuMgr_SETTINGS, "Settings"); // am (PAResourceItoN.MainMenuMgr_SETTINGS, Settings)
+selectMenu(PAResourceCommand.PACommandNames_SIMULATION_RUN, "Run Simulation"); // ah (PAResourceCommand.PACommandNames_SIMULATION_RUN)
+selectMenu(PAResourceCommand.PACommandNames_SIMULATION_RUN, "Run Simulation"); // ah (PAResourceCommand.PACommandNames_SIMULATION_RUN)
+selectMenu(PAResourceItoN.MainMenuMgr_SETTINGS, "Settings"); // am (PAResourceItoN.MainMenuMgr_SETTINGS, Settings)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ah (PAResourceItoN.MainMenuMgr_FILE, File)
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ah (PAResourceItoN.MainMenuMgr_FILE, File)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // ah (PAResourceItoN.MainMenuMgr_EDIT, Edit)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // ah (PAResourceItoN.MainMenuMgr_FLOW, Flow)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // ah (PAResourceItoN.MainMenuMgr_REPORTS, Reports)
+selectMenu(PAResourceItoN.MainMenuMgr_WINDOW, "Window"); // ah (PAResourceItoN.MainMenuMgr_WINDOW, Window)
+selectMenuItem(PAResourceCommand.PACommandNames_CORE_GEN, "IP Catalog"); // ap (PAResourceCommand.PACommandNames_CORE_GEN, core_gen_menu)
+dismissMenu(PAResourceItoN.MainMenuMgr_WINDOW, "Window"); // ah (PAResourceItoN.MainMenuMgr_WINDOW, Window)
+// Run Command: PAResourceCommand.PACommandNames_CORE_GEN
+closeView(PAResourceOtoP.PAViews_IP_CATALOG, "IP Catalog"); // J (PAResourceOtoP.PAViews_IP_CATALOG, PlanAheadTabIP Catalog)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ula.sv", 1); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,233 MB. GUI used memory: 87 MB. Current time: 11/10/26, 4:55:13 PM GMT-03:00
+// Elapsed time: 35 seconds
+selectCodeEditor("ula.sv", 377, 250); // ae (ula.sv)
+selectCodeEditor("ula.sv", 398, 202); // ae (ula.sv)
+selectCodeEditor("ula.sv", 316, 127); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,233 MB. GUI used memory: 87 MB. Current time: 11/10/26, 4:55:53 PM GMT-03:00
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 10m:46s
+// [Engine Memory]: 2,259 MB (+10070kb) [00:12:10]
+// TclEventType: DG_GRAPH_GENERATED
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/O.f': 10m:48s
+// HMemoryUtils.trashcanNow. Engine heap size: 2,247 MB. GUI used memory: 87 MB. Current time: 11/10/26, 4:56:33 PM GMT-03:00
+// Elapsed time: 78 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "nexys_a7.xdc", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectCodeEditor("nexys_a7.xdc", 234, 48); // ae (nexys_a7.xdc)
+typeControlKey((HResource) null, "nexys_a7.xdc", 'v'); // ae (nexys_a7.xdc)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ula.sv", 1); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectCodeEditor("ula.sv", 29, 282); // ae (ula.sv)
+selectCodeEditor("ula.sv", 178, 391); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,247 MB. GUI used memory: 87 MB. Current time: 11/10/26, 4:57:13 PM GMT-03:00
+// Elapsed time: 28 seconds
+selectCodeEditor("ula.sv", 235, 380); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,247 MB. GUI used memory: 87 MB. Current time: 11/10/26, 4:57:53 PM GMT-03:00
+// Elapsed time: 28 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "nexys_a7.xdc", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectCodeEditor("nexys_a7.xdc", 535, 210); // ae (nexys_a7.xdc)
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 13 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ula.sv", 1); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectCodeEditor("ula.sv", 329, 323); // ae (ula.sv)
+selectCodeEditor("ula.sv", 29, 291); // ae (ula.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,245 MB. GUI used memory: 87 MB. Current time: 11/10/26, 4:58:33 PM GMT-03:00
+// Elapsed time: 46 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 21, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// HMemoryUtils.trashcanNow. Engine heap size: 2,245 MB. GUI used memory: 88 MB. Current time: 11/10/26, 4:59:13 PM GMT-03:00
+selectButton(RDIResource.BaseDialog_YES, "Yes", "No Implementation Results Available"); // f (RDIResource.BaseDialog_YES)
+dismissDialog("No Implementation Results Available"); // x (dialog6)
+// Elapsed time: 29 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Launch Runs"); // f (RDIResource.BaseDialog_OK)
+// 'cU' command handler elapsed time: 38 seconds
+// HMemoryUtils.trashcanNow. Engine heap size: 2,246 MB. GUI used memory: 89 MB. Current time: 11/10/26, 4:59:50 PM GMT-03:00
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+dismissDialog("Launch Runs"); // cX (dialog7)
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// TclEventType: PAUSE_COMPOSITE_FILE_CHANGE_GUI
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 10 
+// Tcl Message: [Tue Nov 10 16:59:50 2026] Launched synth_1... Run output will be captured here: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.runs/synth_1/runme.log [Tue Nov 10 16:59:51 2026] Launched impl_1... Run output will be captured here: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.runs/impl_1/runme.log 
+// TclEventType: RUN_STATUS_CHANGE
+// [GUI Memory]: 165 MB (+17kb) [00:16:00]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,260 MB. GUI used memory: 88 MB. Current time: 11/10/26, 4:59:53 PM GMT-03:00
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,262 MB. GUI used memory: 89 MB. Current time: 11/10/26, 5:00:33 PM GMT-03:00
+// TclEventType: RUN_STEP_COMPLETED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,263 MB. GUI used memory: 89 MB. Current time: 11/10/26, 5:01:13 PM GMT-03:00
+// Elapsed time: 83 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "nexys_a7.xdc", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+selectButton(RDIResource.BaseDialog_OK, "OK", "Bitstream Generation Completed"); // f (RDIResource.BaseDialog_OK)
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// Tcl Message: open_run impl_1 
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_CNS_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 3,120 MB. GUI used memory: 91 MB. Current time: 11/10/26, 5:01:24 PM GMT-03:00
+// [Engine Memory]: 3,121 MB (+785679kb) [00:17:32]
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// TclEventType: DESIGN_NEW
+// [Engine Memory]: 3,455 MB (+185996kb) [00:17:33]
+// DeviceView Instantiated
+// Tcl Message: INFO: [Device 21-403] Loading part xc7a100tcsg324-1 
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10821.016 ; gain = 0.000 ; free physical = 2025 ; free virtual = 31492 
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 14 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2026.1 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 10891.859 ; gain = 0.000 ; free physical = 1951 ; free virtual = 31385 
+// Tcl Message: INFO: [Timing 38-478] Restoring timing data from binary archive. INFO: [Timing 38-479] Binary timing data restore complete. INFO: [Project 1-856] Restoring constraints from binary archive. INFO: [Project 1-853] Binary constraint restore complete. INFO: [Designutils 20-5722] Start Reading Physical Databases. 
+// Tcl Message: Reading placement. 
+// Tcl Message: Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11469.996 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30878 
+// Tcl Message: Reading placer database... 
+// Tcl Message: Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11469.996 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30877 Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11469.996 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30877 Read placeStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11489.074 ; gain = 19.078 ; free physical = 1444 ; free virtual = 30877 Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11489.074 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30877 
+// Tcl Message: Reading routing. 
+// Tcl Message: Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11489.074 ; gain = 0.000 ; free physical = 1443 ; free virtual = 30877 Read Physdb Files: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11489.074 ; gain = 19.078 ; free physical = 1443 ; free virtual = 30877 
+// Tcl Message: Restored from archive | CPU: 0.010000 secs | Memory: 0.118858 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11489.074 ; gain = 19.078 ; free physical = 1443 ; free virtual = 30877 Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11489.074 ; gain = 0.000 ; free physical = 1443 ; free virtual = 30877 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary: No Unisim elements were transformed.  
+// TclEventType: CURR_DESIGN_SET
+// Device view-level: 0.0
+// [GUI Memory]: 177 MB (+4500kb) [00:17:34]
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// Tcl Message: open_run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 11857.164 ; gain = 1203.277 ; free physical = 1080 ; free virtual = 30510 
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// TclEventType: POWER_UPDATED
+// TclEventType: TIMING_SUMMARY_UPDATED
+// 'ef' command handler elapsed time: 7 seconds
+dismissDialog("Open Implemented Design"); // bk (Open Implemented Design Progress)
+// [GUI Memory]: 188 MB (+2282kb) [00:17:37]
+// [GUI Memory]: 200 MB (+2683kb) [00:17:38]
+selectGraphicalView(PAResourceOtoP.PAViews_DEVICE, 21910, 489348); // y (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice_editor)
+/********** leftMouseClick (1141, 575, true); // y (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice_editor) **********/
+selectView(PAResourceOtoP.PAViews_DEVICE, "Device", 497, 353, 1276, 551); // L (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice)
+// Device select: 'Tile - LIOB33_X0Y59'
+selectGraphicalView(PAResourceOtoP.PAViews_DEVICE, 24682, 467168); // y (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice_editor)
+/********** leftMouseClick (1143, 559, true); // y (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice_editor) **********/
+selectView(PAResourceOtoP.PAViews_DEVICE, "Device", 499, 337, 1276, 551); // L (PAResourceOtoP.PAViews_DEVICE, PlanAheadTabDevice)
+// Device select: 'Tile - LIOB33_X0Y67'
+// [Engine Memory]: 3,656 MB (+29683kb) [00:17:53]
+// HMemoryUtils.trashcanNow. Engine heap size: 3,656 MB. GUI used memory: 129 MB. Current time: 11/10/26, 5:01:46 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 128 MB. Current time: 11/10/26, 5:01:54 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 129 MB. Current time: 11/10/26, 5:02:34 PM GMT-03:00
+// Elapsed time: 75 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design, Report Utilization]", 29, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RESOURCE_UTILIZATION
+// Elapsed time: 16 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Report Utilization"); // f (RDIResource.BaseDialog_OK)
+// 'cP' command handler elapsed time: 16 seconds
+dismissDialog("Report Utilization"); // a (dialog8)
+// TclEventType: UTILIZATION_RESULT_GENERATED
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 137 MB. Current time: 11/10/26, 5:03:05 PM GMT-03:00
+// Tcl Message: report_utilization -hierarchical_min_primitive_count 50 -name utilization_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 138 MB. Current time: 11/10/26, 5:03:14 PM GMT-03:00
+// Elapsed time: 28 seconds
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Summary]", 1, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic]", 2, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic, Slice LUTs]", 3, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic, Slice LUTs, LUT as Logic]", 4, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Hierarchy]", 0, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 137 MB. Current time: 11/10/26, 5:03:54 PM GMT-03:00
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic, Slice Registers, Register as Flip Flop]", 7, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 140 MB. Current time: 11/10/26, 5:04:10 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 3,489 MB. GUI used memory: 135 MB. Current time: 11/10/26, 5:04:34 PM GMT-03:00
+// Elapsed time: 49 seconds
+selectTab((HResource) null, (HResource) null, "Timing", 7); // ab
+selectTab((HResource) null, (HResource) null, "Power", 6); // ab
+selectTab((HResource) null, (HResource) null, "Utilization", 8); // ab
+selectTab((HResource) null, (HResource) null, "Power", 6); // ab
+// [GUI Memory]: 212 MB (+1559kb) [00:21:03]
+selectTab((HResource) null, (HResource) null, "Utilization", 7); // ab
+// Elapsed time: 10 seconds
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, LUT as Logic]", 17, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, Slice Registers, Register driven from outside the Slice, LUT in front of the register is unused]", 16, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, Slice Registers, Register driven from outside the Slice, LUT in front of the register is used]", 15, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, Slice Registers, Register driven from outside the Slice, LUT in front of the register is unused]", 16, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, LUT as Logic]", 17, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+// HMemoryUtils.trashcanNow. Engine heap size: 3,490 MB. GUI used memory: 136 MB. Current time: 11/10/26, 5:05:14 PM GMT-03:00
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, DSP]", 20, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, LUT as Logic, using O6 output only<>T as Logic]", 18, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Slice Logic Distribution, LUT as Logic]", 17, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, DSP]", 20, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific]", 21, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, DSP]", 20, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific]", 21, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific, Bonded IOB]", 22, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific]", 21, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific, Bonded IOB]", 22, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific, Bonded IOB, IOB Slave Pads]", 23, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, IO and GT Specific, Bonded IOB, IOB Master Pads]", 24, false); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE)
+selectTree(PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE, "[Report Contents, Memory]", 19, true); // l (PAResourceQtoS.ReportUtilTab_REPORT_UTILIZATION_NAVIGATION_TREE) - Node
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ula.sv", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,490 MB. GUI used memory: 135 MB. Current time: 11/10/26, 5:05:54 PM GMT-03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 3,490 MB. GUI used memory: 135 MB. Current time: 11/10/26, 5:06:34 PM GMT-03:00

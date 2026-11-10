@@ -1,0 +1,23 @@
+$date
+    Nov 10, 2026  16:43:25
+$end
+$version
+    TOOL:	xmsim(64)	24.09-s001
+$end
+$timescale
+    1 ps
+$end
+
+$scope module testbench $end
+$var parameter 32 !    period $end
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+b1 !
+$end
+#32000
+$dumpoff
+bx !
+$end
+#524320000

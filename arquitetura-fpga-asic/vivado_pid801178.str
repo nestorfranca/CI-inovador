@@ -1,0 +1,102 @@
+/*
+
+AMD Vivado v2026.1 (64-bit) [Major: 2026, Minor: 1]
+SW Build: 6511674 on Tue Jun 16 11:01:26 MDT 2026
+IP Build: 6504888 on Tue Jun 09 09:05:25 MDT 2026
+IP Build: 6504888 on Tue Jun 09 09:05:25 MDT 2026
+
+Process ID (PID): 801178
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Mon Nov 09 14:01:58 GMT-03:00 2026
+Time zone: 	Brasilia Standard Time (America/Recife)
+
+OS: Rocky Linux release 8.10 (Green Obsidian)
+OS Version: 4.18.0-553.183.1.el8_10.x86_64
+OS Architecture: amd64
+Available processors (cores): 20
+LSB Release Description: Rocky Linux release 8.10 (Green Obsidian)
+
+Display: 0
+Screen size: 1920x1080
+Local screen bounds: x = 0, y = 0, width = 1920, height = 1054
+Screen resolution (DPI): 100
+Available screens: 2
+Default font: family=Open Sans,name=Open Sans,style=plain,size=13
+Scale size: 13
+OS font scaling: 100%
+Anti-Alias Enabled: true
+
+Java version: 	24.0.2 64-bit
+
+Java home: 	/Tools/vivado/2026.1/tps/lnx64/jre24.0.2_12
+Java executable: 	/Tools/vivado/2026.1/tps/lnx64/jre24.0.2_12/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --sun-misc-unsafe-memory-access=allow, --enable-native-access=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	aluno
+User home directory: /home/aluno
+User working directory: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /Tools/vivado/2026.1
+HDI_APPROOT: /Tools/vivado/2026.1/Vivado
+RDI_DATADIR: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/:/Tools/vivado/2026.1/data
+RDI_BINDIR: /Tools/vivado/2026.1/Vivado/bin
+
+Vivado preferences file: /home/aluno/.Xilinx/Vivado/2026.1/newvivado.xml
+Vivado preferences directory: /home/aluno/.Xilinx/Vivado/2026.1/
+Vivado layouts directory: /home/aluno/.Xilinx/Vivado/2026.1/data/layouts
+PlanAhead jar file: 	/Tools/vivado/2026.1/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/vivado.log
+Vivado journal file: 	/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-801178-lad-09
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+RDI_APPROOT: /Tools/vivado/2026.1/Vivado
+RDI_BASEROOT: /Tools/vivado/2026.1
+RDI_BINROOT: /Tools/vivado/2026.1/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/Tools/vivado/2026.1/data
+RDI_INSTALLROOT: /Tools/vivado
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 24.0.2_12
+RDI_LIBDIR: /Tools/vivado/2026.1/Vivado/lib/lnx64.o/Rhel/8:/Tools/vivado/2026.1/Vivado/lib/lnx64.o/Rhel:/Tools/vivado/2026.1/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /Tools/vivado/2026.1/Vitis/bin:/Tools/vivado/2026.1/Vivado/ids_lite/ISE/bin/lin64
+RDI_PROG: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic:lad-09_1794243707_801047
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /Tools/vivado/2026.1/Vivado/tps/lnx64
+RDI_USE_JDK24: True
+SHELL: /bin/bash
+XILINX: /Tools/vivado/2026.1/Vivado/ids_lite/ISE
+XILINX_DSP: /Tools/vivado/2026.1/Vivado/ids_lite/ISE
+XILINX_HLS: /Tools/vivado/2026.1/Vitis
+XILINX_PLANAHEAD: /Tools/vivado/2026.1/Vivado
+XILINX_SDK: /Tools/vivado/2026.1/Vitis
+XILINX_VITIS: /Tools/vivado/2026.1/Vitis
+XILINX_VIVADO: /Tools/vivado/2026.1/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 1,928 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027. 
+// Tcl Message: start_gui 

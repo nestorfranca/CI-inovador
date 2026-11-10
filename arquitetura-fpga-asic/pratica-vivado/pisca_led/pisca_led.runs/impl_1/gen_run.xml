@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1794244272">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="pisca_led_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="pisca_led_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="pisca_led.vdi"/>
+  <File Type="BG-DRC" Name="pisca_led.drc"/>
+  <File Type="BG-BGN" Name="pisca_led.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="pisca_led.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="pisca_led.ltx"/>
+  <File Type="PL-LTX-FILE" Name="pisca_led_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="pisca_led_boot.ltx"/>
+  <File Type="LTX-FILE" Name="pisca_led.ltx"/>
+  <File Type="PL-BIF-FILE" Name="pisca_led_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="pisca_led_boot.bif"/>
+  <File Type="BIF-FILE" Name="pisca_led.bif"/>
+  <File Type="MMI-FILE" Name="pisca_led.mmi"/>
+  <File Type="RBD_FILE" Name="pisca_led.rbd"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="pisca_led_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="pisca_led_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="pisca_led_route_status.rpt"/>
+  <File Type="NOC_SOLUTION_FILE" Name="pisca_led.ncr"/>
+  <File Type="ROUTE-PWR-RPX" Name="pisca_led_power_routed.rpx"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="pisca_led.nts"/>
+  <File Type="ROUTE-PWR-SUM" Name="pisca_led_power_summary_routed.pb"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="pisca_led_pld_unmask.rcdo"/>
+  <File Type="ROUTE-PWR" Name="pisca_led_power_routed.rpt"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="pisca_led_pld_unmask_markers.rcdo"/>
+  <File Type="ROUTE-DRC-PB" Name="pisca_led_drc_routed.pb"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="pisca_led_pld_mask.rcdo"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="pisca_led_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC" Name="pisca_led_drc_routed.rpt"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="pisca_led_pld_markers.rcdo"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="pisca_led_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="pisca_led_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="pisca_led_routed_error.dcp"/>
+  <File Type="ROUTE-UTIL" Name="pisca_led_utilization_routed.rpt"/>
+  <File Type="BITSTR-RBT" Name="pisca_led.rbt"/>
+  <File Type="PHYSOPT-DRC" Name="pisca_led_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="pisca_led_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="pisca_led_postplace_pwropt.dcp"/>
+  <File Type="OPT-TIMING" Name="pisca_led_timing_summary_opted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="pisca_led_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="OPT-HWDEF" Name="pisca_led.hwdef"/>
+  <File Type="BOOT_RNPI_FILE" Name="pisca_led_boot.rnpi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="pisca_led_methodology_drc_routed.rpt"/>
+  <File Type="PLACE-CTRL" Name="pisca_led_control_sets_placed.rpt"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="pisca_led_pld_shutdown.rnpi"/>
+  <File Type="OPT-UTIL-PB" Name="pisca_led_utilization_opted.pb"/>
+  <File Type="BITSTR-MMI" Name="pisca_led.mmi"/>
+  <File Type="OPT-UTIL" Name="pisca_led_utilization_opted.rpt"/>
+  <File Type="BITSTR-NKY" Name="pisca_led.nky"/>
+  <File Type="PA-TCL" Name="pisca_led.tcl"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="pisca_led_timing_summary_postroute_physopted.pb"/>
+  <File Type="ROUTE-UTIL-PB" Name="pisca_led_utilization_routed.pb"/>
+  <File Type="BITSTR-BMM" Name="pisca_led_bd.bmm"/>
+  <File Type="REPORTS-TCL" Name="pisca_led_reports.tcl"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="pisca_led_timing_summary_postroute_physopted.rpx"/>
+  <File Type="PLACE-TIMING" Name="pisca_led_timing_summary_placed.rpt"/>
+  <File Type="OPT-DRC" Name="pisca_led_drc_opted.rpt"/>
+  <File Type="MARKER-RNPI-FILE" Name="pisca_led_markers.rnpi"/>
+  <File Type="PWROPT-TIMING" Name="pisca_led_timing_summary_pwropted.rpt"/>
+  <File Type="INIT-TIMING" Name="pisca_led_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="pisca_led_opt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="pisca_led_rqa_opted.pb"/>
+  <File Type="PLACE-RQA-PB" Name="pisca_led_rqa_placed.pb"/>
+  <File Type="PLACE-DCP" Name="pisca_led_placed.dcp"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="pisca_led_methodology_drc_routed.pb"/>
+  <File Type="PLACE-SIMILARITY" Name="pisca_led_incremental_reuse_placed.rpt"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="pisca_led_pld_unmask.rnpi"/>
+  <File Type="PWROPT-DCP" Name="pisca_led_pwropt.dcp"/>
+  <File Type="ROUTE-DRC-RPX" Name="pisca_led_drc_routed.rpx"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="pisca_led_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="pisca_led_pld_clear.rcdo"/>
+  <File Type="PWROPT-DRC" Name="pisca_led_drc_pwropted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="pisca_led_timing_summary_physopted.rpt"/>
+  <File Type="PLACE-IO" Name="pisca_led_io_placed.rpt"/>
+  <File Type="PL_RNPI_FILE" Name="pisca_led_pld.rnpi"/>
+  <File Type="PLACE-CLK" Name="pisca_led_clock_utilization_placed.rpt"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="pisca_led_boot_markers.rnpi"/>
+  <File Type="PLACE-UTIL" Name="pisca_led_utilization_placed.rpt"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="pisca_led_pld_markers.rnpi"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="pisca_led_methodology_drc_opted.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="pisca_led_utilization_placed.pb"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="pisca_led_pld_mask.rnpi"/>
+  <File Type="ROUTE-TIMING-PB" Name="pisca_led_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="pisca_led_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="pisca_led_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="pisca_led_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="pisca_led_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="pisca_led_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="pisca_led_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-RQS-PB" Name="pisca_led_rqs_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="pisca_led_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="pisca_led_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="pisca_led_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="pisca_led_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="pisca_led_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="pisca_led_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="pisca_led.bit"/>
+  <File Type="BG-XML" Name="pisca_led.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-BIN" Name="pisca_led.bin"/>
+  <File Type="BITSTR-MSK" Name="pisca_led.msk"/>
+  <File Type="PDI-FILE" Name="pisca_led.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="pisca_led_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="pisca_led_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="pisca_led.rcfi"/>
+  <File Type="CFI_FILE" Name="pisca_led.cfi"/>
+  <File Type="RNPI_FILE" Name="pisca_led.rnpi"/>
+  <File Type="RCDO-FILE" Name="pisca_led.rcdo"/>
+  <File Type="MARKER-RCDO-FILE" Name="pisca_led_markers.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="pisca_led_pld.rcdo"/>
+  <File Type="NPI_FILE" Name="pisca_led.npi"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/pisca_led.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="pisca_led"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/nexys_a7.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

@@ -1,0 +1,36 @@
+#e1(10Nov2026:14:07:10): source ./xcelium.d/env.d/env.history.10Nov2026_14_07_10
+s1(10Nov2026:14:07:10):  xrun -64bit tb.sv arbitro.sv 
+#e2(10Nov2026:14:09:36): source ./xcelium.d/env.d/env.history.10Nov2026_14_09_36
+s2(10Nov2026:14:09:36):  xrun -64bit tb.sv arbitro.sv 
+#e3(10Nov2026:14:10:06): source ./xcelium.d/env.d/env.history.10Nov2026_14_10_06
+s3(10Nov2026:14:10:06):  xrun -64bit tb.sv arbitro.sv 
+#e4(10Nov2026:14:12:02): source ./xcelium.d/env.d/env.history.10Nov2026_14_12_02
+s4(10Nov2026:14:12:02):  xrun -64bit tb.sv arbitro.sv 
+#e5(10Nov2026:14:12:15): source ./xcelium.d/env.d/env.history.10Nov2026_14_12_15
+s5(10Nov2026:14:12:15):  xrun -64bit tb.sv arbitro.sv 
+#e6(10Nov2026:14:12:49): source ./xcelium.d/env.d/env.history.10Nov2026_14_12_49
+s6(10Nov2026:14:12:49):  xrun -64bit tb.sv arbitro.sv 
+#e7(10Nov2026:14:18:26): source ./xcelium.d/env.d/env.history.10Nov2026_14_18_26
+s7(10Nov2026:14:18:26):  xrun -64bit tb.sv arbitro.sv 
+#e8(10Nov2026:14:18:34): source ./xcelium.d/env.d/env.history.10Nov2026_14_18_34
+s8(10Nov2026:14:18:34):  xrun -64bit tb.sv arbitro.sv 
+#e9(10Nov2026:14:18:43): source ./xcelium.d/env.d/env.history.10Nov2026_14_18_43
+s9(10Nov2026:14:18:43):  xrun -64bit tb.sv arbitro.sv 
+#e10(10Nov2026:14:44:28): source ./xcelium.d/env.d/env.history.10Nov2026_14_44_28
+s10(10Nov2026:14:44:28):  xrun -64bit tb.sv arbitro.sv -gui -access rw 
+#e11(10Nov2026:15:01:41): source ./xcelium.d/env.d/env.history.10Nov2026_15_01_41
+s11(10Nov2026:15:01:41):  xrun -64bit tb.sv arbitro.sv -gui -access rw 
+#e12(10Nov2026:15:02:07): source ./xcelium.d/env.d/env.history.10Nov2026_15_02_07
+s12(10Nov2026:15:02:07):  xrun -64bit tb.sv arbitro.sv -gui -access rw 
+#e13(10Nov2026:15:02:45): source ./xcelium.d/env.d/env.history.10Nov2026_15_02_45
+s13(10Nov2026:15:02:45):  xrun -64bit tb.sv arbitro.sv 
+#e14(10Nov2026:16:24:25): source ./xcelium.d/env.d/env.history.10Nov2026_16_24_25
+s14(10Nov2026:16:24:25):  xrun -64bit tb.sv arbitro.sv -gui -access rw 
+#e15(10Nov2026:16:24:44): source ./xcelium.d/env.d/env.history.10Nov2026_16_24_44
+s15(10Nov2026:16:24:44):  xrun -64bit tb.sv arbitro_comportamental.sv -gui -access rw 
+#e16(10Nov2026:16:25:31): source ./xcelium.d/env.d/env.history.10Nov2026_16_25_31
+s16(10Nov2026:16:25:31):  xrun -64bit tb.sv arbitro_comportamental.sv 
+#e17(10Nov2026:16:25:41): source ./xcelium.d/env.d/env.history.10Nov2026_16_25_41
+s17(10Nov2026:16:25:41):  xrun -64bit tb.sv arbitro_comportamental.sv -gui -access rw 
+#e18(10Nov2026:16:26:19): source ./xcelium.d/env.d/env.history.10Nov2026_16_26_19
+s18(10Nov2026:16:26:19):  xrun -64bit tb.sv arbitro_comportamental.sv -gui -access rw 

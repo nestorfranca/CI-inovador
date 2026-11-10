@@ -1,0 +1,605 @@
+%!PS-Adobe-3.0
+%%Creator: Nlview
+%%For: aluno
+%%Title: root
+%%BoundingBox: 28 28 568 814
+%%CreationDate: 2026-11-10 16:27
+%%Pages: (atend)
+%%DocumentData: Clean7Bit
+%%DocumentNeededResources: font Helvetica
+%%EndComments
+
+%%BeginProlog
+50 dict begin
+/line {
+    newpath moveto lineto stroke
+} bind def
+/circle {
+    newpath 2 div 0 360 arc stroke
+} bind def
+/filledcircle {
+    newpath 2 div 0 360 arc fill
+} bind def
+/text {                                 % stack: x y rot jx jy len (str)
+    gsave
+    7 -2 roll moveto                    % stack: rot jx jy len (str)
+    dup stringwidth pop /wid exch def   % string width --> wid
+    5 -1 roll                           % stack: jx jy len (str) rot
+    rotate
+    4 2 roll                            % stack: len (str) jx jy
+    Fdescent exch
+    2 div Fdescent Fascent add mul sub  % desc - jy/2 * (asc+desc)
+                                        % stack: len (str) jx ymove
+    exch
+    2 div wid mul neg                   % -jx/2 * wid
+                                        % stack: len (str) ymove xmove
+    exch rmoveto                        % stack: len (str)
+    exch 0 exch                         % stack: (str) 0 len
+    getinterval                         % stack: substr(str,0,len)
+    show                                % stack:
+    grestore
+} bind def
+/initfontfac {
+    currentdict /Ffac known not {
+        % Here we compute Ffac. Ffac is used below to resize the font
+        % in a way that the font's ascent+descent/2 fits the required
+        % text size. We compute Ffac only once, because the font F will
+        % never change.
+        %
+        dup F exch scalefont setfont % stack sz font
+        gsave
+        newpath 0 0 moveto (XTgq) false charpath
+        pathbbox                        % stack: sz l b r t
+        grestore
+        3 2 roll neg 2 div add          % fheight = ascent + descent/2
+        3 1 roll pop pop                % stack: sz fheight
+        div
+        /Ffac exch def                  % Ffac = sz/fheight
+    } if
+} bind def
+/textsize {
+    Ffac mul F exch scalefont setfont
+    gsave
+    newpath
+    0 0 moveto (XTgq) false charpath pathbbox
+    /Fascent exch def			% top -> ascent
+    pop
+    /Fdescent exch neg 2 div def	% -bottom/2 -> descent
+    pop
+    grestore
+} bind def
+/linestyle {
+				% stack: [dashdef] offs gwid
+    dup 3 1 roll		%        [dashdef] gwid offs gwid
+    mul [			%        [dashdef] gwid moffs [
+    4 -2 roll exch		%        moffs [ gwid [dashdef]
+    {exch dup 3 -1 roll mul exch} forall
+    				%	 moffs [ a1 a2 a3 .. gwid
+    pop ]			%	 moffs [a1 a2 a3..]
+    exch			%	 [a1 a2 a3..] moffs
+    setdash			% stack:
+} bind def
+
+% Define the array ISOLatin1Encoding (which specifies how characters are
+% encoded for ISO-8859-1 fonts), if it isn't already present (Postscript
+% level 2 is supposed to define it, but level 1 doesn't).
+systemdict /ISOLatin1Encoding known not {
+    /ISOLatin1Encoding [
+	/space /space /space /space /space /space /space /space
+	/space /space /space /space /space /space /space /space
+	/space /space /space /space /space /space /space /space
+	/space /space /space /space /space /space /space /space
+	/space /exclam /quotedbl /numbersign /dollar /percent /ampersand
+	    /quoteright
+	/parenleft /parenright /asterisk /plus /comma /minus /period /slash
+	/zero /one /two /three /four /five /six /seven
+	/eight /nine /colon /semicolon /less /equal /greater /question
+	/at /A /B /C /D /E /F /G
+	/H /I /J /K /L /M /N /O
+	/P /Q /R /S /T /U /V /W
+	/X /Y /Z /bracketleft /backslash /bracketright /asciicircum
+	/underscore /quoteleft /a /b /c /d /e /f /g
+	/h /i /j /k /l /m /n /o
+	/p /q /r /s /t /u /v /w
+	/x /y /z /braceleft /bar /braceright /asciitilde /space
+	/space /space /space /space /space /space /space /space
+	/space /space /space /space /space /space /space /space
+	/dotlessi /grave /acute /circumflex /tilde /macron /breve /dotaccent
+	/dieresis /space /ring /cedilla /space /hungarumlaut /ogonek /caron
+	/space /exclamdown /cent /sterling /currency /yen /brokenbar /section
+	/dieresis /copyright /ordfeminine /guillemotleft /logicalnot /hyphen
+	    /registered /macron
+	/degree /plusminus /twosuperior /threesuperior /acute /mu /paragraph
+	    /periodcentered
+	/cedillar /onesuperior /ordmasculine /guillemotright /onequarter
+	    /onehalf /threequarters /questiondown
+	/Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla
+	/Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex
+	    /Idieresis
+	/Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis
+	    /multiply
+	/Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn
+	    /germandbls
+	/agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla
+	/egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex
+	    /idieresis
+	/eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide
+	/oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn
+	    /ydieresis
+    ] def
+} if
+
+% font ISOEncode font
+% This procedure changes the encoding of a font from the default
+% Postscript encoding to ISOLatin1. The body of this procedure comes
+% from Section 5.6.1 of the Postscript book.
+/ISOEncode {
+    dup length dict begin
+	{1 index /FID ne {def} {pop pop} ifelse} forall
+	/Encoding ISOLatin1Encoding def
+	currentdict
+    end
+    /Fname exch definefont
+} bind def
+%%EndProlog
+
+%%BeginSetup
+%%IncludeResource: font Helvetica
+<< /PageSize [595 841] /Policies << /PageSize 3 >> >> setpagedevice
+%%EndSetup
+
+/DiagonalCross <<      % pattern prototype dictionary: XX
+   /PatternType 1      % Tiling pattern
+   /PaintType 2        % uncolored tiling pattern
+   /TilingType 1
+   /BBox [0 0 8 8]
+   /XStep 8
+   /YStep 8
+   /PaintProc
+     { pop
+       1 setlinewidth
+       [] 0 setdash
+       newpath -1 3 moveto
+       5 9 lineto
+       stroke newpath -1 5 moveto
+       5 -1 lineto
+       stroke newpath 3 -1 moveto
+       9 5 lineto
+       stroke newpath 3 9 moveto
+       9 3 lineto
+       stroke
+    } bind
+>> def
+/Cross <<              % pattern prototype dictionary: ++
+   /PatternType 1      % Tiling pattern
+   /PaintType 2        % uncolored tiling pattern
+   /TilingType 1
+   /BBox [0 0 8 8]
+   /XStep 8
+   /YStep 8
+   /PaintProc
+     { pop
+       1 setlinewidth
+       [] 0 setdash
+       0 4 moveto
+       8 4 lineto
+       4 0 moveto
+       4 8 lineto
+       stroke
+    } bind
+>> def
+/BackwardDiagonal <<   % pattern prototype dictionary: //
+   /PatternType 1      % Tiling pattern
+   /PaintType 2        % uncolored tiling pattern
+   /TilingType 1
+   /BBox [0 0 8 8]
+   /XStep 8
+   /YStep 8
+   /PaintProc
+     { pop
+       1 setlinewidth
+       [] 0 setdash
+       newpath -1 3 moveto
+       6 6 rlineto
+       stroke newpath 3 -1 moveto
+       6 6 rlineto
+       stroke
+    } bind
+>> def
+/ForwardDiagonal <<    % pattern prototype dictionary: \\
+   /PatternType 1      % Tiling pattern
+   /PaintType 2        % uncolored tiling pattern
+   /TilingType 1
+   /BBox [0 0 8 8]
+   /XStep 8
+   /YStep 8
+   /PaintProc
+     { pop
+       1 setlinewidth
+       [] 0 setdash
+       newpath -1 5 moveto
+       6 -6 rlineto
+       stroke newpath 3 9 moveto
+       6 -6 rlineto
+       stroke
+    } bind
+>> def
+/Vertical <<           % pattern prototype dictionary: ||
+   /PatternType 1      % Tiling pattern
+   /PaintType 2        % uncolored tiling pattern
+   /TilingType 1
+   /BBox [0 0 8 8]
+   /XStep 8
+   /YStep 8
+   /PaintProc
+     { pop
+       1 setlinewidth
+       [] 0 setdash
+       4 0 moveto
+       4 8 lineto
+       stroke
+    } bind
+>> def
+/Horizontal <<         % pattern prototype dictionary: ==
+   /PatternType 1      % Tiling pattern
+   /PaintType 2        % uncolored tiling pattern
+   /TilingType 1
+   /BBox [0 0 8 8]
+   /XStep 8
+   /YStep 8
+   /PaintProc
+     { pop
+       1 setlinewidth
+       [] 0 setdash
+       0 4 moveto
+       8 4 lineto
+       stroke
+    } bind
+>> def
+%%Page: 1 1
+%%PageOrientation: Landscape
+save
+90 rotate
+0 -841.89 translate
+27.8 274.39 786.3 539.7 rectclip
+/F /Helvetica findfont ISOEncode def
+12 initfontfac
+0 setlinecap 		% Butt caps (flat)
+0 setlinejoin		% Miter joins
+[/Pattern /DeviceRGB] setcolorspace
+0.000 0.000 0.000 setrgbcolor
+28.9 274.79 784.2 538.3 rectfill
+253.2 664.79 newpath moveto
+686.1 664.79 lineto
+686.1 664.79 lineto
+686.6 664.79 lineto
+687 664.69 lineto
+687.4 664.69 lineto
+687.8 664.59 lineto
+688.2 664.49 lineto
+688.5 664.39 lineto
+689 664.19 lineto
+689.2 664.09 lineto
+689.6 663.89 lineto
+689.9 663.69 lineto
+690.4 663.39 lineto
+690.6 663.19 lineto
+691 662.89 lineto
+691.2 662.69 lineto
+691.5 662.29 lineto
+691.8 661.89 lineto
+692 661.69 lineto
+692.2 661.29 lineto
+692.4 660.99 lineto
+692.6 660.49 lineto
+692.8 660.09 lineto
+692.9 659.69 lineto
+693 659.29 lineto
+693 658.99 lineto
+693.1 658.49 lineto
+693.1 658.09 lineto
+693.1 657.79 lineto
+693.1 657.79 lineto
+693.1 478.99 lineto
+693.1 478.99 lineto
+693.1 478.49 lineto
+693.1 478.09 lineto
+693 477.69 lineto
+693 477.39 lineto
+692.9 476.99 lineto
+692.7 476.49 lineto
+692.6 476.19 lineto
+692.4 475.79 lineto
+692.2 475.39 lineto
+692 475.09 lineto
+691.7 474.69 lineto
+691.6 474.49 lineto
+691.3 474.19 lineto
+690.9 473.79 lineto
+690.6 473.49 lineto
+690.3 473.29 lineto
+690 473.09 lineto
+689.7 472.89 lineto
+689.3 472.69 lineto
+688.9 472.49 lineto
+688.6 472.39 lineto
+688.1 472.19 lineto
+687.7 472.09 lineto
+687.4 472.09 lineto
+687 471.99 lineto
+686.6 471.99 lineto
+686.1 471.99 lineto
+686.1 471.99 lineto
+253.2 471.99 lineto
+253.2 471.99 lineto
+252.8 471.99 lineto
+252.4 471.99 lineto
+251.9 472.09 lineto
+251.6 472.09 lineto
+251.2 472.19 lineto
+250.7 472.39 lineto
+250.4 472.49 lineto
+250 472.69 lineto
+249.6 472.89 lineto
+249.3 473.09 lineto
+249 473.29 lineto
+248.6 473.59 lineto
+248.3 473.89 lineto
+248 474.19 lineto
+247.8 474.39 lineto
+247.6 474.69 lineto
+247.3 475.09 lineto
+247.1 475.39 lineto
+246.9 475.79 lineto
+246.7 476.19 lineto
+246.6 476.49 lineto
+246.5 476.89 lineto
+246.4 477.29 lineto
+246.3 477.69 lineto
+246.2 478.09 lineto
+246.2 478.49 lineto
+246.2 478.99 lineto
+246.2 478.99 lineto
+246.2 657.79 lineto
+246.2 657.79 lineto
+246.2 658.09 lineto
+246.2 658.49 lineto
+246.3 658.99 lineto
+246.4 659.39 lineto
+246.4 659.69 lineto
+246.6 660.19 lineto
+246.7 660.49 lineto
+246.9 660.89 lineto
+247.1 661.29 lineto
+247.3 661.59 lineto
+247.5 661.89 lineto
+247.8 662.29 lineto
+248.1 662.59 lineto
+248.3 662.79 lineto
+248.6 663.09 lineto
+249 663.39 lineto
+249.4 663.69 lineto
+249.6 663.79 lineto
+250.1 664.09 lineto
+250.4 664.19 lineto
+250.8 664.39 lineto
+251.2 664.49 lineto
+251.5 664.59 lineto
+252 664.69 lineto
+252.3 664.69 lineto
+252.8 664.79 lineto
+closepath
+fill
+0.5 setlinewidth
+0.000 1.000 1.000 setrgbcolor
+253.2 664.79 686.1 664.79 line
+686.255 657.945 6.84696 91 -1 newpath arcn stroke
+693.1 657.79 693.1 478.99 line
+686.255 478.835 6.84696 1 -91 newpath arcn stroke
+686.1 471.99 253.2 471.99 line
+253.045 478.835 6.84696 271 179 newpath arcn stroke
+246.2 478.99 246.2 657.79 line
+253.045 657.945 6.84696 181 89 newpath arcn stroke
+10.5158 textsize
+469.7 666.49 0 1 0 7 (arb_dut) text
+469.7 470.19 0 1 2 19 (arbitro worklib\(sv\)) text
+701.9 506.99 693.1 506.99 line
+8.76313 textsize
+694.9 508.79 0 0 0 11 (available=1) text
+1.4 setlinewidth
+237.4 629.69 246.2 629.69 line
+244.4 631.49 0 2 0 10 (req[3:0]=0) text
+701.9 612.19 693.1 612.19 line
+694.9 613.89 0 0 0 12 (grant[3:0]=0) text
+1.000 0.000 0.000 setrgbcolor
+701.9 594.69 693.1 594.69 line
+694.9 596.39 0 0 0 16 (grant_num[1:0]=x) text
+0.5 setlinewidth
+0.000 1.000 1.000 setrgbcolor
+684.3 506.99 693.1 506.99 line
+691.4 508.79 0 2 0 9 (available) text
+1.4 setlinewidth
+255 629.69 246.2 629.69 line
+248 631.49 0 0 0 8 (req[3:0]) text
+684.3 612.19 693.1 612.19 line
+691.4 613.89 0 2 0 10 (grant[3:0]) text
+684.3 594.69 693.1 594.69 line
+691.4 596.39 0 2 0 14 (grant_num[1:0]) text
+0.000 0.000 0.000 setrgbcolor
+62.2 577.19 87.6 35 rectfill
+0.000 1.000 1.000 setrgbcolor
+0.5 setlinewidth
+0.000 1.000 0.000 setrgbcolor
+62.2 577.19 87.6 35 rectstroke
+10.5158 textsize
+106 613.99 0 1 0 9 (Initial_0) text
+1.4 setlinewidth
+158.6 594.69 149.8 594.69 line
+8.76313 textsize
+148.1 594.69 0 2 1 10 (req[3:0]=0) text
+0.000 0.000 0.000 setrgbcolor
+439 533.29 newpath moveto
+474.1 520.09 lineto
+474.1 493.89 lineto
+439 480.69 lineto
+closepath
+fill
+0.000 1.000 0.000 setrgbcolor
+0.5 setlinewidth
+439 533.29 newpath moveto
+474.1 520.09 lineto
+474.1 493.89 lineto
+439 480.69 lineto
+closepath
+stroke
+430.2 515.79 439 515.79 line
+437.2 516.59 0 2 0 3 (\(1\)) text
+430.2 498.29 439 498.29 line
+437.2 499.09 0 2 0 3 (\(0\)) text
+482.8 506.99 474.1 506.99 line
+475.8 507.89 0 0 0 11 (available=1) text
+1.4 setlinewidth
+456.5 533.29 456.5 526.29 line
+454.8 533.29 0 2 0 10 (req[3:0]=0) text
+0.000 0.000 0.000 setrgbcolor
+439 559.59 157.7 87.6 rectfill
+0.000 1.000 0.000 setrgbcolor
+0.5 setlinewidth
+439 559.59 157.7 87.6 rectstroke
+10.5158 textsize
+517.9 648.99 0 1 0 8 (Always_0) text
+430.2 629.69 439 629.69 line
+8.76313 textsize
+440.8 629.69 0 0 1 8 (req[0]=0) text
+430.2 612.19 439 612.19 line
+440.8 612.19 0 0 1 8 (req[1]=0) text
+430.2 594.69 439 594.69 line
+440.8 594.59 0 0 1 8 (req[2]=0) text
+430.2 577.09 439 577.09 line
+440.8 577.09 0 0 1 8 (req[3]=0) text
+1.4 setlinewidth
+605.5 612.19 596.7 612.19 line
+595 612.19 0 2 1 12 (grant[3:0]=0) text
+1.000 0.000 0.000 setrgbcolor
+605.5 594.69 596.7 594.69 line
+595 594.59 0 2 1 16 (grant_num[1:0]=x) text
+0.000 0.000 0.000 setrgbcolor
+316.3 542.09 35 filledcircle
+1.000 0.000 0.000 setrgbcolor
+0.5 setlinewidth
+0.000 1.000 0.000 setrgbcolor
+316.3 542.09 35 circle
+333.9 542.09 333.9 542.09 line
+10.5158 textsize
+316.3 542.09 0 1 1 4 (init) text
+342.6 542.09 333.9 542.09 line
+8.76313 textsize
+335.6 542.99 0 0 0 3 (\(1\)) text
+0.000 0.000 0.000 setrgbcolor
+316.3 498.29 35 filledcircle
+0.000 1.000 0.000 setrgbcolor
+316.3 498.29 35 circle
+333.9 498.29 333.9 498.29 line
+10.5158 textsize
+316.3 498.29 0 1 1 4 (init) text
+342.6 498.29 333.9 498.29 line
+8.76313 textsize
+335.6 499.19 0 0 0 3 (\(0\)) text
+0.000 0.000 0.000 setrgbcolor
+62.2 629.69 87.6 35 rectfill
+0.000 1.000 0.000 setrgbcolor
+62.2 629.69 87.6 35 rectstroke
+10.5158 textsize
+106 666.49 0 1 0 8 (Always_0) text
+1.4 setlinewidth
+158.6 647.19 149.8 647.19 line
+8.76313 textsize
+148.1 647.19 0 2 1 10 (req[3:0]=0) text
+0.400 0.400 0.400 setrgbcolor
+158.6 647.19 newpath moveto
+176.1 647.19 lineto
+176.1 594.69 lineto
+158.6 594.69 lineto
+stroke
+176.1 629.69 237.4 629.69 line
+174.6 628.19 3 3 rectfill
+0.5 setlinewidth
+158.6 647.19 newpath moveto
+176.1 647.19 lineto
+176.1 594.69 lineto
+158.6 594.69 lineto
+stroke
+176.1 629.69 237.4 629.69 line
+342.6 542.09 newpath moveto
+368.9 542.09 lineto
+368.9 515.79 lineto
+430.2 515.79 lineto
+stroke
+482.8 506.99 684.3 506.99 line
+1.4 setlinewidth
+605.5 612.19 684.3 612.19 line
+0.5 setlinewidth
+605.5 612.19 684.3 612.19 line
+1.4 setlinewidth
+605.5 594.69 684.3 594.69 line
+0.5 setlinewidth
+605.5 594.69 684.3 594.69 line
+1.4 setlinewidth
+255 629.69 386.4 629.69 line
+386.4 632.39 newpath moveto
+386.4 550.89 lineto
+456.5 550.89 lineto
+456.5 533.29 lineto
+stroke
+0.5 setlinewidth
+0.000 1.000 0.000 setrgbcolor
+386.4 629.69 430.2 629.69 line
+386.4 612.19 430.2 612.19 line
+386.4 594.69 430.2 594.69 line
+386.4 577.09 430.2 577.09 line
+1.4 setlinewidth
+0.000 0.820 0.820 setrgbcolor
+385.7 633.39 newpath moveto
+385.7 625.99 lineto
+392.8 629.69 lineto
+fill
+385.7 615.89 newpath moveto
+385.7 608.49 lineto
+392.8 612.19 lineto
+fill
+385.7 598.39 newpath moveto
+385.7 590.99 lineto
+392.8 594.69 lineto
+fill
+385.7 580.79 newpath moveto
+385.7 573.39 lineto
+392.8 577.09 lineto
+fill
+0.5 setlinewidth
+0.400 0.400 0.400 setrgbcolor
+255 629.69 386.4 629.69 line
+386.4 629.69 430.2 629.69 line
+386.4 612.19 430.2 612.19 line
+386.4 594.69 430.2 594.69 line
+386.4 577.09 430.2 577.09 line
+386.4 629.69 newpath moveto
+386.4 550.89 lineto
+456.5 550.89 lineto
+456.5 533.29 lineto
+stroke
+701.9 506.99 780.7 506.99 line
+1.4 setlinewidth
+701.9 612.19 780.7 612.19 line
+0.5 setlinewidth
+701.9 612.19 780.7 612.19 line
+1.4 setlinewidth
+701.9 594.69 780.7 594.69 line
+0.5 setlinewidth
+701.9 594.69 780.7 594.69 line
+342.6 498.29 430.2 498.29 line
+restore
+showpage
+%%Trailer
+end
+%%Pages: 1
+%%EOF

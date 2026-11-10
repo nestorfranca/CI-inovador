@@ -1,0 +1,4 @@
+#e1(10Nov2026:16:42:50): source ./xcelium.d/env.d/env.history.10Nov2026_16_42_50
+s1(10Nov2026:16:42:50):  xrun -64bit tb.sv ula.sv 
+#e2(10Nov2026:16:43:23): source ./xcelium.d/env.d/env.history.10Nov2026_16_43_23
+s2(10Nov2026:16:43:23):  xrun -64bit tb.sv ula.sv 

@@ -1,0 +1,30 @@
+#e1(09Nov2026:16:12:11): source ./xcelium.d/env.d/env.history.09Nov2026_16_12_11
+s1(09Nov2026:16:12:11):  xrun -64bit tb.sv somador.sv 
+#e2(09Nov2026:16:12:33): source ./xcelium.d/env.d/env.history.09Nov2026_16_12_33
+s2(09Nov2026:16:12:33):  xrun -64bit tb.sv somador.sv 
+#e3(09Nov2026:16:12:47): source ./xcelium.d/env.d/env.history.09Nov2026_16_12_47
+s3(09Nov2026:16:12:47):  xrun -64bit tb.sv somador.sv 
+#e4(09Nov2026:16:13:47): source ./xcelium.d/env.d/env.history.09Nov2026_16_13_47
+s4(09Nov2026:16:13:47):  xrun -64bit tb.sv somador.sv 
+#e5(09Nov2026:16:14:05): source ./xcelium.d/env.d/env.history.09Nov2026_16_14_05
+s5(09Nov2026:16:14:05):  xrun -64bit tb.sv somador.sv -gui -access rw 
+#e6(09Nov2026:16:16:58): source ./xcelium.d/env.d/env.history.09Nov2026_16_16_58
+s6(09Nov2026:16:16:58):  xrun -64bit tb.sv somador.sv -gui -access rw 
+#e7(09Nov2026:16:22:24): source ./xcelium.d/env.d/env.history.09Nov2026_16_22_24
+s7(09Nov2026:16:22:24):  xrun -64bit tb.sv somador.sv 
+#e8(09Nov2026:16:28:32): source ./xcelium.d/env.d/env.history.09Nov2026_16_28_32
+s8(09Nov2026:16:28:32):  xrun -64bit tb.sv somador.sv 
+#e9(09Nov2026:16:28:51): source ./xcelium.d/env.d/env.history.09Nov2026_16_28_51
+s9(09Nov2026:16:28:51):  xrun -64bit tb.sv somador.sv 
+#e10(09Nov2026:16:29:41): source ./xcelium.d/env.d/env.history.09Nov2026_16_29_41
+s10(09Nov2026:16:29:41):  xrun -64bit tb.sv somador.sv 
+#e11(09Nov2026:16:35:45): source ./xcelium.d/env.d/env.history.09Nov2026_16_35_45
+s11(09Nov2026:16:35:45):  xrun -64bit tb.sv somador.sv 
+#e12(09Nov2026:16:35:56): source ./xcelium.d/env.d/env.history.09Nov2026_16_35_56
+s12(09Nov2026:16:35:56):  xrun -64bit tb.sv somador.sv 
+#e13(09Nov2026:16:36:08): source ./xcelium.d/env.d/env.history.09Nov2026_16_36_08
+s13(09Nov2026:16:36:08):  xrun -64bit tb.sv somador.sv 
+#e14(09Nov2026:16:36:25): source ./xcelium.d/env.d/env.history.09Nov2026_16_36_25
+s14(09Nov2026:16:36:25):  xrun -64bit tb.sv somador.sv 
+#e15(09Nov2026:16:37:09): source ./xcelium.d/env.d/env.history.09Nov2026_16_37_09
+s15(09Nov2026:16:37:09):  xrun -64bit tb.sv somador.sv 
