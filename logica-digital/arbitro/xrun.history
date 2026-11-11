@@ -34,3 +34,29 @@ s16(10Nov2026:16:25:31):  xrun -64bit tb.sv arbitro_comportamental.sv
 s17(10Nov2026:16:25:41):  xrun -64bit tb.sv arbitro_comportamental.sv -gui -access rw 
 #e18(10Nov2026:16:26:19): source ./xcelium.d/env.d/env.history.10Nov2026_16_26_19
 s18(10Nov2026:16:26:19):  xrun -64bit tb.sv arbitro_comportamental.sv -gui -access rw 
+#e19(11Nov2026:10:41:13): source ./xcelium.d/env.d/env.history.11Nov2026_10_41_13
+s19(11Nov2026:10:41:13):  xrun -64bit tb.sv arbitro_comportamental.sv 
+#e20(11Nov2026:10:41:21): source ./xcelium.d/env.d/env.history.11Nov2026_10_41_21
+s20(11Nov2026:10:41:21):  xrun -64bit tb.sv arbitro_comportamental.sv 
+#e21(11Nov2026:10:42:48): source ./xcelium.d/env.d/env.history.11Nov2026_10_42_48
+s21(11Nov2026:10:42:48):  xrun -64bit tb.sv arbitro_comportamental.sv 
+#e22(11Nov2026:10:48:06): source ./xcelium.d/env.d/env.history.11Nov2026_10_48_06
+s22(11Nov2026:10:48:06):  xrun -64bit tb.sv arbitro_sintetizado.v 
+#e23(11Nov2026:10:51:08): source ./xcelium.d/env.d/env.history.11Nov2026_10_51_08
+s23(11Nov2026:10:51:08):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v 
+#e24(11Nov2026:10:53:14): source ./xcelium.d/env.d/env.history.11Nov2026_10_53_14
+s24(11Nov2026:10:53:14):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v 
+#e25(11Nov2026:10:54:02): source ./xcelium.d/env.d/env.history.11Nov2026_10_54_02
+s25(11Nov2026:10:54:02):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v 
+#e26(11Nov2026:10:55:35): source ./xcelium.d/env.d/env.history.11Nov2026_10_55_35
+s26(11Nov2026:10:55:35):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v 
+#e27(11Nov2026:10:55:52): source ./xcelium.d/env.d/env.history.11Nov2026_10_55_52
+s27(11Nov2026:10:55:52):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v 
+#e28(11Nov2026:10:56:57): source ./xcelium.d/env.d/env.history.11Nov2026_10_56_57
+s28(11Nov2026:10:56:57):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v 
+#e29(11Nov2026:11:03:46): source ./xcelium.d/env.d/env.history.11Nov2026_11_03_46
+s29(11Nov2026:11:03:46):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v -gui -access rw 
+#e30(11Nov2026:11:12:30): source ./xcelium.d/env.d/env.history.11Nov2026_11_12_30
+s30(11Nov2026:11:12:30):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v -gui -access rw -top tb 
+#e31(11Nov2026:14:27:24): source ./xcelium.d/env.d/env.history.11Nov2026_14_27_24
+s31(11Nov2026:14:27:24):  xrun -64bit tb.sv arbitro_sintetizado.v fast_vdd1v0_basicCells_hvt.v -gui -access rw -top tb 

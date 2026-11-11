@@ -20,7 +20,7 @@ module arbitro(req, grant, grant_num, available);
   NOR3XLHVT g148__5107(.A (req[0]), .B (req[1]), .C (grant_num[1]), .Y
        (available));
   OR2XLHVT g149__6260(.A (req[3]), .B (n_1), .Y (grant_num[0]));
-  NOR2BX1HVT g150__4319(.AN (req[1]), .B (grant_num[1]), .Y (grant[1]));
+  NOR2BX1HVT g150__4319(.AN (req[1]), .B (grant_num[1]), .Y (grant[1])); 
   NOR2BX1HVT g152__8428(.AN (req[1]), .B (req[2]), .Y (n_1));
   NOR2BX1HVT g151__5526(.AN (req[2]), .B (req[3]), .Y (grant[2]));
   OR2X1HVT g153__6783(.A (req[2]), .B (req[3]), .Y (grant_num[1]));

@@ -1,0 +1,27 @@
+======================================================================
+
+Annotating SDF timing data:
+  Compiled SDF file:     atrasos_arbitro.sdf.X
+  Log file:              sdf_log.txt
+  Backannotation scope:  tb.arb_dut
+  Configuration file:    
+  MTM control:           MINIMUM
+  Scale factors:         
+  Scale type:            
+
+Time units: 1ps
+
+xmelab: *W,SDFINF: Instance g147__2398 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 15>.
+xmelab: *W,SDFINF: Instance g147__2398 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 15>.
+xmelab: *W,SDFINF: Instance g148__5107 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 29>.
+xmelab: *W,SDFINF: Instance g148__5107 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 29>.
+xmelab: *W,SDFINF: Instance g149__6260 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 43>.
+xmelab: *W,SDFINF: Instance g149__6260 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 43>.
+xmelab: *W,SDFINF: Instance g150__4319 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 55>.
+xmelab: *W,SDFINF: Instance g150__4319 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 55>.
+xmelab: *W,SDFINF: Instance g152__8428 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 67>.
+xmelab: *W,SDFINF: Instance g152__8428 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 67>.
+xmelab: *W,SDFINF: Instance g151__5526 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 79>.
+xmelab: *W,SDFINF: Instance g151__5526 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 79>.
+xmelab: *W,SDFINF: Instance g153__6783 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 91>.
+xmelab: *W,SDFINF: Instance g153__6783 not found at scope level <top-level> <./atrasos_arbitro.sdf, line 91>.

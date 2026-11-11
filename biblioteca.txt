@@ -1,2 +1,3 @@
 /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045_hvt/timing/fast_vdd1v0_basicCells_hvt.lib
+/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045_hvt/verilog/fast_vdd1v0_basicCells_hvt.v
 
