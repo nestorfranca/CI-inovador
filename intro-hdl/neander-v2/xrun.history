@@ -1,0 +1,30 @@
+#e1(12Nov2026:16:48:25): source ./xcelium.d/env.d/env.history.12Nov2026_16_48_25
+s1(12Nov2026:16:48:25):  xrun -64bit tb.sv 
+#e2(12Nov2026:16:49:25): source ./xcelium.d/env.d/env.history.12Nov2026_16_49_25
+s2(12Nov2026:16:49:25):  xrun -64bit tb.sv 
+#e3(12Nov2026:16:49:29): source ./xcelium.d/env.d/env.history.12Nov2026_16_49_29
+s3(12Nov2026:16:49:29):  xrun -64bit tb.sv 
+#e4(12Nov2026:16:50:18): source ./xcelium.d/env.d/env.history.12Nov2026_16_50_18
+s4(12Nov2026:16:50:18):  xrun -64bit tb.sv 
+#e5(12Nov2026:16:51:59): source ./xcelium.d/env.d/env.history.12Nov2026_16_51_59
+s5(12Nov2026:16:51:59):  xrun -64bit tb.sv 
+#e6(12Nov2026:16:52:24): source ./xcelium.d/env.d/env.history.12Nov2026_16_52_24
+s6(12Nov2026:16:52:24):  xrun -64bit tb.sv 
+#e7(12Nov2026:16:54:46): source ./xcelium.d/env.d/env.history.12Nov2026_16_54_46
+s7(12Nov2026:16:54:46):  xrun -64bit tb.sv 
+#e8(12Nov2026:16:54:50): source ./xcelium.d/env.d/env.history.12Nov2026_16_54_50
+s8(12Nov2026:16:54:50):  xrun -64bit tb.sv 
+#e9(12Nov2026:17:02:48): source ./xcelium.d/env.d/env.history.12Nov2026_17_02_48
+s9(12Nov2026:17:02:48):  xrun -64bit tb.sv 
+#e10(12Nov2026:17:04:09): source ./xcelium.d/env.d/env.history.12Nov2026_17_04_09
+s10(12Nov2026:17:04:09):  xrun -64bit tb.sv 
+#e11(12Nov2026:17:04:54): source ./xcelium.d/env.d/env.history.12Nov2026_17_04_54
+s11(12Nov2026:17:04:54):  xrun -64bit tb.sv 
+#e12(12Nov2026:17:07:08): source ./xcelium.d/env.d/env.history.12Nov2026_17_07_08
+s12(12Nov2026:17:07:08):  xrun -64bit tb.sv 
+#e13(12Nov2026:17:09:21): source ./xcelium.d/env.d/env.history.12Nov2026_17_09_21
+s13(12Nov2026:17:09:21):  xrun -64bit tb.sv 
+#e14(12Nov2026:17:09:29): source ./xcelium.d/env.d/env.history.12Nov2026_17_09_29
+s14(12Nov2026:17:09:29):  xrun -64bit tb.sv 
+#e15(12Nov2026:17:10:16): source ./xcelium.d/env.d/env.history.12Nov2026_17_10_16
+s15(12Nov2026:17:10:16):  xrun -64bit tb.sv 

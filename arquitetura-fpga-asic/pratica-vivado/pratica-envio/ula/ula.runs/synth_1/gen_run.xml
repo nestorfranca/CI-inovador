@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1794340790">
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1794487130">
   <File Type="VDS-TIMINGSUMMARY" Name="ula_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="ula.dcp"/>
   <File Type="RDS-UTIL-PB" Name="ula_utilization_synth.pb"/>
   <File Type="RDS-UTIL" Name="ula_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="ula_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="ula.vds"/>
+  <File Type="REPORTS-TCL" Name="ula_reports.tcl"/>
   <File Type="VDS-TIMING-PB" Name="ula_timing_summary_synth.pb"/>
   <File Type="PA-TCL" Name="ula.tcl"/>
-  <File Type="REPORTS-TCL" Name="ula_reports.tcl"/>
-  <File Type="RDS-RDS" Name="ula.vds"/>
-  <File Type="RDS-PROPCONSTRS" Name="ula_drc_synth.rpt"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/ula.sv">
@@ -43,9 +43,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
     <Step Id="synth_design"/>
   </Strategy>
 </GenRun>

@@ -3,8 +3,8 @@
 # SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Wed Nov 11 15:58:24 2026
-# Process ID         : 1519547
+# Start of session at: Thu Nov 12 09:29:17 2026
+# Process ID         : 1595960
 # Current directory  : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula
 # Command line       : vivado
 # Log file           : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/vivado.log
@@ -19,8 +19,34 @@
 # Host memory        : 33109 MB
 # Swap memory        : 16756 MB
 # Total Virtual      : 49866 MB
-# Available Virtual  : 38117 MB
+# Available Virtual  : 43845 MB
 #-----------------------------------------------------------
 start_gui
 open_project /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.xpr
 update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 10
+wait_on_run synth_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+open_run synth_1 -name synth_1
+launch_simulation
+source ula.tcl
+current_design rtl_1
+write_schematic -format pdf -orientation portrait /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/schematic.pdf
+current_design synth_1
+reset_run impl_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+close_design
+open_run impl_1
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_ula
+current_design rtl_1
+report_utilization -file utilizacao_recursos.rpt
+cd
+cd open
+ls
+current_design impl_1
+report_utilization -file utilizacao_recursos.rpt
+close_sim

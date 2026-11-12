@@ -2,13 +2,13 @@
 # General design dependent variables
 #-----------------------------------------------------------------------------
 export DESIGNS="somador" ;# put here the name of current design
-export USER=?????? ;# put here YOUR user name at this machine
+export USER=aluno ;# put here YOUR user name at this machine
 export COURSE= ;# put the course name or nothing
-export PROJECT_DIR=/home/${COURSE}${USER}/projetos/${DESIGNS}
+export PROJECT_DIR=/home/${COURSE}${USER}/njr/CI-inovador/projeto-fisico/lab01/${DESIGNS}
 export BACKEND_DIR=${PROJECT_DIR}/backend
-export TECH_DIR=/home/tools/design_kits/cadence/GPDK045 ;# technology dependent
-export LIB_DIR=${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/timing
-export LEF_DIR=${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/lef
+export TECH_DIR=/pdks ;# technology dependent
+export LIB_DIR=${TECH_DIR}/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing
+export LEF_DIR=${TECH_DIR}/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef
 export HDL_NAME=${DESIGNS}
 export RTL_FILES="${DESIGNS}.vhd" ;# put here all project rtl files 
 export VLOG_LIST="$BACKEND_DIR/synthesis/deliverables/${DESIGNS}.v  $BACKEND_DIR/synthesis/deliverables/${DESIGNS}_io.v  $BACKEND_DIR/synthesis/deliverables/${DESIGNS}_chip.v"
@@ -77,5 +77,4 @@ cd ${PROJECT_DIR}/backend/synthesis/work
 ## apenas o programa
 #genus -abort_on_error -lic_startup Genus_Synthesis -lic_startup_options Genus_Physical_Opt -log genus -overwrite
 # programa e carrega script para síntese automatizada
-#genus -abort_on_error -lic_startup Genus_Synthesis -lic_startup_options Genus_Physical_Opt -log genus -overwrite -files ${PROJECT_DIR}/backend/synthesis/scripts/${DESIGNS}.tcl
-
+genus -abort_on_error -lic_startup Genus_Synthesis -lic_startup_options Genus_Physical_Opt -log genus -overwrite -files ${PROJECT_DIR}/backend/synthesis/scripts/${DESIGNS}.tcl

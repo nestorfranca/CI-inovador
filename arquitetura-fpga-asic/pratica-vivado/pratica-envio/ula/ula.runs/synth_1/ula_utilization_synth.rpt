@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-| Date         : Tue Nov 10 17:00:12 2026
+| Date         : Thu Nov 12 09:39:13 2026
 | Host         : lad-09 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
 | Command      : report_utilization -file ula_utilization_synth.rpt -pb ula_utilization_synth.pb
 | Design       : ula

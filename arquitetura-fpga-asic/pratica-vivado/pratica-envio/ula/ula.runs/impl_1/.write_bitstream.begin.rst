@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command=".planAhead." Owner="aluno" Host="lad-09" Pid="1245703">
-    </Process>
-</ProcessHandle>
