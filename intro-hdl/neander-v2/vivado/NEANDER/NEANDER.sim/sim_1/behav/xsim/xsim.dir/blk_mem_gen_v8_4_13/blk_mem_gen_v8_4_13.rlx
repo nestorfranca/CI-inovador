@@ -1,0 +1,5 @@
+0.7
+2020.2
+Jun 16 2026
+11:12:08
+/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.ip_user_files/ipstatic/simulation/blk_mem_gen_v8_4.v,1794591658,verilog,,,,BLK_MEM_GEN_v8_4_mem_module;BLK_MEM_GEN_v8_4_output_stage;BLK_MEM_GEN_v8_4_softecc_output_reg_stage;STATE_LOGIC_v8_4;beh_vlog_ff_ce_clr_v8_4;beh_vlog_ff_clr_v8_4;beh_vlog_ff_pre_v8_4;beh_vlog_muxf7_v8_4;blk_mem_axi_read_wrapper_beh_v8_4;blk_mem_axi_regs_fwd_v8_4;blk_mem_axi_write_wrapper_beh_v8_4;blk_mem_gen_v8_4_13;read_netlist_v8_4;write_netlist_v8_4,,uvm,../../../../../../../../../../../../Tools/vivado/2026.1/data/rsb/busdef,,,,,

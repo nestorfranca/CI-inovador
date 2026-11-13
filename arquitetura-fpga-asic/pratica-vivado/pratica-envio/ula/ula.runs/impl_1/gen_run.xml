@@ -1,121 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1794491821">
-  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
-  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-RQS" Name="ula_postroute_physopted.rqs"/>
-  <File Type="ROUTE-RQS" Name="ula_routed.rqs"/>
-  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
-  <File Type="RDI-RDI" Name="ula.vdi"/>
-  <File Type="BG-DRC" Name="ula.drc"/>
-  <File Type="BG-BGN" Name="ula.bgn"/>
-  <File Type="BITSTR-SYSDEF" Name="ula.sysdef"/>
-  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
-  <File Type="BITSTR-LTX" Name="ula.ltx"/>
-  <File Type="PL-LTX-FILE" Name="ula_pld.ltx"/>
-  <File Type="BOOT-LTX-FILE" Name="ula_boot.ltx"/>
-  <File Type="LTX-FILE" Name="ula.ltx"/>
-  <File Type="PL-BIF-FILE" Name="ula_pld.bif"/>
-  <File Type="BOOT-BIF-FILE" Name="ula_boot.bif"/>
-  <File Type="BIF-FILE" Name="ula.bif"/>
-  <File Type="MMI-FILE" Name="ula.mmi"/>
-  <File Type="RBD_FILE" Name="ula.rbd"/>
-  <File Type="NPI_FILE" Name="ula.npi"/>
+  <File Type="NOC_SOLUTION_FILE" Name="ula.ncr"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="ula.nts"/>
   <File Type="PL_UNMASK_RCDO_FILE" Name="ula_pld_unmask.rcdo"/>
   <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="ula_pld_unmask_markers.rcdo"/>
   <File Type="PL_MASK_RCDO_FILE" Name="ula_pld_mask.rcdo"/>
   <File Type="PL_MARKER_RCDO_FILE" Name="ula_pld_markers.rcdo"/>
   <File Type="PL-CLEAR-RCDO-FILE" Name="ula_pld_clear.rcdo"/>
-  <File Type="PL-RCDO-FILE" Name="ula_pld.rcdo"/>
   <File Type="PL_UNMASK_RNPI_FILE" Name="ula_pld_unmask.rnpi"/>
   <File Type="PL_SHUTDOWN_RNPI_FILE" Name="ula_pld_shutdown.rnpi"/>
   <File Type="PL_MASK_RNPI_FILE" Name="ula_pld_mask.rnpi"/>
   <File Type="PL_MARKER_RNPI_FILE" Name="ula_pld_markers.rnpi"/>
-  <File Type="PL_RNPI_FILE" Name="ula_pld.rnpi"/>
   <File Type="BOOT_MARKER_RNPI_FILE" Name="ula_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="ula_pld.rnpi"/>
   <File Type="BOOT_RNPI_FILE" Name="ula_boot.rnpi"/>
-  <File Type="MARKER-RCDO-FILE" Name="ula_markers.rcdo"/>
   <File Type="MARKER-RNPI-FILE" Name="ula_markers.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="ula_pld.rcdo"/>
+  <File Type="MARKER-RCDO-FILE" Name="ula_markers.rcdo"/>
   <File Type="RCDO-FILE" Name="ula.rcdo"/>
-  <File Type="RNPI_FILE" Name="ula.rnpi"/>
-  <File Type="CFI_FILE" Name="ula.cfi"/>
-  <File Type="RCFI_FILE" Name="ula.rcfi"/>
-  <File Type="PL-PDI-FILE" Name="ula_pld.pdi"/>
-  <File Type="BOOT-PDI-FILE" Name="ula_boot.pdi"/>
-  <File Type="PDI-FILE" Name="ula.pdi"/>
-  <File Type="BITSTR-MMI" Name="ula.mmi"/>
-  <File Type="BITSTR-BMM" Name="ula_bd.bmm"/>
-  <File Type="BITSTR-NKY" Name="ula.nky"/>
-  <File Type="BITSTR-RBT" Name="ula.rbt"/>
-  <File Type="BITSTR-MSK" Name="ula.msk"/>
-  <File Type="BG-BIN" Name="ula.bin"/>
-  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
-  <File Type="BG-XML" Name="ula.xml"/>
-  <File Type="BG-BIT" Name="ula.bit"/>
-  <File Type="NOC_SOLUTION_FILE" Name="ula.ncr"/>
-  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="ula.nts"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="ula_bus_skew_postroute_physopted.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="ula_bus_skew_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="ula_bus_skew_postroute_physopted.rpt"/>
+  <File Type="PL-LTX-FILE" Name="ula_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="ula_boot.ltx"/>
+  <File Type="LTX-FILE" Name="ula.ltx"/>
+  <File Type="PL-BIF-FILE" Name="ula_pld.bif"/>
   <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="ula_timing_summary_postroute_physopted.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="ula_timing_summary_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="ula_timing_summary_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="ula_postroute_physopt_bb.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-DCP" Name="ula_postroute_physopt.dcp"/>
-  <File Type="ROUTE-RQS-PB" Name="ula_rqs_routed.pb"/>
-  <File Type="ROUTE-BUS-SKEW-RPX" Name="ula_bus_skew_routed.rpx"/>
+  <File Type="REPORTS-TCL" Name="ula_reports.tcl"/>
+  <File Type="BITSTR-MSK" Name="ula.msk"/>
   <File Type="ROUTE-BUS-SKEW-PB" Name="ula_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="ula_bus_skew_routed.rpx"/>
   <File Type="ROUTE-BUS-SKEW" Name="ula_bus_skew_routed.rpt"/>
   <File Type="ROUTE-CLK" Name="ula_clock_utilization_routed.rpt"/>
   <File Type="ROUTE-SIMILARITY" Name="ula_incremental_reuse_routed.rpt"/>
-  <File Type="ROUTE-TIMING-RPX" Name="ula_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-TIMING-PB" Name="ula_timing_summary_routed.pb"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="ula_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="ula_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="ula_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="ula_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC" Name="ula_drc_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="ula_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="ula_power_routed.rpx"/>
+  <File Type="ROUTE-PWR" Name="ula_power_routed.rpt"/>
+  <File Type="BG-DRC" Name="ula.drc"/>
   <File Type="ROUTE-STATUS-PB" Name="ula_route_status.pb"/>
   <File Type="ROUTE-STATUS" Name="ula_route_status.rpt"/>
-  <File Type="ROUTE-PWR-RPX" Name="ula_power_routed.rpx"/>
-  <File Type="ROUTE-PWR-SUM" Name="ula_power_summary_routed.pb"/>
-  <File Type="ROUTE-PWR" Name="ula_power_routed.rpt"/>
+  <File Type="BITSTR-BMM" Name="ula_bd.bmm"/>
+  <File Type="ROUTE-TIMING-RPX" Name="ula_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="ula_timing_summary_routed.rpt"/>
+  <File Type="BG-BGN" Name="ula.bgn"/>
   <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="ula_methodology_drc_routed.pb"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="ula_methodology_drc_routed.rpx"/>
   <File Type="ROUTE-METHODOLOGY-DRC" Name="ula_methodology_drc_routed.rpt"/>
-  <File Type="ROUTE-DRC-RPX" Name="ula_drc_routed.rpx"/>
-  <File Type="ROUTE-DRC-PB" Name="ula_drc_routed.pb"/>
-  <File Type="ROUTE-DRC" Name="ula_drc_routed.rpt"/>
-  <File Type="ROUTE-UTIL-PB" Name="ula_utilization_routed.pb"/>
-  <File Type="ROUTE-UTIL" Name="ula_utilization_routed.rpt"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="ula_routed_bb.dcp"/>
+  <File Type="PA-DCP" Name="ula.dcp"/>
+  <File Type="PLACE-CTRL" Name="ula_control_sets_placed.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="ula_timing_summary_postroute_physopted.rpt"/>
+  <File Type="BITSTR-MMI" Name="ula.mmi"/>
+  <File Type="BITSTR-NKY" Name="ula.nky"/>
+  <File Type="PLACE-UTIL" Name="ula_utilization_placed.rpt"/>
+  <File Type="RDI-RDI" Name="ula.vdi"/>
+  <File Type="PLACE-UTIL-PB" Name="ula_utilization_placed.pb"/>
+  <File Type="OPT-DRC" Name="ula_drc_opted.rpt"/>
+  <File Type="PLACE-IO" Name="ula_io_placed.rpt"/>
+  <File Type="BG-BIN" Name="ula.bin"/>
+  <File Type="BITSTR-RBT" Name="ula.rbt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="ula_timing_summary_postroute_physopted.pb"/>
+  <File Type="PA-TCL" Name="ula.tcl"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="ula_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="ula_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="ula_bus_skew_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="ula.bit"/>
+  <File Type="BG-XML" Name="ula.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="ROUTE-RQS" Name="ula_routed.rqs"/>
+  <File Type="BITSTR-SYSDEF" Name="ula.sysdef"/>
+  <File Type="MMI-FILE" Name="ula.mmi"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="ula.ltx"/>
+  <File Type="BIF-FILE" Name="ula.bif"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-HWDEF" Name="ula.hwdef"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="ula_incremental_reuse_pre_placed.rpt"/>
   <File Type="ROUTE-DCP" Name="ula_routed.dcp"/>
   <File Type="ROUTE-ERROR-DCP" Name="ula_routed_error.dcp"/>
-  <File Type="PHYSOPT-TIMING" Name="ula_timing_summary_physopted.rpt"/>
-  <File Type="PHYSOPT-DRC" Name="ula_drc_physopted.rpt"/>
-  <File Type="PHYSOPT-DCP" Name="ula_physopt.dcp"/>
-  <File Type="POSTPLACE-PWROPT-TIMING" Name="ula_timing_summary_postplace_pwropted.rpt"/>
-  <File Type="POSTPLACE-PWROPT-DCP" Name="ula_postplace_pwropt.dcp"/>
-  <File Type="PLACE-RQA-PB" Name="ula_rqa_placed.pb"/>
-  <File Type="PLACE-TIMING" Name="ula_timing_summary_placed.rpt"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="ula_incremental_reuse_pre_placed.rpt"/>
-  <File Type="PLACE-SIMILARITY" Name="ula_incremental_reuse_placed.rpt"/>
-  <File Type="PLACE-CTRL" Name="ula_control_sets_placed.rpt"/>
-  <File Type="PLACE-UTIL-PB" Name="ula_utilization_placed.pb"/>
-  <File Type="PLACE-UTIL" Name="ula_utilization_placed.rpt"/>
-  <File Type="PLACE-CLK" Name="ula_clock_utilization_placed.rpt"/>
-  <File Type="PLACE-IO" Name="ula_io_placed.rpt"/>
-  <File Type="PLACE-DCP" Name="ula_placed.dcp"/>
-  <File Type="PWROPT-TIMING" Name="ula_timing_summary_pwropted.rpt"/>
-  <File Type="PWROPT-DRC" Name="ula_drc_pwropted.rpt"/>
-  <File Type="PWROPT-DCP" Name="ula_pwropt.dcp"/>
-  <File Type="OPT-RQA-PB" Name="ula_rqa_opted.pb"/>
-  <File Type="OPT-TIMING" Name="ula_timing_summary_opted.rpt"/>
-  <File Type="OPT-HWDEF" Name="ula.hwdef"/>
-  <File Type="OPT-METHODOLOGY-DRC" Name="ula_methodology_drc_opted.rpt"/>
-  <File Type="OPT-UTIL-PB" Name="ula_utilization_opted.pb"/>
-  <File Type="OPT-UTIL" Name="ula_utilization_opted.rpt"/>
-  <File Type="OPT-DRC" Name="ula_drc_opted.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="ula_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMING-PB" Name="ula_timing_summary_routed.pb"/>
   <File Type="OPT-DCP" Name="ula_opt.dcp"/>
-  <File Type="INIT-TIMING" Name="ula_timing_summary_init.rpt"/>
-  <File Type="REPORTS-TCL" Name="ula_reports.tcl"/>
-  <File Type="PA-TCL" Name="ula.tcl"/>
-  <File Type="PA-DCP" Name="ula.dcp"/>
+  <File Type="PLACE-DCP" Name="ula_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="ula_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="ula_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="ula_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="ula_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="ula_postroute_physopt_bb.dcp"/>
+  <File Type="PDI-FILE" Name="ula.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="ula_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="ula_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="ula.rcfi"/>
+  <File Type="CFI_FILE" Name="ula.cfi"/>
+  <File Type="RNPI_FILE" Name="ula.rnpi"/>
+  <File Type="NPI_FILE" Name="ula.npi"/>
+  <File Type="RBD_FILE" Name="ula.rbd"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="ula_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="BOOT-BIF-FILE" Name="ula_boot.bif"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/ula.sv">
@@ -160,5 +142,6 @@
     <Step Id="route_design"/>
     <Step Id="post_route_phys_opt_design"/>
     <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
   </Strategy>
 </GenRun>

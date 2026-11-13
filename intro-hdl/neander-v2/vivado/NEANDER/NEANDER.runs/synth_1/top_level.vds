@@ -1,0 +1,268 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Nov 13 14:41:36 2026
+# Process ID         : 2010921
+# Current directory  : /home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.runs/synth_1
+# Command line       : vivado -log top_level.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_level.tcl
+# Log file           : /home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.runs/synth_1/top_level.vds
+# Journal file       : /home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.runs/synth_1/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 2500.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 36277 MB
+#-----------------------------------------------------------
+source top_level.tcl -notrace
+Command: synth_design -top top_level -part xc7a100tcsg324-1
+Starting synth_design
+INFO: [IP_Flow 19-2162] IP 'blk_mem_gen_0' is locked:
+* Current project part 'xc7a100tcsg324-1' and the part 'xc7vx485tffg1157-1' used to customize the IP 'blk_mem_gen_0' do not match.
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2011023
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2649.785 ; gain = 516.758 ; free physical = 1760 ; free virtual = 33262
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_level' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'controler' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'time_reg' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'time_reg' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'controler' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'memory' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.runs/synth_1/.Xil/Vivado-2010921-lad-09/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.runs/synth_1/.Xil/Vivado-2010921-lad-09/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'memory' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'REM' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'REM' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'RDM' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'RDM' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'AC' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv:22]
+INFO: [Synth 8-6155] done synthesizing module 'AC' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'pc' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'pc' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'ula' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'ula' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'top_level' (0#1) [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:23]
+WARNING: [Synth 8-7129] Port RDM_instruction[3] in module controler is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RDM_instruction[2] in module controler is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RDM_instruction[1] in module controler is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RDM_instruction[0] in module controler is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2740.754 ; gain = 607.727 ; free physical = 1681 ; free virtual = 33184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2752.629 ; gain = 619.602 ; free physical = 1675 ; free virtual = 33178
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2752.629 ; gain = 619.602 ; free physical = 1675 ; free virtual = 33178
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2752.629 ; gain = 0.000 ; free physical = 1675 ; free virtual = 33177
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'memory_inst/bram_inst'
+Finished Parsing XDC File [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'memory_inst/bram_inst'
+Parsing XDC File [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/constrs_1/new/nexys_a7.xdc]
+Finished Parsing XDC File [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/constrs_1/new/nexys_a7.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/constrs_1/new/nexys_a7.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_level_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_level_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.367 ; gain = 0.000 ; free physical = 1694 ; free virtual = 33196
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.402 ; gain = 0.000 ; free physical = 1694 ; free virtual = 33196
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'memory_inst/bram_inst' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2845.402 ; gain = 712.375 ; free physical = 1643 ; free virtual = 33146
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2853.371 ; gain = 720.344 ; free physical = 1643 ; free virtual = 33146
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2853.371 ; gain = 720.344 ; free physical = 1643 ; free virtual = 33146
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2853.371 ; gain = 720.344 ; free physical = 1642 ; free virtual = 33145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    8 Bit       Adders := 2     
+	   3 Input    8 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 5     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 5     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2853.371 ; gain = 720.344 ; free physical = 1637 ; free virtual = 33145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2940.371 ; gain = 807.344 ; free physical = 1556 ; free virtual = 33036
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2964.402 ; gain = 831.375 ; free physical = 1534 ; free virtual = 33014
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2972.410 ; gain = 839.383 ; free physical = 1526 ; free virtual = 33006
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1358 ; free virtual = 32838
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1358 ; free virtual = 32838
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1357 ; free virtual = 32838
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1357 ; free virtual = 32838
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1357 ; free virtual = 32838
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1357 ; free virtual = 32838
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_0 |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |blk_mem_gen |     1|
+|2     |BUFG        |     1|
+|3     |CARRY4      |     4|
+|4     |LUT1        |     1|
+|5     |LUT2        |    18|
+|6     |LUT3        |    17|
+|7     |LUT4        |    10|
+|8     |LUT5        |    34|
+|9     |LUT6        |    14|
+|10    |MUXF7       |     8|
+|11    |FDRE        |    45|
+|12    |IBUF        |     2|
+|13    |OBUF        |     1|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.223 ; gain = 1025.195 ; free physical = 1357 ; free virtual = 32838
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 3158.223 ; gain = 932.422 ; free physical = 1357 ; free virtual = 32838
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 3158.230 ; gain = 1025.195 ; free physical = 1357 ; free virtual = 32838
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3158.230 ; gain = 0.000 ; free physical = 1357 ; free virtual = 32838
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3214.250 ; gain = 0.000 ; free physical = 1514 ; free virtual = 32994
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d5b5e77
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+37 Infos, 5 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:17 . Memory (MB): peak = 3214.285 ; gain = 1245.312 ; free physical = 1513 ; free virtual = 32994
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1980.162; main = 1980.162; forked = 279.812
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4545.434; main = 3214.254; forked = 1684.059
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3238.262 ; gain = 0.000 ; free physical = 1513 ; free virtual = 32994
+INFO: [Common 17-1381] The checkpoint '/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.runs/synth_1/top_level.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_level_utilization_synth.rpt -pb top_level_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 13 14:41:57 2026...
