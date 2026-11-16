@@ -1,0 +1,2 @@
+#e1(16Nov2026:13:58:21): source ./xcelium.d/env.d/env.history.16Nov2026_13_58_21
+s1(16Nov2026:13:58:21):  xrun -64bit -sv ../tb/counter_tb.sv ../source/counter.sv 

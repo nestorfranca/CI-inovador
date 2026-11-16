@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-| Date         : Fri Nov 13 14:42:21 2026
+| Date         : Mon Nov 16 10:52:43 2026
 | Host         : lad-09 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
 | Command      : report_control_sets -verbose -file top_level_control_sets_placed.rpt
 | Design       : top_level
@@ -63,7 +63,7 @@ Table of Contents
 | No           | Yes                   | No                     |               0 |            0 |
 | Yes          | No                    | No                     |               0 |            0 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |              44 |           17 |
+| Yes          | Yes                   | No                     |              44 |           22 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -75,11 +75,11 @@ Table of Contents
 +----------------+----------------------------------------------------------+-------------------------------------------------+------------------+----------------+--------------+
 |  clk_IBUF_BUFG |                                                          |                                                 |                1 |              1 |         1.00 |
 |  clk_IBUF_BUFG | controler_inst/time_reg_inst/E[0]                        | pc_inst/SR[0]                                   |                1 |              4 |         4.00 |
-|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out[7]_i_2_n_0          | controler_inst/time_reg_inst/reg_out[7]_i_1_n_0 |                2 |              7 |         3.50 |
-|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out_reg[3]_3            | pc_inst/SR[0]                                   |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out[7]_i_2_n_0          | controler_inst/time_reg_inst/reg_out[7]_i_1_n_0 |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out_reg[3]_3            | pc_inst/SR[0]                                   |                5 |              8 |         1.60 |
 |  clk_IBUF_BUFG | controler_inst/time_reg_inst/instruction_reg_reg[0]_0[0] | pc_inst/SR[0]                                   |                1 |              8 |         8.00 |
-|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out_reg[3]_2[0]         | pc_inst/SR[0]                                   |                4 |              8 |         2.00 |
-|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out_reg[3]_1[0]         | pc_inst/SR[0]                                   |                6 |              9 |         1.50 |
+|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out_reg[3]_2[0]         | pc_inst/SR[0]                                   |                6 |              8 |         1.33 |
+|  clk_IBUF_BUFG | controler_inst/time_reg_inst/reg_out_reg[3]_1[0]         | pc_inst/SR[0]                                   |                5 |              9 |         1.80 |
 +----------------+----------------------------------------------------------+-------------------------------------------------+------------------+----------------+--------------+
 
 

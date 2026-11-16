@@ -21,8 +21,10 @@
 
 
 module top_level (
-    input   logic   clk, rst_n,
-    output  logic   led
+    input   logic         clk, rst_n,
+    output  logic         led,
+    output  logic [7:0]   ac_out,
+    output  logic [6:0]   pc_out
 );
 
     logic rst;
@@ -129,5 +131,7 @@ module top_level (
         .ULA_out(result_ULA) 
     );
     
-    assign led = (AC_out == 8'h08);
+    assign ac_out = AC_out;
+    assign pc_out = next_address[6:0];
+    assign led    = (AC_out == 8'h08);
 endmodule

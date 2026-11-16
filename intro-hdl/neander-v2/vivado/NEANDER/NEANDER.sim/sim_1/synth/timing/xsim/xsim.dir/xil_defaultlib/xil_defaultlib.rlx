@@ -1,0 +1,6 @@
+0.7
+2020.2
+Jun 16 2026
+11:12:08
+/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.sim/sim_1/synth/timing/xsim/tb_top_level_time_synth.v,1794833504,verilog,,,,AC;RDM;REM;blk_mem_gen_0;blk_mem_gen_0_blk_mem_gen_generic_cstr;blk_mem_gen_0_blk_mem_gen_prim_width;blk_mem_gen_0_blk_mem_gen_prim_wrapper_init;blk_mem_gen_0_blk_mem_gen_top;blk_mem_gen_0_blk_mem_gen_v8_4_13;blk_mem_gen_0_blk_mem_gen_v8_4_13_synth;controler;glbl;memory;pc;time_reg;top_level;ula,,uvm,../../../../../../../../../../../../../Tools/vivado/2026.1/data/rsb/busdef,,,,,
+/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv,1794833272,systemVerilog,,,,tb_top_level,,uvm,../../../../../../../../../../../../../Tools/vivado/2026.1/data/rsb/busdef,,,,,

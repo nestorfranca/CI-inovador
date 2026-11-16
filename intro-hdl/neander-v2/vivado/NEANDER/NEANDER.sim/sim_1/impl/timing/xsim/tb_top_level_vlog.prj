@@ -1,0 +1,9 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../../../../../Tools/vivado/2026.1/data/rsb/busdef" \
+"tb_top_level_time_impl.v" \
+
+sv xil_defaultlib  --include "../../../../../../../../../../../../../Tools/vivado/2026.1/data/rsb/busdef" \
+"../../../../../NEANDER.srcs/sim_1/new/tb_top_level.sv" \
+
+# Do not sort compile order
+nosort
