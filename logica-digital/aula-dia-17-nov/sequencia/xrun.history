@@ -1,0 +1,22 @@
+#e1(17Nov2026:09:48:44): source ./xcelium.d/env.d/env.history.17Nov2026_09_48_44
+s1(17Nov2026:09:48:44):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e2(17Nov2026:09:50:50): source ./xcelium.d/env.d/env.history.17Nov2026_09_50_50
+s2(17Nov2026:09:50:50):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e3(17Nov2026:09:51:03): source ./xcelium.d/env.d/env.history.17Nov2026_09_51_03
+s3(17Nov2026:09:51:03):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e4(17Nov2026:09:52:27): source ./xcelium.d/env.d/env.history.17Nov2026_09_52_27
+s4(17Nov2026:09:52:27):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e5(17Nov2026:09:53:31): source ./xcelium.d/env.d/env.history.17Nov2026_09_53_31
+s5(17Nov2026:09:53:31):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e6(17Nov2026:09:55:01): source ./xcelium.d/env.d/env.history.17Nov2026_09_55_01
+s6(17Nov2026:09:55:01):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e7(17Nov2026:10:03:03): source ./xcelium.d/env.d/env.history.17Nov2026_10_03_03
+s7(17Nov2026:10:03:03):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e8(17Nov2026:10:04:19): source ./xcelium.d/env.d/env.history.17Nov2026_10_04_19
+s8(17Nov2026:10:04:19):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e9(17Nov2026:10:17:13): source ./xcelium.d/env.d/env.history.17Nov2026_10_17_13
+s9(17Nov2026:10:17:13):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e10(17Nov2026:10:17:57): source ./xcelium.d/env.d/env.history.17Nov2026_10_17_57
+s10(17Nov2026:10:17:57):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e11(17Nov2026:10:23:38): source ./xcelium.d/env.d/env.history.17Nov2026_10_23_38
+s11(17Nov2026:10:23:38):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
