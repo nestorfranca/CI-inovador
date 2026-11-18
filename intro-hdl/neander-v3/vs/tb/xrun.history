@@ -1,0 +1,2 @@
+#e1(18Nov2026:09:35:22): source ./xcelium.d/env.d/env.history.18Nov2026_09_35_22
+s1(18Nov2026:09:35:22):  xrun -64bit tb.sv ../scr/top_level.sv 

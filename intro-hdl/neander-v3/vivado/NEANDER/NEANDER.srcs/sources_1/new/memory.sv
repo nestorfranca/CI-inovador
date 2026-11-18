@@ -30,7 +30,7 @@ module memory (
     assign clk_neg = ~clk;
     
     blk_mem_gen_0 bram_inst (
-        .clka  (clk),
+        .clka  (clk_neg),
         .wea   (write),
         .addra (address_in),
         .dina  (mem_in_RDM),

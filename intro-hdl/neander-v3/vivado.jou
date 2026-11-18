@@ -1,0 +1,94 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Nov 18 08:42:20 2026
+# Process ID         : 2611715
+# Current directory  : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3
+# Command line       : vivado
+# Log file           : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado.log
+# Journal file       : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 976.425 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 39870 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_top_level.tcl
+current_wave_config {Untitled 1}
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+run all
+run all
+close_sim
+launch_simulation
+source tb_top_level.tcl
+current_wave_config {}
+add_wave {{/tb_top_level/dut/AC_out}} 
+close_sim
+launch_simulation
+source tb_top_level.tcl
+close_sim
+launch_simulation
+source tb_top_level.tcl
+current_wave_config {Untitled 4}
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+run all
+reset_run blk_mem_gen_0_synth_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+open_run impl_1
+launch_simulation -mode post-implementation -type timing
+reset_run impl_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+refresh_design
+launch_simulation -mode post-implementation -type timing
+source tb_top_level.tcl
+current_wave_config {Untitled 5}
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+run all
+current_sim simulation_4
+close_sim
+launch_simulation
+source tb_top_level.tcl
+current_wave_config {Untitled 6}
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+run all
+current_sim simulation_5
+close_sim
+launch_simulation -mode post-implementation -type timing
+source tb_top_level.tcl
+close_sim
+launch_simulation -mode post-implementation -type timing
+source tb_top_level.tcl
+current_wave_config {Untitled 8}
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+run all
+open_run synth_1 -name synth_1
+save_wave_config {/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg}
+add_files -fileset sim_1 -norecurse /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg
+set_property xsim.view /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg [get_filesets sim_1]
+close_sim
+save_wave_config {/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_behav.wcfg}
+add_files -fileset sim_1 -norecurse /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_behav.wcfg
+set_property xsim.view {/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_behav.wcfg} [get_filesets sim_1]
+close_sim

@@ -31,7 +31,8 @@
 // `include "top_level.sv"
 
 module top_level (
-    input   logic   clk, rst_n
+    input   logic   clk, rst_n,
+    output  logic   led  
 );
  
     logic rst;
@@ -133,5 +134,9 @@ module top_level (
         .AC_in(AC_out),
         .ULA_out(result_ULA) 
     );
+    
+    always_ff @(posedge clk or negedge rst_n)
+    if (!rst_n)                led <= 1'b0;
+    else if (AC_out == 8'h08)  led <= 1'b1;
 
 endmodule

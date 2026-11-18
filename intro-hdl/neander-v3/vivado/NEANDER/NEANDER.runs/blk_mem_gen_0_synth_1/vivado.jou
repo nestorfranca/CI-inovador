@@ -1,24 +1,24 @@
 #-----------------------------------------------------------
 # Vivado v2026.1 (64-bit)
-# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Wed Nov 18 00:05:06 2026
-# Process ID         : 11132
-# Current directory  : C:/Users/nesto/Documents/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1
-# Command line       : vivado.exe -log blk_mem_gen_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source blk_mem_gen_0.tcl
-# Log file           : C:/Users/nesto/Documents/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1/blk_mem_gen_0.vds
-# Journal file       : C:/Users/nesto/Documents/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1\vivado.jou
-# Running On         : NJR
-# Platform           : Windows 11
-# Operating System   : 26300
-# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
-# CPU Frequency      : 2688 MHz
-# CPU Physical cores : 6
-# CPU Logical cores  : 12
-# Host memory        : 16931 MB
-# Swap memory        : 4563 MB
-# Total Virtual      : 21495 MB
-# Available Virtual  : 2983 MB
+# Start of session at: Wed Nov 18 08:55:03 2026
+# Process ID         : 2619056
+# Current directory  : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1
+# Command line       : vivado -log blk_mem_gen_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source blk_mem_gen_0.tcl
+# Log file           : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1/blk_mem_gen_0.vds
+# Journal file       : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 2500.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 38747 MB
 #-----------------------------------------------------------
 source blk_mem_gen_0.tcl -notrace

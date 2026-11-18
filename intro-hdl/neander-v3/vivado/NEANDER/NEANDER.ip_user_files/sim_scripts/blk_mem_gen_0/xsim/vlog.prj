@@ -1,4 +1,4 @@
-verilog xil_defaultlib -i "../../../../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+verilog xil_defaultlib -i "../../../../../../../../../../../../Tools/vivado/2026.1/data/rsb/busdef" \
 "../../../../NEANDER.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" \
 
 verilog xil_defaultlib "glbl.v"
