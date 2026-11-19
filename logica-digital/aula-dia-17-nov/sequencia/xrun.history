@@ -20,3 +20,5 @@ s9(17Nov2026:10:17:13):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui
 s10(17Nov2026:10:17:57):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
 #e11(17Nov2026:10:23:38): source ./xcelium.d/env.d/env.history.17Nov2026_10_23_38
 s11(17Nov2026:10:23:38):  xrun -64bit tb.sv seq_a_b.sv -access rw -gui 
+#e12(19Nov2026:16:47:36): source ./xcelium.d/env.d/env.history.19Nov2026_16_47_36
+s12(19Nov2026:16:47:36):  xrun -64bit tb.sv seq_a_b.sv 
