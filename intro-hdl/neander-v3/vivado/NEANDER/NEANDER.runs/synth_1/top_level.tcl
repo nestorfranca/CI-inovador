@@ -57,6 +57,7 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param chipscope.maxJobs 5
+set_param dlyest.enablePhysicalLayerCollector 0
 set_param general.usePosixSpawnForFork 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
@@ -75,6 +76,9 @@ set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 add_files /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/memory/bram_init.coe
+add_files /home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/memoria/bram_init.coe
+add_files {{/home/aluno/njr/CI-inovador/intro-hdl/codigos neander/programas/neander_sub.coe}}
+add_files /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vs/bit_test/neander.coe
 read_verilog -library xil_defaultlib -sv {
   /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv
   /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv

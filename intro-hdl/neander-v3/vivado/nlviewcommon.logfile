@@ -1,7 +1,7 @@
 # Copyright (C) 2022-2024, Altair Engineering Inc.
 # Copyright (C) 1994-2022, Concept Engineering GmbH.
 # All Rights Reserved.  Cmd=logfile.
-# Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
+# Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0 TLS
 # License cookie [G|T|S|B|*] for HR="Xilinx Inc."
 # -----------------------------------------------------------------------------
 # dbg -netnet 10
@@ -545,11 +545,11 @@ attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @name web[0:0]
 attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @color #A9A9A9
 increment -const
 show
-# Starting Split Pages                                                  264.69
-# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  264.69
-# End of Split Pages                                                    264.69
-# Generating  Page 1:    1 Comps,    0 Nets                             264.69
-# End of Generating  Page 1                                             264.69
+# Starting Split Pages                                                  740.72
+# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  740.72
+# End of Split Pages                                                    740.72
+# Generating  Page 1:    1 Comps,    0 Nets                             740.72
+# End of Generating  Page 1                                             740.72
 scrollpos 144 176
 #CMD bind click-1 -action {}
 property showcellname false
@@ -1032,11 +1032,11 @@ attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @name web[0:0]
 attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @color #A9A9A9
 increment -const
 show
-# Starting Split Pages                                                  264.69
-# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  264.69
-# End of Split Pages                                                    264.69
-# Generating  Page 1:    1 Comps,    0 Nets                             264.69
-# End of Generating  Page 1                                             264.69
+# Starting Split Pages                                                  740.77
+# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  740.77
+# End of Split Pages                                                    740.77
+# Generating  Page 1:    1 Comps,    0 Nets                             740.77
+# End of Generating  Page 1                                             740.77
 {search -exact pin blk_mem_gen_0 AXI_SLAVE_S_AXI.s_axi_araddr}
 #ERR unknown command "search -exact pin blk_mem_gen_0 AXI_SLAVE_S_AXI.s_axi_araddr", must be one of: # abbreviate argv attribute bbox begDirectAPI begGraphicExp begVDI bind callbindaction center center_objects clear convertcoords create_hier dbg edit emptypage endDirectAPI endGraphicExp endVDI flag framecoords fullfit fullpage fullscreen gctrl getplacement grestore greymode gsave highlight highlight_len ictrl increment ishidden last_selection level2x levelinfo license load load_objects loadhier logfile magnify magnifyoptions merge module move move_objects netbloc netloc npages page pages pagesize pick pickrect preplace print property redraw regenerate rename reportdevgrps reshape resplit restore resymbol save schem2symdef scrollpos search selection selection_len show source state symlib unload version wire write_edif zoom zoomrect
 {search -exact pin blk_mem_gen_0 AXI_SLAVE_S_AXI.s_axi_arburst}
@@ -1515,11 +1515,11 @@ attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @name web[0:0]
 attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @color #A9A9A9
 increment -const
 show
-# Starting Split Pages                                                  264.70
-# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  264.70
-# End of Split Pages                                                    264.70
-# Generating  Page 1:    1 Comps,    0 Nets                             264.70
-# End of Generating  Page 1                                             264.70
+# Starting Split Pages                                                  740.83
+# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  740.83
+# End of Split Pages                                                    740.83
+# Generating  Page 1:    1 Comps,    0 Nets                             740.83
+# End of Generating  Page 1                                             740.83
 scrollpos 144 176
 fullfit
 scrollpos 11 -114
@@ -2003,11 +2003,11 @@ attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @name web[0:0]
 attribute {pin blk_mem_gen_0 BRAM_PORTB.web} -attr @color #A9A9A9
 increment -const
 show
-# Starting Split Pages                                                  265.72
-# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  265.72
-# End of Split Pages                                                    265.72
-# Generating  Page 1:    1 Comps,    0 Nets                             265.72
-# End of Generating  Page 1                                             265.72
+# Starting Split Pages                                                  744.61
+# NoSplit 1 Comps, 0 Nets 0 NetBundles                                  744.61
+# End of Split Pages                                                    744.61
+# Generating  Page 1:    1 Comps,    0 Nets                             744.61
+# End of Generating  Page 1                                             744.61
 scrollpos -57 -154
 fullfit
 scrollpos 12 -100

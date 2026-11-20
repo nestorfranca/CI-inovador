@@ -17,7 +17,7 @@ module memory (
 
     initial begin
         if (!$value$plusargs("HEX=%s", hex_file))
-            hex_file = "../bit_test/program.hex";    // padrão, relativo a testbench/
+            hex_file = "../bit_test/program_sub.hex";    // padrão, relativo a testbench/
         $readmemh(hex_file, memory_array);
     end
     

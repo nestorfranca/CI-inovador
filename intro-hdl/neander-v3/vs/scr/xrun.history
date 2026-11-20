@@ -1,0 +1,32 @@
+#e1(20Nov2026:10:06:23): source ./xcelium.d/env.d/env.history.20Nov2026_10_06_23
+s1(20Nov2026:10:06:23):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e2(20Nov2026:10:07:05): source ./xcelium.d/env.d/env.history.20Nov2026_10_07_05
+s2(20Nov2026:10:07:05):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e3(20Nov2026:10:07:25): source ./xcelium.d/env.d/env.history.20Nov2026_10_07_25
+s3(20Nov2026:10:07:25):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e4(20Nov2026:10:07:56): source ./xcelium.d/env.d/env.history.20Nov2026_10_07_56
+s4(20Nov2026:10:07:56):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e5(20Nov2026:10:08:05): source ./xcelium.d/env.d/env.history.20Nov2026_10_08_05
+s5(20Nov2026:10:08:05):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e6(20Nov2026:10:08:15): source ./xcelium.d/env.d/env.history.20Nov2026_10_08_15
+s6(20Nov2026:10:08:15):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e7(20Nov2026:10:10:23): source ./xcelium.d/env.d/env.history.20Nov2026_10_10_23
+s7(20Nov2026:10:10:23):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e8(20Nov2026:10:12:31): source ./xcelium.d/env.d/env.history.20Nov2026_10_12_31
+s8(20Nov2026:10:12:31):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e9(20Nov2026:10:13:44): source ./xcelium.d/env.d/env.history.20Nov2026_10_13_44
+s9(20Nov2026:10:13:44):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e10(20Nov2026:10:15:39): source ./xcelium.d/env.d/env.history.20Nov2026_10_15_39
+s10(20Nov2026:10:15:39):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e11(20Nov2026:10:17:29): source ./xcelium.d/env.d/env.history.20Nov2026_10_17_29
+s11(20Nov2026:10:17:29):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e12(20Nov2026:10:26:53): source ./xcelium.d/env.d/env.history.20Nov2026_10_26_53
+s12(20Nov2026:10:26:53):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e13(20Nov2026:10:29:19): source ./xcelium.d/env.d/env.history.20Nov2026_10_29_19
+s13(20Nov2026:10:29:19):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e14(20Nov2026:10:29:58): source ./xcelium.d/env.d/env.history.20Nov2026_10_29_58
+s14(20Nov2026:10:29:58):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e15(20Nov2026:10:30:22): source ./xcelium.d/env.d/env.history.20Nov2026_10_30_22
+s15(20Nov2026:10:30:22):  xrun -64bit ../tb/tb.sv top_level.sv 
+#e16(20Nov2026:10:30:44): source ./xcelium.d/env.d/env.history.20Nov2026_10_30_44
+s16(20Nov2026:10:30:44):  xrun -64bit ../tb/tb.sv top_level.sv 

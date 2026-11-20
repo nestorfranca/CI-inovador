@@ -19,7 +19,7 @@ module tb_top_level;
         @(posedge clk);
         #2 rst = 1;
 
-        #2000;
+        #297;
         $display("fim: led = %b", led);
         $finish;
     end

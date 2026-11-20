@@ -17,12 +17,12 @@ module tb();
   initial clk = 0;
   always #5 clk = ~clk;
 
-  // Uma linha por instrução, no início de T0
-  always @(negedge clk)
+  always @(negedge clk) begin
     if (rst === 1'b0 && T[0] === 1'b1 && !fim) begin
       $display("%t | PC=%h AC=%h N=%b Z=%b", $time, pc_v, ac_v, N_v, Z_v);
-      if (pc_v === 8'h1E) fim = 1;
+      if (dut.memory_inst.memory_array[pc_v] === 8'hF0) fim = 1;   // chegou no HLT
     end
+  end
 
   initial begin
     $timeformat(-9, 0, " ns", 8);

@@ -1,15 +1,30 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="2619647" HostCore="20" HostMemory="32333784">
+    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="2916192" HostCore="20" HostMemory="32333784">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="2626459" HostCore="20" HostMemory="32333784">
+    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="2929563" HostCore="20" HostMemory="32333784">
     </Process>
 </ProcessHandle>
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="2641818" HostCore="20" HostMemory="32333784">
+    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="2969268" HostCore="20" HostMemory="32333784">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="3036441" HostCore="20" HostMemory="32333784">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="3054161" HostCore="20" HostMemory="32333784">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="aluno" Host="lad-09" Pid="3080670" HostCore="20" HostMemory="32333784">
     </Process>
 </ProcessHandle>

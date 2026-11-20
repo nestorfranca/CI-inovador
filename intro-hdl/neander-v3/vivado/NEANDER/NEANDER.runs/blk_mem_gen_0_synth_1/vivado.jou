@@ -3,8 +3,8 @@
 # SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Wed Nov 18 08:55:03 2026
-# Process ID         : 2619056
+# Start of session at: Fri Nov 20 13:23:38 2026
+# Process ID         : 3034074
 # Current directory  : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1
 # Command line       : vivado -log blk_mem_gen_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source blk_mem_gen_0.tcl
 # Log file           : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1/blk_mem_gen_0.vds
@@ -13,12 +13,12 @@
 # Platform           : Rocky
 # Operating System   : Rocky Linux release 8.10 (Green Obsidian)
 # Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
-# CPU Frequency      : 2500.000 MHz
+# CPU Frequency      : 1039.772 MHz
 # CPU Physical cores : 14
 # CPU Logical cores  : 20
 # Host memory        : 33109 MB
 # Swap memory        : 16756 MB
 # Total Virtual      : 49866 MB
-# Available Virtual  : 38747 MB
+# Available Virtual  : 37620 MB
 #-----------------------------------------------------------
 source blk_mem_gen_0.tcl -notrace
