@@ -1,0 +1,29 @@
+localparam int T_VERDE_R1 = 20;
+localparam int T_VERDE_R2 = 30;
+localparam int T_AMARELO  = 5;   // o enunciado não especifica, ajuste
+localparam int T_PED      = 15;
+
+logic [4:0] contador;
+logic [4:0] duracao;
+logic       fim_contagem;
+
+// duração do estado atual
+always_comb begin
+    case (estado_atual)
+        R1_verm_R2_verde_ped_verm:   duracao = T_VERDE_R2;
+        R1_verm_R2_amarelo_ped_verm: duracao = T_AMARELO;
+        R1_verde_R2_verm_ped_verm:   duracao = T_VERDE_R1;
+        R1_amarelo_R2_verm_ped_verm: duracao = T_AMARELO;
+        R1_verm_R2_verm_ped_verde:   duracao = T_PED;
+        default:                     duracao = T_VERDE_R2;
+    endcase
+end
+
+// 1 no último segundo do estado
+assign fim_contagem = (contador == duracao - 1);
+
+// um único contador, reinicia a cada troca de estado
+always_ff @(posedge clk) begin
+    if (rst || fim_contagem) contador <= '0;
+    else                     contador <= contador + 1;
+end

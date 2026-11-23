@@ -62,14 +62,14 @@ codificador_UART U1(
     .fim(fim)
     );
     
-decodificador_UART U2(
-    .clk(clk),
-    .reset(reset),
-    .RX(TXRX_s),
-    .dado(dado_rx),
-    .dado_valido(dado_valido_rx),
-    .erro(erro_rx)
-    );
+// decodificador_UART U2(
+//     .clk(clk),
+//     .reset(reset),
+//     .RX(TXRX_s),
+//     .dado(dado_rx),
+//     .dado_valido(dado_valido_rx),
+//     .erro(erro_rx)
+//     );
     
     // Monitora saídas do codificador UART
     always@(posedge transmitindo)

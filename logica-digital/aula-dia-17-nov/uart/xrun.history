@@ -1,0 +1,4 @@
+#e1(23Nov2026:14:21:22): source ./xcelium.d/env.d/env.history.23Nov2026_14_21_22
+s1(23Nov2026:14:21:22):  xrun -64bit tb_uart.sv codificador_UART.sv -access rw -gui 
+#e2(23Nov2026:14:22:55): source ./xcelium.d/env.d/env.history.23Nov2026_14_22_55
+s2(23Nov2026:14:22:55):  xrun -64bit tb_uart.sv codificador_UART.sv -access rw -gui 

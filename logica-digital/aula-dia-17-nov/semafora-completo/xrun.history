@@ -1,0 +1,8 @@
+#e1(23Nov2026:14:05:10): source ./xcelium.d/env.d/env.history.23Nov2026_14_05_10
+s1(23Nov2026:14:05:10):  xrun -64bit tb.sv semaforo.sv -access rw -gui 
+#e2(23Nov2026:16:50:10): source ./xcelium.d/env.d/env.history.23Nov2026_16_50_10
+s2(23Nov2026:16:50:10):  xrun -64bit tb.sv semafora_netlist.sv fast_vdd1v0_basicCells_hvt.v 
+#e3(23Nov2026:16:54:07): source ./xcelium.d/env.d/env.history.23Nov2026_16_54_07
+s3(23Nov2026:16:54:07):  xrun -64bit tb.sv semafora_netlist.sv fast_vdd1v0_basicCells_hvt.v 
+#e4(23Nov2026:16:54:35): source ./xcelium.d/env.d/env.history.23Nov2026_16_54_35
+s4(23Nov2026:16:54:35):  xrun -64bit tb.sv semafora_netlist.sv fast_vdd1v0_basicCells_hvt.v -access rw -gui 

@@ -1,0 +1,16 @@
+#e1(23Nov2026:08:56:15): source ./xcelium.d/env.d/env.history.23Nov2026_08_56_15
+s1(23Nov2026:08:56:15):  xrun -64bit tb.sv semaforo_pedestre.sv 
+#e2(23Nov2026:08:58:51): source ./xcelium.d/env.d/env.history.23Nov2026_08_58_51
+s2(23Nov2026:08:58:51):  xrun -64bit tb.sv semaforo_pedestre.sv 
+#e3(23Nov2026:09:07:48): source ./xcelium.d/env.d/env.history.23Nov2026_09_07_48
+s3(23Nov2026:09:07:48):  xrun -64bit tb.sv semaforo_pedestre.sv 
+#e4(23Nov2026:09:27:28): source ./xcelium.d/env.d/env.history.23Nov2026_09_27_28
+s4(23Nov2026:09:27:28):  xrun -64bit tb.sv semaforo_pedestre.sv 
+#e5(23Nov2026:09:27:49): source ./xcelium.d/env.d/env.history.23Nov2026_09_27_49
+s5(23Nov2026:09:27:49):  xrun -64bit tb.sv semaforo_pedestre.sv -access rw -gui 
+#e6(23Nov2026:09:28:42): source ./xcelium.d/env.d/env.history.23Nov2026_09_28_42
+s6(23Nov2026:09:28:42):  xrun -64bit tb.sv semaforo_pedestre.sv -access rw -gui 
+#e7(23Nov2026:09:41:48): source ./xcelium.d/env.d/env.history.23Nov2026_09_41_48
+s7(23Nov2026:09:41:48):  xrun -64bit tb.sv semaforo_pedestre.sv -access rw -gui 
+#e8(23Nov2026:09:41:59): source ./xcelium.d/env.d/env.history.23Nov2026_09_41_59
+s8(23Nov2026:09:41:59):  xrun -64bit tb.sv semaforo_pedestre.sv -access rw -gui 

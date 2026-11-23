@@ -1,5 +1,5 @@
 module semaforo_pedestre (
-    input   logic   clk, reset, botao_pedreste,
+    input   logic   clk, reset, botao_pedestre,
     output  logic   Q1, Q2, Q3, Q4, Q5
 );
     
@@ -7,7 +7,7 @@ module semaforo_pedestre (
 
     estado estado_atual, proximo_estado;
 
-    logic   [2:0]   cont_amarelo = 3'd0, cont_vermelho = 3'd0;
+    logic   [2:0]   cont_amarelo, cont_vermelho;
 
     always_ff @( posedge clk ) begin
         if (reset) begin
@@ -47,7 +47,7 @@ module semaforo_pedestre (
                     proximo_estado = VERDE_CARRO;
                 end
                 VERDE_CARRO: begin
-                    if (botao_pedreste) begin
+                    if (botao_pedestre) begin
                         proximo_estado = AMARELO_CARRO;    
                     end
                 end
