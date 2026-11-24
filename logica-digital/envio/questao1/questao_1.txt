@@ -1,0 +1,19 @@
+Q1.1 - Indique ao menos três motivos (vantagens) que motivam a criação e uso de uma biblioteca de células genéricas e independente da aplicação final do projeto
+
+1ª Agrupa varias células logicas prontas, facilitando a criação de novos designs.
+
+2ª Contem células criadas e otimizadas por projetistas especializados.
+
+3ª No arquivos de biblioteca, já documenta todos os parâmetros das células. 
+
+Q1.2
+
+1.2.1 – FALSA
+
+1.2.2 – VERDADE
+
+1.2.3 – VERDADE
+
+1.2.4 – FALSA
+
+1.2.5 – FALSA

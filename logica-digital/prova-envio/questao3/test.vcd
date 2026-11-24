@@ -1,0 +1,117 @@
+$date
+    Nov 24, 2026  17:20:26
+$end
+$version
+    TOOL:	xmsim(64)	24.09-s001
+$end
+$timescale
+    1 ps
+$end
+
+$scope module tb_decodificador_uart $end
+
+$scope module dec_inst $end
+
+$scope module paridade_atual_reg $end
+$var reg       1 !    notifier $end
+$upscope $end
+
+
+$scope module \count_atual_reg[2]  $end
+$var reg       1 "    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[2]  $end
+$var reg       1 #    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[7]  $end
+$var reg       1 $    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[1]  $end
+$var reg       1 %    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[3]  $end
+$var reg       1 &    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[6]  $end
+$var reg       1 '    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[0]  $end
+$var reg       1 (    notifier $end
+$upscope $end
+
+
+$scope module \estado_atual_reg[0]  $end
+$var reg       1 )    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[5]  $end
+$var reg       1 *    notifier $end
+$upscope $end
+
+
+$scope module \dado_recebido_atual_reg[4]  $end
+$var reg       1 +    notifier $end
+$upscope $end
+
+
+$scope module \count_atual_reg[1]  $end
+$var reg       1 ,    notifier $end
+$upscope $end
+
+
+$scope module dv_atual_reg $end
+$var reg       1 -    notifier $end
+$upscope $end
+
+
+$scope module \count_atual_reg[0]  $end
+$var reg       1 .    notifier $end
+$upscope $end
+
+
+$scope module \estado_atual_reg[1]  $end
+$var reg       1 /    notifier $end
+$upscope $end
+
+
+$scope module \estado_atual_reg[2]  $end
+$var reg       1 0    notifier $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+x!
+x"
+x#
+x$
+x%
+x&
+x'
+x(
+x)
+x*
+x+
+x,
+x-
+x.
+x/
+x0
+$end
+#9050000

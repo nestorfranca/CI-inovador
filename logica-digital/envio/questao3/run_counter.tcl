@@ -14,8 +14,8 @@ set LIB_PATH  $LOCAL_DIR/library
 set LIBRARY   gscl45nm.lib
 
 # RTL e top-level
-set RTL_FILE  counter.sv
-set DESIGN    counter
+set RTL_FILE  decodificador_uart.sv
+set DESIGN    decodificador_uart
 
 # Data/hora para criar pastas unicas
 set DATE [clock format [clock seconds] -format "%b%d-%H-%M-%S"]

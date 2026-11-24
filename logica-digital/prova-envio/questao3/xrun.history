@@ -1,0 +1,28 @@
+#e1(24Nov2026:16:51:25): source ./xcelium.d/env.d/env.history.24Nov2026_16_51_25
+s1(24Nov2026:16:51:25):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e2(24Nov2026:16:53:36): source ./xcelium.d/env.d/env.history.24Nov2026_16_53_36
+s2(24Nov2026:16:53:36):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e3(24Nov2026:16:57:54): source ./xcelium.d/env.d/env.history.24Nov2026_16_57_54
+s3(24Nov2026:16:57:54):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e4(24Nov2026:16:58:18): source ./xcelium.d/env.d/env.history.24Nov2026_16_58_18
+s4(24Nov2026:16:58:18):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e5(24Nov2026:16:58:20): source ./xcelium.d/env.d/env.history.24Nov2026_16_58_20
+s5(24Nov2026:16:58:20):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e6(24Nov2026:16:58:57): source ./xcelium.d/env.d/env.history.24Nov2026_16_58_57
+s6(24Nov2026:16:58:57):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e7(24Nov2026:16:59:17): source ./xcelium.d/env.d/env.history.24Nov2026_16_59_17
+s7(24Nov2026:16:59:17):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv 
+#e8(24Nov2026:17:02:12): source ./xcelium.d/env.d/env.history.24Nov2026_17_02_12
+s8(24Nov2026:17:02:12):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv -access rw -gui 
+#e9(24Nov2026:17:02:40): source ./xcelium.d/env.d/env.history.24Nov2026_17_02_40
+s9(24Nov2026:17:02:40):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv -access rw -gui 
+#e10(24Nov2026:17:06:42): source ./xcelium.d/env.d/env.history.24Nov2026_17_06_42
+s10(24Nov2026:17:06:42):  xrun -64bit tb_decodificador_uart.sv decodificador_uart.sv -access rw -gui 
+#e11(24Nov2026:17:17:37): source ./xcelium.d/env.d/env.history.24Nov2026_17_17_37
+s11(24Nov2026:17:17:37):  xrun -64bit tb_decodificador_uart.sv decodificador_uart_gates.v fast_vdd1v0_basicCells_hvt.v 
+#e12(24Nov2026:17:18:44): source ./xcelium.d/env.d/env.history.24Nov2026_17_18_44
+s12(24Nov2026:17:18:44):  xrun -64bit tb_decodificador_uart.sv decodificador_uart_gates.v fast_vdd1v0_basicCells_hvt.v 
+#e13(24Nov2026:17:19:14): source ./xcelium.d/env.d/env.history.24Nov2026_17_19_14
+s13(24Nov2026:17:19:14):  xrun -64bit tb_decodificador_uart.sv decodificador_uart_gates.v fast_vdd1v0_basicCells_hvt.v 
+#e14(24Nov2026:17:20:25): source ./xcelium.d/env.d/env.history.24Nov2026_17_20_25
+s14(24Nov2026:17:20:25):  xrun -64bit tb_decodificador_uart.sv decodificador_uart_gates.v fast_vdd1v0_basicCells_hvt.v 

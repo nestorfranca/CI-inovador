@@ -1,0 +1,10 @@
+#e1(24Nov2026:13:18:49): source ./xcelium.d/env.d/env.history.24Nov2026_13_18_49
+s1(24Nov2026:13:18:49):  xrun -64bit tb_dec_i2c.sv dec_i2c.sv 
+#e2(24Nov2026:13:19:51): source ./xcelium.d/env.d/env.history.24Nov2026_13_19_51
+s2(24Nov2026:13:19:51):  xrun -64bit tb_dec_i2c.sv dec_i2c.sv 
+#e3(24Nov2026:13:20:17): source ./xcelium.d/env.d/env.history.24Nov2026_13_20_17
+s3(24Nov2026:13:20:17):  xrun -64bit tb_dec_i2c.sv dec_i2c.sv -access rw -gui 
+#e4(24Nov2026:13:56:44): source ./xcelium.d/env.d/env.history.24Nov2026_13_56_44
+s4(24Nov2026:13:56:44):  xrun -64bit tb_dec_i2c3.sv dec_i2c.sv -access rw -gui 
+#e5(24Nov2026:13:57:33): source ./xcelium.d/env.d/env.history.24Nov2026_13_57_33
+s5(24Nov2026:13:57:33):  xrun -64bit tb_dec_i2c.sv dec_i2c3.sv -access rw -gui 

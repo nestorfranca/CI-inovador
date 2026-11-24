@@ -1,0 +1,38 @@
+#e1(24Nov2026:09:15:19): source ./xcelium.d/env.d/env.history.24Nov2026_09_15_19
+s1(24Nov2026:09:15:19):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e2(24Nov2026:09:15:44): source ./xcelium.d/env.d/env.history.24Nov2026_09_15_44
+s2(24Nov2026:09:15:44):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e3(24Nov2026:09:16:04): source ./xcelium.d/env.d/env.history.24Nov2026_09_16_04
+s3(24Nov2026:09:16:04):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e4(24Nov2026:09:16:13): source ./xcelium.d/env.d/env.history.24Nov2026_09_16_13
+s4(24Nov2026:09:16:13):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e5(24Nov2026:09:16:36): source ./xcelium.d/env.d/env.history.24Nov2026_09_16_36
+s5(24Nov2026:09:16:36):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e6(24Nov2026:09:16:50): source ./xcelium.d/env.d/env.history.24Nov2026_09_16_50
+s6(24Nov2026:09:16:50):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e7(24Nov2026:09:17:10): source ./xcelium.d/env.d/env.history.24Nov2026_09_17_10
+s7(24Nov2026:09:17:10):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e8(24Nov2026:09:20:50): source ./xcelium.d/env.d/env.history.24Nov2026_09_20_50
+s8(24Nov2026:09:20:50):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e9(24Nov2026:09:24:17): source ./xcelium.d/env.d/env.history.24Nov2026_09_24_17
+s9(24Nov2026:09:24:17):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e10(24Nov2026:09:26:33): source ./xcelium.d/env.d/env.history.24Nov2026_09_26_33
+s10(24Nov2026:09:26:33):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e11(24Nov2026:09:42:20): source ./xcelium.d/env.d/env.history.24Nov2026_09_42_20
+s11(24Nov2026:09:42:20):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e12(24Nov2026:09:42:52): source ./xcelium.d/env.d/env.history.24Nov2026_09_42_52
+s12(24Nov2026:09:42:52):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e13(24Nov2026:09:43:24): source ./xcelium.d/env.d/env.history.24Nov2026_09_43_24
+s13(24Nov2026:09:43:24):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e14(24Nov2026:09:46:43): source ./xcelium.d/env.d/env.history.24Nov2026_09_46_43
+s14(24Nov2026:09:46:43):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e15(24Nov2026:10:27:55): source ./xcelium.d/env.d/env.history.24Nov2026_10_27_55
+s15(24Nov2026:10:27:55):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e16(24Nov2026:10:28:17): source ./xcelium.d/env.d/env.history.24Nov2026_10_28_17
+s16(24Nov2026:10:28:17):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e17(24Nov2026:10:40:57): source ./xcelium.d/env.d/env.history.24Nov2026_10_40_57
+s17(24Nov2026:10:40:57):  xrun -64bit tb.sv encoder_rotativo.sv -access rw -gui 
+#e18(24Nov2026:10:45:31): source ./xcelium.d/env.d/env.history.24Nov2026_10_45_31
+s18(24Nov2026:10:45:31):  xrun -64bit tb.sv encoder_rotativo.sv 
+#e19(24Nov2026:16:41:10): source ./xcelium.d/env.d/env.history.24Nov2026_16_41_10
+s19(24Nov2026:16:41:10):  xrun -64bit tb.sv encode_rota.sv -access rw -gui 

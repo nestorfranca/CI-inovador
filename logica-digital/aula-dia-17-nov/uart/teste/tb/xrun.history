@@ -1,0 +1,2 @@
+#e1(24Nov2026:08:43:34): source ./xcelium.d/env.d/env.history.24Nov2026_08_43_34
+s1(24Nov2026:08:43:34):  xrun -64bit tb_codificador_uart.sv ../src/codificador_uart.sv ../src/decodificador_uart.sv 

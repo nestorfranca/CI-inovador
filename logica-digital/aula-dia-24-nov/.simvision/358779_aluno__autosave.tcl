@@ -49,9 +49,9 @@ set tcl_sigval_prefix {#}
 alias . run
 alias indago verisium
 alias quit exit
-database -open -vcd -into fsm.vcd _fsm.vcd1 -timescale fs
-database -open -evcd -into fsm.vcd _fsm.vcd -timescale fs
+database -open -vcd -into test.vcd _test.vcd1 -timescale fs
+database -open -evcd -into test.vcd _test.vcd -timescale fs
 database -open -shm -into waves.shm waves -default
-probe -create -database waves tb.clk tb.pedestre tb.pedestre_verde tb.pedestre_vermelho tb.rst tb.rua_1_amarelo tb.rua_1_verde tb.rua_1_vermelho tb.rua_2_amarelo tb.rua_2_verde tb.rua_2_vermelho
+probe -create -database waves tb_encoder_rotativo.cnt_passo_b tb_encoder_rotativo.a tb_encoder_rotativo.b tb_encoder_rotativo.clk tb_encoder_rotativo.cnt_passo_a tb_encoder_rotativo.cnt_volta_a tb_encoder_rotativo.cnt_volta_b tb_encoder_rotativo.error_count tb_encoder_rotativo.passo_a tb_encoder_rotativo.passo_b tb_encoder_rotativo.reset tb_encoder_rotativo.volta_a tb_encoder_rotativo.volta_b
 
-simvision -input /home/aluno/njr/CI-inovador/logica-digital/aula-dia-17-nov/semafora-completo/.simvision/181907_aluno__autosave.tcl.svcf
+simvision -input /home/aluno/njr/CI-inovador/logica-digital/aula-dia-24-nov/.simvision/358779_aluno__autosave.tcl.svcf

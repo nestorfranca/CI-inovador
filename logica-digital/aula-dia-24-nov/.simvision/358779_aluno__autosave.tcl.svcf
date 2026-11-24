@@ -54,17 +54,17 @@ if {[catch {window new WatchList -name "Design Browser 1" -geometry 730x500+261+
 }
 window target "Design Browser 1" on
 browser using {Design Browser 1}
-browser set -scope  simulator::tb 
+browser set -scope  simulator::tb_encoder_rotativo 
 browser set \
     -signalsort name
-browser yview see  simulator::tb 
+browser yview see  simulator::tb_encoder_rotativo 
 browser timecontrol set -lock 0
 
 #
 # Waveform windows
 #
-if {[catch {window new WaveWindow -name "Waveform 1" -geometry 1920x1017+0+0}] != ""} {
-    window geometry "Waveform 1" 1920x1017+0+0
+if {[catch {window new WaveWindow -name "Waveform 1" -geometry 1010x600+436+205}] != ""} {
+    window geometry "Waveform 1" 1010x600+436+205
 }
 window target "Waveform 1" on
 waveform using {Waveform 1}
@@ -75,43 +75,49 @@ waveform set \
     -signalwidth 175 \
     -units ps \
     -valuewidth 75
-waveform baseline set -time 33,813ps
+waveform baseline set -time 0
 
 set id [waveform add -signals  {
-	simulator::tb.clk
+	simulator::tb_encoder_rotativo.clk
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rst
+	simulator::tb_encoder_rotativo.reset
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.pedestre
+	simulator::tb_encoder_rotativo.a
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rua_1_amarelo
+	simulator::tb_encoder_rotativo.b
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rua_1_verde
+	simulator::tb_encoder_rotativo.passo_a
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rua_1_vermelho
+	simulator::tb_encoder_rotativo.passo_b
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rua_2_amarelo
+	simulator::tb_encoder_rotativo.volta_a
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rua_2_verde
+	simulator::tb_encoder_rotativo.volta_b
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.rua_2_vermelho
+	simulator::tb_encoder_rotativo.cnt_passo_a
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.pedestre_verde
+	simulator::tb_encoder_rotativo.cnt_passo_b
 	} ]
 set id [waveform add -signals  {
-	simulator::tb.pedestre_vermelho
+	simulator::tb_encoder_rotativo.cnt_volta_a
+	} ]
+set id [waveform add -signals  {
+	simulator::tb_encoder_rotativo.cnt_volta_b
+	} ]
+set id [waveform add -signals  {
+	simulator::tb_encoder_rotativo.error_count
 	} ]
 
-waveform xview limits 410957ps 419181ps
+waveform xview limits 46114000ps 111650000ps
 
 #
 # Waveform Window Links

@@ -7,69 +7,68 @@ module tb();
     reg [7:0] dado_tx=0;
     wire dado_valido_rx, erro_rx, transmitindo, fim;
     wire [7:0] dado_rx;
-initial 
-begin
-    $display("Comecou o teste");
-    $dumpfile("test.vcd");
-    $dumpvars(0,tb);    
-    $timeformat(-9, 2, " ns", 20);
-	#10ns;
-	reset = 1;
-	#50ns;
-	reset = 0;
-    #20ns;
-        
-	while(1)
-    begin
-        while($urandom_range(0,1))
+    initial begin
+        $display("Comecou o teste");
+        $dumpfile("test.vcd");
+        $dumpvars(0,tb);    
+        $timeformat(-9, 2, " ns", 20);
+        #10ns;
+        reset = 1;
+        #50ns;
+        reset = 0;
+        #20ns;
+            
+        while(1)
+        begin
+            while($urandom_range(0,1))
+                @(posedge clk); // espera proxima subida do clock antes de seguir
+            
+            dado_tx = $urandom_range(0,255);
+            stop_1_2 = $urandom_range(0,1);
             @(posedge clk); // espera proxima subida do clock antes de seguir
-        
-        dado_tx = $urandom_range(0,255);
-        stop_1_2 = $urandom_range(0,1);
-        @(posedge clk); // espera proxima subida do clock antes de seguir
-        #2ns;
-        @(posedge clk); // espera proxima subida do clock antes de seguir
-        #2ns;
-        dado_valido_tx = 1;
-        $display("(%t) =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=",$time);
-        $display("(%t) Dado a ser codificado TX: b%b",$time, dado_tx);
-        @(posedge clk); // espera proxima subida do clock antes de seguir
-        #2ns;
-        dado_valido_tx = 0;
-        @(negedge fim);
-        
+            #2ns;
+            @(posedge clk); // espera proxima subida do clock antes de seguir
+            #2ns;
+            dado_valido_tx = 1;
+            $display("(%t) =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=",$time);
+            $display("(%t) Dado a ser codificado TX: b%b",$time, dado_tx);
+            @(posedge clk); // espera proxima subida do clock antes de seguir
+            #2ns;
+            dado_valido_tx = 0;
+            @(negedge fim);
+            
+        end
+        $finish();
     end
-	$finish();
-end
 
-initial
-    #(10000ns) $finish();
+    initial
+        #(10000ns) $finish();
 
-always
-begin
-    #10ns;
-    clk = !clk;
-end
+    always
+    begin
+        #10ns;
+        clk = !clk;
+    end
 
-codificador_UART U1(
-    .clk(clk),
-    .reset(reset),
-    .dado(dado_tx),
-    .dado_valido(dado_valido_tx),
-    .stop_1_2(stop_1_2),
-    .TX(TXRX_s),
-    .transmitindo(transmitindo),
-    .fim(fim)
-    );
+    codificador_UART U1(
+        .clk(clk),
+        .reset(reset),
+        .dado(dado_tx),
+        .dado_valido(dado_valido_tx),
+        .stop_1_2(stop_1_2),
+        .TX(TXRX_s),
+        .transmitindo(transmitindo),
+        .fim(fim)
+        );
     
-// decodificador_UART U2(
-//     .clk(clk),
-//     .reset(reset),
-//     .RX(TXRX_s),
-//     .dado(dado_rx),
-//     .dado_valido(dado_valido_rx),
-//     .erro(erro_rx)
-//     );
+    decodificador_UART U2(
+        .clk(clk),
+        .rst(reset),
+        .rx(TXRX_s),
+        .dados(dado_rx),
+        .dado_valido(dado_valido_rx),
+        .erro(erro_rx)
+        );
     
     // Monitora saídas do codificador UART
     always@(posedge transmitindo)

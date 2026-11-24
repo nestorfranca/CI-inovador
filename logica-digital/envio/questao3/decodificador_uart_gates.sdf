@@ -1,0 +1,897 @@
+(DELAYFILE
+  (SDFVERSION  "OVI 3.0")
+  (DESIGN      "decodificador_uart")
+  (DATE        "Tue Nov 24 17:13:23 -03 2026")
+  (VENDOR      "Cadence, Inc.")
+  (PROGRAM     "Genus(TM) Synthesis Solution")
+  (VERSION     "21.10-p002_1")
+  (DIVIDER     .)
+  (VOLTAGE     ::1.1)
+  (PROCESS     "::1.0")
+  (TEMPERATURE ::0.0)
+  (TIMESCALE   1ps)
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE paridade_atual_reg)
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::25))
+          (IOPATH CK Q (::71) (::67))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::22) (::-2))
+        (SETUPHOLD (posedge D) (posedge CK) (::32) (::-22))
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2BXLHVT")
+     (INSTANCE g2907__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.0))
+          (PORT B (::0.0))
+          (IOPATH B Y (::11) (::16))
+          (IOPATH AN Y (::23) (::34))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2908__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::55) (::58))
+          (IOPATH B Y (::46) (::41))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE count_atual_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::33))
+          (IOPATH CK Q (::79) (::75))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::20) (::-1))
+        (SETUPHOLD (posedge D) (posedge CK) (::31) (::-22))
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::45) (::-21))
+        (SETUPHOLD (posedge D) (posedge CK) (::55) (::-42))
+        (SETUPHOLD (negedge SI) (posedge CK) (::43) (::-19))
+        (SETUPHOLD (posedge SI) (posedge CK) (::51) (::-37))
+        (SETUPHOLD (negedge SE) (posedge CK) (::62) (::-16))
+        (SETUPHOLD (posedge SE) (posedge CK) (::55) (::-31))
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2920)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::22) (::22))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[7\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::42) (::-18))
+        (SETUPHOLD (posedge D) (posedge CK) (::52) (::-39))
+        (SETUPHOLD (negedge SI) (posedge CK) (::46) (::-22))
+        (SETUPHOLD (posedge SI) (posedge CK) (::55) (::-41))
+        (SETUPHOLD (negedge SE) (posedge CK) (::66) (::-21))
+        (SETUPHOLD (posedge SE) (posedge CK) (::53) (::-29))
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::42) (::-18))
+        (SETUPHOLD (posedge D) (posedge CK) (::52) (::-39))
+        (SETUPHOLD (negedge SI) (posedge CK) (::46) (::-22))
+        (SETUPHOLD (posedge SI) (posedge CK) (::55) (::-41))
+        (SETUPHOLD (negedge SE) (posedge CK) (::64) (::-19))
+        (SETUPHOLD (posedge SE) (posedge CK) (::52) (::-28))
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[3\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::45) (::-21))
+        (SETUPHOLD (posedge D) (posedge CK) (::55) (::-42))
+        (SETUPHOLD (negedge SI) (posedge CK) (::43) (::-19))
+        (SETUPHOLD (posedge SI) (posedge CK) (::51) (::-37))
+        (SETUPHOLD (negedge SE) (posedge CK) (::61) (::-16))
+        (SETUPHOLD (posedge SE) (posedge CK) (::51) (::-28))
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[6\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::42) (::-18))
+        (SETUPHOLD (posedge D) (posedge CK) (::52) (::-39))
+        (SETUPHOLD (negedge SI) (posedge CK) (::46) (::-22))
+        (SETUPHOLD (posedge SI) (posedge CK) (::55) (::-41))
+        (SETUPHOLD (negedge SE) (posedge CK) (::64) (::-19))
+        (SETUPHOLD (posedge SE) (posedge CK) (::52) (::-28))
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI221X1HVT")
+     (INSTANCE g2921__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (PORT B1 (::0.0))
+          (PORT C0 (::0.0))
+          (IOPATH A0 Y (::50) (::38))
+          (IOPATH B0 Y (::44) (::29))
+          (IOPATH A1 Y (::48) (::34))
+          (IOPATH C0 Y (::34) (::14))
+          (IOPATH B1 Y (::39) (::34))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2911__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::57) (::58))
+          (IOPATH B Y (::48) (::42))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::45) (::-21))
+        (SETUPHOLD (posedge D) (posedge CK) (::55) (::-42))
+        (SETUPHOLD (negedge SI) (posedge CK) (::43) (::-19))
+        (SETUPHOLD (posedge SI) (posedge CK) (::51) (::-37))
+        (SETUPHOLD (negedge SE) (posedge CK) (::62) (::-17))
+        (SETUPHOLD (posedge SE) (posedge CK) (::62) (::-36))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE estado_atual_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::20) (::0))
+        (SETUPHOLD (posedge D) (posedge CK) (::31) (::-22))
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[5\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::29))
+          (IOPATH CK Q (::76) (::72))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::46) (::-22))
+        (SETUPHOLD (posedge D) (posedge CK) (::56) (::-44))
+        (SETUPHOLD (negedge SI) (posedge CK) (::43) (::-19))
+        (SETUPHOLD (posedge SI) (posedge CK) (::51) (::-37))
+        (SETUPHOLD (negedge SE) (posedge CK) (::61) (::-15))
+        (SETUPHOLD (posedge SE) (posedge CK) (::54) (::-30))
+     )
+  )
+  (CELL
+     (CELLTYPE "SDFFRHQX1HVT")
+     (INSTANCE dado_recebido_atual_reg\[4\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (PORT SI (::0.0))
+          (PORT SE (::0.0))
+          (IOPATH RN Q () (::29))
+          (IOPATH CK Q (::76) (::72))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::46) (::-22))
+        (SETUPHOLD (posedge D) (posedge CK) (::56) (::-44))
+        (SETUPHOLD (negedge SI) (posedge CK) (::43) (::-19))
+        (SETUPHOLD (posedge SI) (posedge CK) (::51) (::-37))
+        (SETUPHOLD (negedge SE) (posedge CK) (::61) (::-15))
+        (SETUPHOLD (posedge SE) (posedge CK) (::54) (::-30))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE count_atual_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::30))
+          (IOPATH CK Q (::77) (::73))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::19) (::0))
+        (SETUPHOLD (posedge D) (posedge CK) (::30) (::-21))
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2924)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::22) (::16))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2935__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::29) (::20))
+          (IOPATH B Y (::22) (::13))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE g2925__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::18) (::27))
+          (IOPATH B Y (::16) (::30))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE dv_atual_reg)
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::25))
+          (IOPATH CK Q (::71) (::67))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::19) (::0))
+        (SETUPHOLD (posedge D) (posedge CK) (::31) (::-21))
+     )
+  )
+  (CELL
+     (CELLTYPE "AO21X1HVT")
+     (INSTANCE g2927__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.0))
+          (PORT A1 (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A0 Y (::44) (::46))
+          (IOPATH B0 Y (::29) (::42))
+          (IOPATH A1 Y (::42) (::47))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE g2926__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::22) (::32))
+          (IOPATH B Y (::18) (::33))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2922__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::57) (::58))
+          (IOPATH B Y (::48) (::42))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE g2934__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::20) (::29))
+          (IOPATH B Y (::16) (::29))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2X1HVT")
+     (INSTANCE g2928__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::42) (::28))
+          (IOPATH B Y (::42) (::31))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE count_atual_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::22) (::-2))
+        (SETUPHOLD (posedge D) (posedge CK) (::32) (::-23))
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR3XLHVT")
+     (INSTANCE g2933__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT C (::0.0))
+          (IOPATH A Y (::44) (::21))
+          (IOPATH B Y (::42) (::21))
+          (IOPATH C Y (::48) (::23))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2938)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::12) (::17))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BX1HVT")
+     (INSTANCE g2945__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.0))
+          (PORT B (::0.0))
+          (IOPATH B Y (::34) (::20))
+          (IOPATH AN Y (::39) (::29))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "OAI2BB1X1HVT")
+     (INSTANCE g2943__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0N (::0.0))
+          (PORT A1N (::0.0))
+          (PORT B0 (::0.0))
+          (IOPATH A1N Y (::36) (::31))
+          (IOPATH B0 Y (::28) (::27))
+          (IOPATH A0N Y (::37) (::31))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2952)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::19) (::12))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2940__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::22) (::15))
+          (IOPATH B Y (::35) (::21))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BX1HVT")
+     (INSTANCE g2930__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.0))
+          (PORT B (::0.0))
+          (IOPATH B Y (::37) (::19))
+          (IOPATH AN Y (::39) (::29))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2929__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::22) (::15))
+          (IOPATH B Y (::38) (::19))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2931__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::24) (::17))
+          (IOPATH B Y (::38) (::19))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE estado_atual_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::33))
+          (IOPATH CK Q (::79) (::75))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::21) (::-1))
+        (SETUPHOLD (posedge D) (posedge CK) (::34) (::-24))
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND3BXLHVT")
+     (INSTANCE g2953__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.0))
+          (PORT B (::0.0))
+          (PORT C (::0.0))
+          (IOPATH B Y (::14) (::28))
+          (IOPATH C Y (::13) (::28))
+          (IOPATH AN Y (::23) (::39))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE g2950__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::16) (::24))
+          (IOPATH B Y (::19) (::33))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFRHQX1HVT")
+     (INSTANCE estado_atual_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RN (::0.0))
+          (PORT CK (::0.0))
+          (PORT D (::0.0))
+          (IOPATH RN Q () (::28))
+          (IOPATH CK Q (::75) (::71))
+        )
+     )
+     (TIMINGCHECK
+        (RECREM (posedge RN) (posedge CK) (::-27) (::35))
+        (SETUPHOLD (negedge D) (posedge CK) (::19) (::0))
+        (SETUPHOLD (posedge D) (posedge CK) (::32) (::-22))
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2936__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::57) (::59))
+          (IOPATH B Y (::48) (::42))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2937__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::55) (::58))
+          (IOPATH B Y (::46) (::41))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR3XLHVT")
+     (INSTANCE g2944__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT C (::0.0))
+          (IOPATH A Y (::23) (::9))
+          (IOPATH B Y (::26) (::16))
+          (IOPATH C Y (::19) (::12))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND3XLHVT")
+     (INSTANCE g2946__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT C (::0.0))
+          (IOPATH A Y (::21) (::46))
+          (IOPATH B Y (::23) (::47))
+          (IOPATH C Y (::22) (::48))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2948__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::21) (::20))
+          (IOPATH B Y (::20) (::14))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE g2951__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::24) (::40))
+          (IOPATH B Y (::25) (::43))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2947)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::22) (::14))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2957)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::11) (::15))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2955__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::57) (::59))
+          (IOPATH B Y (::48) (::43))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2954__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::55) (::58))
+          (IOPATH B Y (::44) (::38))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2X1HVT")
+     (INSTANCE g2956__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::57) (::59))
+          (IOPATH B Y (::48) (::43))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND3BXLHVT")
+     (INSTANCE g2949__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.0))
+          (PORT B (::0.0))
+          (PORT C (::0.0))
+          (IOPATH B Y (::16) (::33))
+          (IOPATH C Y (::17) (::32))
+          (IOPATH AN Y (::25) (::44))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2961__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::20) (::13))
+          (IOPATH B Y (::23) (::16))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2959__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::22) (::15))
+          (IOPATH B Y (::18) (::12))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2962__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::31) (::20))
+          (IOPATH B Y (::28) (::18))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2958)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::18) (::24))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE g2960__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (IOPATH A Y (::30) (::18))
+          (IOPATH B Y (::27) (::16))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2966)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::13) (::14))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2963)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::17) (::17))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2964)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::6) (::6))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2967)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::14) (::14))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "INVXLHVT")
+     (INSTANCE g2965)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (IOPATH A Y (::4) (::4))
+        )
+     )
+  )
+)

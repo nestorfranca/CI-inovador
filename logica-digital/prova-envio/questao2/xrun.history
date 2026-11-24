@@ -1,0 +1,28 @@
+#e1(24Nov2026:16:03:35): source ./xcelium.d/env.d/env.history.24Nov2026_16_03_35
+s1(24Nov2026:16:03:35):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e2(24Nov2026:16:03:57): source ./xcelium.d/env.d/env.history.24Nov2026_16_03_57
+s2(24Nov2026:16:03:57):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e3(24Nov2026:16:04:23): source ./xcelium.d/env.d/env.history.24Nov2026_16_04_23
+s3(24Nov2026:16:04:23):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e4(24Nov2026:16:04:57): source ./xcelium.d/env.d/env.history.24Nov2026_16_04_57
+s4(24Nov2026:16:04:57):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e5(24Nov2026:16:05:18): source ./xcelium.d/env.d/env.history.24Nov2026_16_05_18
+s5(24Nov2026:16:05:18):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e6(24Nov2026:16:05:30): source ./xcelium.d/env.d/env.history.24Nov2026_16_05_30
+s6(24Nov2026:16:05:30):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e7(24Nov2026:16:06:23): source ./xcelium.d/env.d/env.history.24Nov2026_16_06_23
+s7(24Nov2026:16:06:23):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e8(24Nov2026:16:07:18): source ./xcelium.d/env.d/env.history.24Nov2026_16_07_18
+s8(24Nov2026:16:07:18):  xrun -64bit tb_cdma_align.sv cdma_align.sv -access rw -gui 
+#e9(24Nov2026:16:13:58): source ./xcelium.d/env.d/env.history.24Nov2026_16_13_58
+s9(24Nov2026:16:13:58):  xrun -64bit tb_cdma_align.sv cdma_align.sv -access rw -gui 
+#e10(24Nov2026:16:14:10): source ./xcelium.d/env.d/env.history.24Nov2026_16_14_10
+s10(24Nov2026:16:14:10):  xrun -64bit tb_cdma_align.sv cdma_align.sv 
+#e11(24Nov2026:16:14:12): source ./xcelium.d/env.d/env.history.24Nov2026_16_14_12
+s11(24Nov2026:16:14:12):  xrun -64bit tb_cdma_align.sv cdma_align.sv -access rw -gui 
+#e12(24Nov2026:16:20:39): source ./xcelium.d/env.d/env.history.24Nov2026_16_20_39
+s12(24Nov2026:16:20:39):  xrun -64bit tb_cdma_align.sv cdma_align.sv -access rw -gui 
+#e13(24Nov2026:16:25:54): source ./xcelium.d/env.d/env.history.24Nov2026_16_25_54
+s13(24Nov2026:16:25:54):  xrun -64bit tb_cdma_align.sv cdma_align.sv -access rw -gui 
+#e14(24Nov2026:16:27:56): source ./xcelium.d/env.d/env.history.24Nov2026_16_27_56
+s14(24Nov2026:16:27:56):  xrun -64bit tb_cdma_align.sv cdma_align.sv -access rw -gui 
