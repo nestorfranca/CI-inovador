@@ -1,0 +1,34 @@
+#e1(26Nov2026:14:20:34): source ./xcelium.d/env.d/env.history.26Nov2026_14_20_34
+s1(26Nov2026:14:20:34):  xrun -64bit tb_ula32.sv ula32.sv 
+#e2(26Nov2026:14:31:49): source ./xcelium.d/env.d/env.history.26Nov2026_14_31_49
+s2(26Nov2026:14:31:49):  xrun -64bit tb_ula32.sv ula32.sv 
+#e3(26Nov2026:14:32:47): source ./xcelium.d/env.d/env.history.26Nov2026_14_32_47
+s3(26Nov2026:14:32:47):  xrun -64bit tb_ula32.sv ula32.sv 
+#e4(26Nov2026:14:33:00): source ./xcelium.d/env.d/env.history.26Nov2026_14_33_00
+s4(26Nov2026:14:33:00):  xrun -64bit tb_ula32.sv ula32.sv 
+#e5(26Nov2026:14:33:14): source ./xcelium.d/env.d/env.history.26Nov2026_14_33_14
+s5(26Nov2026:14:33:14):  xrun -64bit tb_ula32.sv ula32.sv 
+#e6(26Nov2026:14:33:41): source ./xcelium.d/env.d/env.history.26Nov2026_14_33_41
+s6(26Nov2026:14:33:41):  xrun -64bit tb_ula32.sv ula32.sv 
+#e7(26Nov2026:14:37:34): source ./xcelium.d/env.d/env.history.26Nov2026_14_37_34
+s7(26Nov2026:14:37:34):  xrun -64bit tb_ula32.sv ula32.sv 
+#e8(26Nov2026:14:39:11): source ./xcelium.d/env.d/env.history.26Nov2026_14_39_11
+s8(26Nov2026:14:39:11):  xrun -64bit tb_ula32.sv ula32.sv 
+#e9(26Nov2026:14:39:25): source ./xcelium.d/env.d/env.history.26Nov2026_14_39_25
+s9(26Nov2026:14:39:25):  xrun -64bit tb_ula32.sv ula32.sv 
+#e10(26Nov2026:14:40:54): source ./xcelium.d/env.d/env.history.26Nov2026_14_40_54
+s10(26Nov2026:14:40:54):  xrun -64bit tb_ula32.sv ula32.sv 
+#e11(26Nov2026:14:42:49): source ./xcelium.d/env.d/env.history.26Nov2026_14_42_49
+s11(26Nov2026:14:42:49):  xrun -64bit tb_ula32.sv ula32.sv 
+#e12(26Nov2026:14:43:24): source ./xcelium.d/env.d/env.history.26Nov2026_14_43_24
+s12(26Nov2026:14:43:24):  xrun -64bit tb_ula32.sv ula32.sv 
+#e13(26Nov2026:14:45:10): source ./xcelium.d/env.d/env.history.26Nov2026_14_45_10
+s13(26Nov2026:14:45:10):  xrun -64bit tb_ula32.sv ula32.sv 
+#e14(26Nov2026:14:51:12): source ./xcelium.d/env.d/env.history.26Nov2026_14_51_12
+s14(26Nov2026:14:51:12):  xrun -64bit tb_ula32.sv ula32.sv 
+#e15(26Nov2026:14:52:37): source ./xcelium.d/env.d/env.history.26Nov2026_14_52_37
+s15(26Nov2026:14:52:37):  xrun -64bit tb_ula32.sv ula32.sv 
+#e16(26Nov2026:14:52:58): source ./xcelium.d/env.d/env.history.26Nov2026_14_52_58
+s16(26Nov2026:14:52:58):  xrun -64bit tb_ula32.sv ula32.sv 
+#e17(26Nov2026:14:53:48): source ./xcelium.d/env.d/env.history.26Nov2026_14_53_48
+s17(26Nov2026:14:53:48):  xrun -64bit tb_ula32.sv ula32.sv 
