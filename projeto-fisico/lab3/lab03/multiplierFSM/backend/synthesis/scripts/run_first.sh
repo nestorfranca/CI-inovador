@@ -10,7 +10,7 @@ export TECH_DIR=/pdks ;# technology dependent
 export LIB_DIR=${TECH_DIR}/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing
 export LEF_DIR=${TECH_DIR}/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef
 export HDL_NAME=${DESIGNS}
-export RTL_FILES="${DESIGNS}.vhd" ;# put here all project rtl files 
+export RTL_FILES="RegisterNbits.vhd DataPath.vhd ControlPath.vhd ${DESIGNS}.vhd" ;# put here all project rtl files 
 export VLOG_LIST="$BACKEND_DIR/synthesis/deliverables/${DESIGNS}.v  $BACKEND_DIR/synthesis/deliverables/${DESIGNS}_io.v  $BACKEND_DIR/synthesis/deliverables/${DESIGNS}_chip.v"
 #-----------------------------------------------------------------------------
 # Custom Variables to be used in SDC (constraints file)

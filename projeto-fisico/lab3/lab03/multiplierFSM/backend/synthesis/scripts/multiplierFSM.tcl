@@ -76,8 +76,3 @@ report_qor > ${RPT_DIR}/${HDL_NAME}_qor.rpt
 source ../scripts/common/sdf_width_wa.etf
 write_sdf -edge check_edge -nonegchecks -setuphold split -recrem split -version 3.0 -design ${HDL_NAME}  > ${DEV_DIR}/${HDL_NAME}_worst_SPLIT.sdf
 write_hdl ${HDL_NAME} > ${DEV_DIR}/${HDL_NAME}.v
-
-
-
-
-
