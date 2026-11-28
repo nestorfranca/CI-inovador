@@ -6,7 +6,7 @@ module decodificador_uart (
     output logic       paridade,  // 1 se paridade par correta
     output logic       dv         // Pulso de 1 ciclo indicando dado válido
 );
-    
+
     typedef enum logic [2:0] { 
         AGUARDA     = 3'b000,
         START       = 3'b001,
