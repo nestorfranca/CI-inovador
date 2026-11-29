@@ -47,9 +47,6 @@ check_design -unresolved
 # Constraints de timing
 # ------------------------------------------------------------
 
-# Clock de 10 ns = 100 MHz
-create_clock -name clk -period 10 [get_ports clk]
-
 # Atraso das entradas externas, exceto clock e reset
 set_input_delay 1 -clock clk \
     [remove_from_collection [all_inputs] [get_ports {clk rst}]]
