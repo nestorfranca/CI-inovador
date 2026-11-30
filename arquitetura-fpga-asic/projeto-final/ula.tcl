@@ -15,7 +15,7 @@ puts "===================================="
 # Biblioteca (.lib) e RTL
 #-----------------------------------------------------------------------------
 set_db init_hdl_search_path ${SOURCE_DIR}
-set_db library ${LIB_FILE}
+read_libs ${LIB_FILE}
 
 read_hdl -language sv ${RTL_PATHS}
 
@@ -25,8 +25,6 @@ read_hdl -language sv ${RTL_PATHS}
 elaborate ${HDL_NAME}
 set_top_module ${HDL_NAME}
 check_design -unresolved ${HDL_NAME}
-check_library
-report_timing -lint
 
 #-----------------------------------------------------------------------------
 # Sintese

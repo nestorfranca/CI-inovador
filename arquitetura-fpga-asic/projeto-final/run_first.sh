@@ -25,8 +25,8 @@ bash run_rtl.sh
 liberty["045"]="gscl45nm.lib"
 verilog["045"]="gscl45nm.v"
 
-liberty["180"]="gscl180nm.lib"
-verilog["180"]="gscl180nm.v"
+liberty["180"]="osu018_stdcells.lib"
+verilog["180"]="osu018_stdcells.v"
 
 for key in "${!liberty[@]}"; do
     echo "Running for library: $key"
@@ -44,5 +44,44 @@ for key in "${!liberty[@]}"; do
     genus -abort_on_error -lic_startup Genus_Synthesis -lic_startup_options Genus_Physical_Opt -log genus -overwrite -files ${PROJECT_DIR}/${DESIGNS}.tcl
 
     cd ${SYNTHESIS_DIR}
-    bash run_post_synth.sh
+    bash run_post_synth.sh "${key}"
 done
+
+#-----------------------------------------------------------------------------
+# Resumo final: onde esta cada resultado
+#-----------------------------------------------------------------------------
+show() {
+    if [[ -e "$2" ]]; then
+        printf "  %-22s %s\n" "$1" "$2"
+    else
+        printf "  %-22s %s  [NAO ENCONTRADO]\n" "$1" "$2"
+    fi
+}
+
+echo ""
+echo "=========================================================="
+echo " RESUMO DA EXECUCAO - design: ${DESIGNS}"
+echo "=========================================================="
+
+echo ""
+echo "Simulacao RTL"
+show "Log:" "${RTL_DIR}/xrun.log"
+
+for key in $(printf '%s\n' "${!liberty[@]}" | sort); do
+    echo ""
+    echo "Tecnologia ${key}nm"
+    show "Netlist:"            "${OUTPUT_DIR}/${key}/${DESIGNS}.v"
+    show "SDC:"                "${OUTPUT_DIR}/${key}/${DESIGNS}.sdc"
+    show "Relatorio area:"     "${REPORT_DIR}/${key}/${DESIGNS}_area.rpt"
+    show "Relatorio potencia:" "${REPORT_DIR}/${key}/${DESIGNS}_power.rpt"
+    show "Relatorio gates:"    "${REPORT_DIR}/${key}/${DESIGNS}_gates.rpt"
+    show "Relatorio QoR:"      "${REPORT_DIR}/${key}/${DESIGNS}_qor.rpt"
+    show "Relatorio timing:"   "${REPORT_DIR}/${key}/${DESIGNS}_timing.rpt"
+    show "Log do Genus:"       "${WORK_DIR}/${key}/genus.log"
+    show "Log pos-sintese:"    "${SYNTHESIS_DIR}/${key}/xrun.log"
+done
+
+echo ""
+echo "Para ver o resultado dos testes:"
+echo "  grep -E 'Total de testes|Testes aprovados|Testes reprovados|VERIFICACAO' <log>"
+echo "=========================================================="
