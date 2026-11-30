@@ -1,0 +1,8 @@
+
+read_libs fast_vdd1v0_basicCells_hvt.lib
+read_hdl -sv handshake_assincrono.sv
+elaborate
+syn_generic
+syn_map
+write_hdl > handshake_assincrono_mapped.v
+write_sdf > handshake_assincrono_mapped.sdf

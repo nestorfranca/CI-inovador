@@ -1,0 +1,8 @@
+#e1(30Nov2026:17:11:44): source ./xcelium.d/env.d/env.history.30Nov2026_17_11_44
+s1(30Nov2026:17:11:44):  xrun -64bit handshake_assincrono.sv tb.sv -top tb 
+#e2(30Nov2026:17:12:39): source ./xcelium.d/env.d/env.history.30Nov2026_17_12_39
+s2(30Nov2026:17:12:39):  xrun -gui -sdf_cmd_file sdf.cmd -timescale 1ns/10ps -linedebug -top tb -input restore.tcl -access +rw fast_*.v handshake_assincrono.sv tb.sv 
+#e3(30Nov2026:17:13:49): source ./xcelium.d/env.d/env.history.30Nov2026_17_13_49
+s3(30Nov2026:17:13:49):  xrun -gui -sdf_cmd_file sdf.cmd -timescale 1ns/10ps -linedebug -top tb -input restore.tcl -access +rw fast_vdd1v0_basicCells_hvt.v handshake_assincrono.sv tb.sv 
+#e4(30Nov2026:17:14:20): source ./xcelium.d/env.d/env.history.30Nov2026_17_14_20
+s4(30Nov2026:17:14:20):  xrun -gui -sdf_cmd_file sdf.cmd -timescale 1ns/10ps -linedebug -top tb -input restore.tcl -access +rw fast_vdd1v0_basicCells_hvt.v tb.sv *mapped.v 
