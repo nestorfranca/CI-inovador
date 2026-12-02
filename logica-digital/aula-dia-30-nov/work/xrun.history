@@ -1,0 +1,2 @@
+#e1(01Dec2026:08:59:28): source ./xcelium.d/env.d/env.history.01Dec2026_08_59_28
+s1(01Dec2026:08:59:28):  xrun -gui -sdf_cmd_file sdf.cmd -timescale 1ns/10ps -linedebug -top tb -input restore.tcl -access +rw fast_*.v *.sv 

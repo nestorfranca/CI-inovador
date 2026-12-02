@@ -1,2 +1,2 @@
-#e1(30Nov2026:15:44:55): source ./xcelium.d/env.d/env.history.30Nov2026_15_44_55
-s1(30Nov2026:15:44:55):  xrun -64bit -sv -clean -access +r -top ula_tb /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/tb/ula_tb.sv /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/source/ula.sv 
+#e1(01Dec2026:12:37:44): source ./xcelium.d/env.d/env.history.01Dec2026_12_37_44
+s1(01Dec2026:12:37:44):  xrun -64bit -sv -clean -access +r -top ula_tb /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/tb/ula_tb.sv /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/source/ula.sv 

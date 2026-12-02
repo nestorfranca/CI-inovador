@@ -1,0 +1,13 @@
+======================================================================
+
+Annotating SDF timing data:
+  Compiled SDF file:     teste_passagem_dominios_mapped.sdf.X
+  Log file:              sdf_log.txt
+  Backannotation scope:  tb.U1
+  Configuration file:    
+  MTM control:           MAXIMUM
+  Scale factors:         
+  Scale type:            
+
+Time units: 1ps
+

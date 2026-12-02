@@ -1,0 +1,24 @@
+#e1(01Dec2026:15:50:02): source ./xcelium.d/env.d/env.history.01Dec2026_15_50_02
+s1(01Dec2026:15:50:02):  xrun -64bit tb_ula32_dirigido.sv ula32.sv 
+#e2(01Dec2026:15:51:01): source ./xcelium.d/env.d/env.history.01Dec2026_15_51_01
+s2(01Dec2026:15:51:01):  xrun -64bit tb_ula32_dirigido.sv ula32.sv 
+#e3(01Dec2026:15:51:46): source ./xcelium.d/env.d/env.history.01Dec2026_15_51_46
+s3(01Dec2026:15:51:46):  xrun -64bit tb_ula32_dirigido.sv ula32.sv 
+#e4(01Dec2026:15:52:12): source ./xcelium.d/env.d/env.history.01Dec2026_15_52_12
+s4(01Dec2026:15:52:12):  xrun -64bit tb_ula32_dirigido.sv ula32.sv 
+#e5(01Dec2026:15:52:27): source ./xcelium.d/env.d/env.history.01Dec2026_15_52_27
+s5(01Dec2026:15:52:27):  xrun -64bit tb_ula32_dirigido.sv ula32.sv 
+#e6(01Dec2026:15:55:00): source ./xcelium.d/env.d/env.history.01Dec2026_15_55_00
+s6(01Dec2026:15:55:00):  xrun -64bit tb_ula32_autov.sv ula32.sv 
+#e7(01Dec2026:15:57:43): source ./xcelium.d/env.d/env.history.01Dec2026_15_57_43
+s7(01Dec2026:15:57:43):  xrun -64bit tb_ula32_autov.sv ula32.sv 
+#e8(01Dec2026:16:01:25): source ./xcelium.d/env.d/env.history.01Dec2026_16_01_25
+s8(01Dec2026:16:01:25):  xrun -64bit tb_ula32_random.sv ula32.sv 
+#e9(01Dec2026:16:02:05): source ./xcelium.d/env.d/env.history.01Dec2026_16_02_05
+s9(01Dec2026:16:02:05):  xrun -64bit tb_ula32_random.sv ula32.sv 
+#e10(01Dec2026:16:02:14): source ./xcelium.d/env.d/env.history.01Dec2026_16_02_14
+s10(01Dec2026:16:02:14):  xrun -64bit tb_ula32_random.sv ula32.sv 
+#e11(01Dec2026:16:12:30): source ./xcelium.d/env.d/env.history.01Dec2026_16_12_30
+s11(01Dec2026:16:12:30):  xrun -64bit tb_ula32_cobert.sv ula32.sv 
+#e12(01Dec2026:16:24:27): source ./xcelium.d/env.d/env.history.01Dec2026_16_24_27
+s12(01Dec2026:16:24:27):  xrun -64bit tb_ula32_cobert.sv ula32.sv -coverage all 

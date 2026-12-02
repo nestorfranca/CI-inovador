@@ -5,6 +5,10 @@ reg clk1=0,clk2=0, reset1=1, reset2=1;
 reg [7:0] d_entrada=0;
 wire q;
 
+initial begin
+	$sdf_annotate("teste_passagem_dominios_mapped.sdf",tb.U1,,"sdf_log.txt","MAXIMUM");
+end
+
 initial 
 begin
 	$display("Comecou o teste");
@@ -14,7 +18,7 @@ begin
 	//$timeformat(-9, 2, " ns", 20);
 	reset2 = 1;
 	reset1 = 1;
-	@(posedge clk1);
+	repeat (7) @(posedge clk1);
 	#20ps;
 	reset1 = 0;
 	@(posedge clk2);
@@ -33,7 +37,7 @@ begin
 end
 
 initial
-    #(20ns) $finish();
+    #(2000ns) $finish();
 
 always
 begin
