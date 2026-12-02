@@ -50,4 +50,4 @@ alias . run
 alias indago verisium
 alias quit exit
 
-simvision -input /home/aluno/njr/CI-inovador/projeto-fisico/aula-dia-25-nov/somador/frontend/.simvision/1554910_aluno__autosave.tcl.svcf
+simvision -input /home/aluno/njr/CI-inovador/projeto-fisico/aula-dia-25-nov/somador/frontend/.simvision/1647892_aluno__autosave.tcl.svcf

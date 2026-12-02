@@ -24,7 +24,7 @@ source ${PROJECT_DIR}/backend/synthesis/scripts/common/path.tcl
 # Load Tech File
 #-----------------------------------------------------------------------------
 source ${SCRIPT_DIR}/common/tech.tcl
-set_db [get_db library_domain *best] .default true 
+# set_db [get_db library_domain *best] .default true 
 
 #-----------------------------------------------------------------------------
 # Analyze RTL source (manually set; file_list.tcl is not covered in ELC1054)
@@ -47,7 +47,7 @@ check_library
 read_sdc ${BACKEND_DIR}/synthesis/constraints/${HDL_NAME}.sdc
 # report_timing -unconstrained
 report_timing -lint
-gui_show
+# gui_show
 
 #-----------------------------------------------------------------------------
 # Pos "Elaborate" Attributes (manually set)
@@ -68,14 +68,15 @@ get_db insts .base_cell.name -u ;# List all cell names used in the current desig
 #-----------------------------------------------------------------------------
 # Preparing and generating output data (reports, verilog netlist)
 #-----------------------------------------------------------------------------
-report_design_rules > ${RPT_DIR}/${HDL_NAME}_drc.rpt
-report_area > ${RPT_DIR}/${HDL_NAME}_area.rpt ;# report_area -detail 
-report_timing > ${RPT_DIR}/${HDL_NAME}_timing.rpt
-report_gates > ${RPT_DIR}/${HDL_NAME}_gates.rpt
-report_qor > ${RPT_DIR}/${HDL_NAME}_qor.rpt
+report_design_rules > ${REPORTS_DIR}/${HDL_NAME}_drc_WORST.rpt
+report_area > ${REPORTS_DIR}/${HDL_NAME}_area_WORST.rpt ;# report_area -detail 
+report_timing > ${REPORTS_DIR}/${HDL_NAME}_timing_WORST.rpt
+report_gates > ${REPORTS_DIR}/${HDL_NAME}_gates_WORST.rpt
+report_qor > ${REPORTS_DIR}/${HDL_NAME}_qor_WORST.rpt
+report_timing -from a_i[0] -to sum_temp_reg[7]/D > ${REPORTS_DIR}/${HDL_NAME}_timing_a_i_WORST.rpt
 source ../scripts/common/sdf_width_wa.etf
-write_sdf -edge check_edge -nonegchecks -setuphold split -recrem split -version 3.0 -design ${HDL_NAME}  > ${DEV_DIR}/${HDL_NAME}_worst_SPLIT.sdf
-write_hdl ${HDL_NAME} > ${DEV_DIR}/${HDL_NAME}.v
+write_sdf -edge check_edge -nonegchecks -setuphold split -recrem split -version 3.0 -design ${HDL_NAME}  > ${DELIVERABLES_DIR}/${HDL_NAME}_WORST_SPLIT.sdf
+write_hdl ${HDL_NAME} > ${DELIVERABLES_DIR}/${HDL_NAME}_WORST.v
 
 
 

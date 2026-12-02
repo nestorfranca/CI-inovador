@@ -77,6 +77,6 @@ write_sdf -edge check_edge -nonegchecks -setuphold split -recrem split -version 
 write_hdl ${HDL_NAME} > ${DEV_DIR}/${HDL_NAME}.v
 
 
-
+exit
 
 

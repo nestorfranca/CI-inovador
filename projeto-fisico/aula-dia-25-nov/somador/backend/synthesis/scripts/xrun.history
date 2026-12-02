@@ -1,0 +1,2 @@
+#e1(02Dec2026:14:47:18): source ./xcelium.d/env.d/env.history.02Dec2026_14_47_18
+s1(02Dec2026:14:47:18):  xrun -clean -timescale 1ns/10ps -mess -64bit -v200x -v93 -iocondsort /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/verilog/slow_vdd1v0_basicCells.v /home/aluno/njr/CI-inovador/projeto-fisico-aula-dia-25-nov/somador/backend/synthesis/deliverables/somador.v Util_package.vhd somador_tb.vhd -top somador_tb -access +rwc +gui 
