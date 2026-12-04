@@ -20,7 +20,9 @@ export MAIN_CLOCK_NAME=clk
 export MAIN_RST_NAME=rst_n
 export BEST_LIB_OPERATING_CONDITION=PVT_1P32V_0C ;# see LEF files
 export WORST_LIB_OPERATING_CONDITION=PVT_0P9V_125C ;# see LEF files
+
 export period_clk=100.0  ;# (100 ns = 10 MHz) (10 ns = 100 MHz) (2 ns = 500 MHz) (1 ns = 1 GHz)
+
 export clk_uncertainty=0.05 ;# ns (“a guess”)
 export clk_latency=0.10 ;# ns (“a guess”)
 export in_delay=0.30 ;# ns
@@ -34,9 +36,20 @@ export slew_max_fall=0.252 ;# ns
 #-----------------------------------------------------------------------------
 # TECH Custom Variables to be used in technology loading (tech file)
 #-----------------------------------------------------------------------------
-export WORST_LIST="${LIB_DIR}/slow_vdd1v0_basicCells.lib"
-export BEST_LIST="${LIB_DIR}/fast_vdd1v2_basicCells.lib"
-export LEF_LIST="${LEF_DIR}/gsclib045_tech.lef ${LEF_DIR}/gsclib045_macro.lef"
+# export WORST_LIST="${LIB_DIR}/slow_vdd1v0_basicCells.lib"
+# export BEST_LIST="${LIB_DIR}/fast_vdd1v2_basicCells.lib"
+# export LEF_LIST="${LEF_DIR}/gsclib045_tech.lef ${LEF_DIR}/gsclib045_macro.lef"
+
+export WORST_LIST="${LIB_DIR}/slow_vdd1v0_basicCells.lib  \
+                   ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_hvt/timing/slow_vdd1v0_basicCells_hvt.lib \
+                   ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_lvt/timing/slow_vdd1v0_basicCells_lvt.lib"
+export BEST_LIST="${LIB_DIR}/fast_vdd1v2_basicCells.lib \
+                  ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_hvt/timing/fast_vdd1v2_basicCells_hvt.lib \
+                  ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_lvt/timing/fast_vdd1v2_basicCells_lvt.lib"
+export LEF_LIST="${LEF_DIR}/gsclib045_tech.lef ${LEF_DIR}/gsclib045_macro.lef \
+                 ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_hvt/lef/gsclib045_hvt_macro.lef \
+                 ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_lvt/lef/gsclib045_lvt_macro.lef"
+
 export WORST_CAP_LIST="${TECH_DIR}/soce/gpdk045.basic.CapTbl"
 export QRC_LIST="${TECH_DIR}/qrc/rcworst/qrcTechFile"
 export CAP_MAX="${WORST_CAP_LIST}" ;# mmmc - layout tool .view file
@@ -66,11 +79,26 @@ export BOTTOM_CORE_PINS="carry_i carry_o clk rst_n"
 #module add cdn/ddi/ddi251
 #module add cdn/xcelium/xcelium2509
 
+# Gerar o SDF
+cd ${PROJECT_DIR}/backend/synthesis/work
+# genus -abort_on_error -lic_startup Genus_Synthesis -lic_startup_options Genus_Physical_Opt -log genus -overwrite -files ${PROJECT_DIR}/backend/synthesis/scripts/${DESIGNS}_s.tcl
+
+
 
 # Para executar o XCELIUM
 cd ${PROJECT_DIR}/frontend
 ### run HDL
 #xrun -clean -64bit -v200x -v93 ${DESIGNS}.vhd Util_package.vhd ${DESIGNS}_tb.vhd -top ${DESIGNS}_tb -access +rwc -gui
+
+### run netlist (logic synthesis) with compiled SDF
+
+# xrun -clean -timescale 1ns/10ps -mess -64bit -v200x -v93 -iocondsort ${TECH_DIR}/gsclib045_all_v4_4/gsclib045/verilog/slow_vdd1v0_basicCells.v \
+#                                                             ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_lvt/verilog/slow_vdd1v0_basicCells_lvt.v \
+#                                                             ${TECH_DIR}/gsclib045_all_v4_4/gsclib045_hvt/verilog/slow_vdd1v0_basicCells_hvt.v \
+#                                                             ${PROJECT_DIR}/backend/synthesis/deliverables/${DESIGNS}.v Util_package.vhd \
+#                                                             ${DESIGNS}_tb.vhd \
+#                                                             -top ${DESIGNS}_tb -access +rwc \
+#                                                             -sdf_cmd_file ${PROJECT_DIR}/frontend/sdf_cmd_file.cmd -clean -gui
 
 
 # Para executar o GENUS

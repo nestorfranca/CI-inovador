@@ -13,6 +13,8 @@ set LAYOUT_DIR ${BACKEND_DIR}/layout
 # Setting rtl search directories
 #-----------------------------------------------------------------------------
 set FRONTEND_DIR ${PROJECT_DIR}/frontend
+set FRONTEND_DIR_SDC ${PROJECT_DIR}/frontend
+
 set OTHERS ""
 lappend FRONTEND_DIR $OTHERS
 

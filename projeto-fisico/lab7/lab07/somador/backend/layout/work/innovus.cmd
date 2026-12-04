@@ -1,7 +1,7 @@
 #######################################################
 #                                                     
 #  Innovus Command Logging File                     
-#  Created on Mon Nov 30 13:05:11 2026                
+#  Created on Fri Dec  4 16:29:52 2026                
 #                                                     
 #######################################################
 
@@ -93,9 +93,3 @@ read_physical -lef $LEF_LIST
 read_netlist ../../synthesis/deliverables/${DESIGNS}.v
 init_design
 #@ End verbose source: /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
-check_design -type {netlist}
-check_design -type {NETLIST}
-check_design -type {timing}
-check_design -type {hierarchical}
--stylus -overwrite
-report_timing > ../reports/timing_init.rpt

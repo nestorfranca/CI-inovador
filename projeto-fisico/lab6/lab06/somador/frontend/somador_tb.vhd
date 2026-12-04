@@ -73,7 +73,7 @@ begin
 
 
 	-- Generates the stimuli
-	rst_n <= '0', '0' after 10 ns, '1' after 15 ns;
+	rst_n <= '0', '0' after 1 ns, '1' after 2 ns;
 	--clk <= not clk after 20 ns;	-- 25 MHz
 	clk <= not clk after 50 ns;	-- 10 MHz: 100 ns;  500 MHz: 2 ns
 

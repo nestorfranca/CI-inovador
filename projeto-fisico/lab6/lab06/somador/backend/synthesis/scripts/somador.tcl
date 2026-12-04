@@ -1,6 +1,10 @@
+# Last update: 2026/04/12
 
+get_db design_power_effort
+set_db design_power_effort high
 
-# Last update: 2026/03/08
+get_db opt_leakage_to_dynamic_ratio
+set_db opt_leakage_to_dynamic_ratio 1
 
 #-----------------------------------------------------------------------------
 # General Comments
@@ -44,9 +48,10 @@ check_library
 #-----------------------------------------------------------------------------
 # Constraints
 #-----------------------------------------------------------------------------
-read_sdc ${BACKEND_DIR}/synthesis/constraints/${HDL_NAME}.sdc
-report timing -lint
-gui_show
+# read_sdc ${BACKEND_DIR}/synthesis/constraints/${HDL_NAME}.sdc
+# report timing -lint
+report_timing -unconstrained
+# gui_show
 
 #-----------------------------------------------------------------------------
 # Pos "Elaborate" Attributes (manually set)
@@ -76,7 +81,23 @@ source ../scripts/common/sdf_width_wa.etf
 write_sdf -edge check_edge -nonegchecks -setuphold split -recrem split -version 3.0 -design ${HDL_NAME}  > ${DEV_DIR}/${HDL_NAME}_worst_SPLIT.sdf
 write_hdl ${HDL_NAME} > ${DEV_DIR}/${HDL_NAME}.v
 
+set total [llength [get_db insts]]
+set lvt [llength [get_db insts -if {.base_cell.name =~ *LVT*}]]
+set hvt [llength [get_db insts -if {.base_cell.name =~ *HVT*}]]
+set svt [expr {$total-$hvt-$lvt}]
 
+puts "LVT: $lvt de $total ([expr {100.0 * $lvt / $total}]%)"
+puts "HVT: $hvt de $total ([expr {100.0 * $hvt / $total}]%)"
+puts "SVT: $svt de $total ([expr {100.0 * $svt / $total}]%)"
+
+read_stimulus -allow_n_nets -format vcd -file ${FRONTEND_DIR_SDC}/somador_10MHz_5kns.vcd
+
+set_db power_engine joules ;# <joules or legacy>
+report_sdb_annotation > ${RPT_DIR}/${HDL_NAME}_annotation.rpt;# -show_details unasserted -inputs
+report_power -unit uW > ${RPT_DIR}/${HDL_NAME}_power.rpt
+
+puts "LP a_i[7]   = [get_db {hnet:a_i[7]} .lp_computed_probability]"
+puts "LP sum_o[7] = [get_db {hnet:sum_o[7]} .lp_computed_probability]"
 
 
 

@@ -1,459 +1,401 @@
-[11/30 13:05:00      0s] 
-[11/30 13:05:00      0s] Cadence Innovus(TM) Implementation System.
-[11/30 13:05:00      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
-[11/30 13:05:00      0s] 
-[11/30 13:05:00      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
-[11/30 13:05:00      0s] Options:	-stylus -overwrite -file /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl 
-[11/30 13:05:00      0s] Date:		Mon Nov 30 13:04:59 2026
-[11/30 13:05:00      0s] Host:		lad-09 (x86_64 w/Linux 4.18.0-553.183.1.el8_10.x86_64) (14cores*20cpus*13th Gen Intel(R) Core(TM) i5-13500 24576KB)
-[11/30 13:05:00      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
-[11/30 13:05:00      0s] 
-[11/30 13:05:00      0s] License:
-[11/30 13:05:00      0s] 		[13:05:00.461129] Configured Lic search path (21.01-s002): 5280@melicense.embedded.ufcg.edu.br
-[11/30 13:05:00      0s] 
-[11/30 13:05:00      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
-[11/30 13:05:00      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
-[11/30 13:05:06      5s] 
-[11/30 13:05:06      5s] 
-[11/30 13:05:08      7s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
-[11/30 13:05:10      8s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
-[11/30 13:05:10      8s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
-[11/30 13:05:10      8s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
-[11/30 13:05:10      8s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
-[11/30 13:05:10      8s] @(#)CDS: CPE v21.15-s076
-[11/30 13:05:10      8s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
-[11/30 13:05:10      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
-[11/30 13:05:10      8s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
-[11/30 13:05:10      8s] @(#)CDS: RCDB 11.15.0
-[11/30 13:05:10      8s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
-[11/30 13:05:10      8s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
-[11/30 13:05:10      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_1321047_lad-09_aluno_l18nQP.
+[12/04 16:29:40      0s] 
+[12/04 16:29:40      0s] Cadence Innovus(TM) Implementation System.
+[12/04 16:29:40      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/04 16:29:40      0s] 
+[12/04 16:29:40      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[12/04 16:29:40      0s] Options:	-stylus -overwrite -file /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl 
+[12/04 16:29:40      0s] Date:		Fri Dec  4 16:29:38 2026
+[12/04 16:29:40      0s] Host:		lad-09 (x86_64 w/Linux 4.18.0-553.183.1.el8_10.x86_64) (14cores*20cpus*13th Gen Intel(R) Core(TM) i5-13500 24576KB)
+[12/04 16:29:40      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[12/04 16:29:40      0s] 
+[12/04 16:29:40      0s] License:
+[12/04 16:29:40      0s] 		[16:29:39.461297] Configured Lic search path (21.01-s002): 5280@melicense.embedded.ufcg.edu.br
+[12/04 16:29:40      0s] 
+[12/04 16:29:40      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/04 16:29:40      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/04 16:29:46      4s] 
+[12/04 16:29:46      4s] 
+[12/04 16:29:49      7s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[12/04 16:29:50      8s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[12/04 16:29:50      8s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[12/04 16:29:50      8s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[12/04 16:29:50      8s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[12/04 16:29:50      8s] @(#)CDS: CPE v21.15-s076
+[12/04 16:29:50      8s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[12/04 16:29:50      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[12/04 16:29:50      8s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/04 16:29:50      8s] @(#)CDS: RCDB 11.15.0
+[12/04 16:29:50      8s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[12/04 16:29:50      8s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[12/04 16:29:50      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_2258907_lad-09_aluno_1LvAwj.
 
-[11/30 13:05:10      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_1321047_lad-09_aluno_l18nQP.
-[11/30 13:05:10      8s] 
-[11/30 13:05:10      8s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
-[11/30 13:05:10      9s] [INFO] Loading PVS 23.11 fill procedures
-[11/30 13:05:11      9s] 
-[11/30 13:05:11      9s] **INFO:  MMMC transition support version v31-84 
-[11/30 13:05:11      9s] 
-[11/30 13:05:13     11s] #@ Processing -files option
-[11/30 13:05:13     11s] @innovus 1> source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
-[11/30 13:05:13     11s] #@ Begin verbose source (pre): source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
-[11/30 13:05:13     11s] @file 1:
-[11/30 13:05:13     11s] @file 2: # Last update: 2026/03/08
-[11/30 13:05:13     11s] @file 3:
-[11/30 13:05:13     11s] @file 4: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 5: # Load vriables set in run_first.tcl
-[11/30 13:05:13     11s] @file 6: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 7: source ../../synthesis/scripts/common/variables.tcl
-[11/30 13:05:13     11s] #@ Begin verbose source ../../synthesis/scripts/common/variables.tcl (pre)
-[11/30 13:05:13     11s] @file 1: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 2: # MAIN Custom Variables to be used by GENUS and INNOVUS (set in run_first.tcl)
-[11/30 13:05:13     11s] @file 3: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 4: set PROJECT_DIR $env(PROJECT_DIR)
-[11/30 13:05:13     11s] @file 5: set TECH_DIR $env(TECH_DIR)
-[11/30 13:05:13     11s] @file 6: set LEF_DIR $env(LEF_DIR)
-[11/30 13:05:13     11s] @file 7: set DESIGNS $env(DESIGNS)
-[11/30 13:05:13     11s] @file 8: set DESIGNS $env(DESIGNS)
-[11/30 13:05:13     11s] @file 9: set HDL_NAME $env(HDL_NAME)
-[11/30 13:05:13     11s] @file 10: set RTL_FILES $env(RTL_FILES)
-[11/30 13:05:13     11s] @file 11: set INTERCONNECT_MODE ple
-[11/30 13:05:13     11s] @file 12: # SDC related variables
-[11/30 13:05:13     11s] @file 13: set MAIN_CLOCK_NAME $env(MAIN_CLOCK_NAME)
-[11/30 13:05:13     11s] @file 14: set MAIN_RST_NAME $env(MAIN_RST_NAME)
-[11/30 13:05:13     11s] @file 15: set BEST_LIB_OPERATING_CONDITION $env(BEST_LIB_OPERATING_CONDITION)
-[11/30 13:05:13     11s] @file 16: set WORST_LIB_OPERATING_CONDITION $env(WORST_LIB_OPERATING_CONDITION)
-[11/30 13:05:13     11s] @file 17: set period_clk $env(period_clk)
-[11/30 13:05:13     11s] @file 18: set clk_uncertainty $env(clk_uncertainty)
-[11/30 13:05:13     11s] @file 19: set clk_latency $env(clk_latency)
-[11/30 13:05:13     11s] @file 20: set in_delay $env(in_delay)
-[11/30 13:05:13     11s] @file 21: set out_delay $env(out_delay)
-[11/30 13:05:13     11s] @file 22: set out_load $env(out_load)
-[11/30 13:05:13     11s] @file 23: set slew $env(slew)
-[11/30 13:05:13     11s] @file 24: set slew_min_rise $env(slew_min_rise)
-[11/30 13:05:13     11s] @file 25: set slew_min_fall $env(slew_min_fall)
-[11/30 13:05:13     11s] @file 26: set slew_max_rise $env(slew_max_rise)
-[11/30 13:05:13     11s] @file 27: set slew_max_fall $env(slew_max_fall)
-[11/30 13:05:13     11s] @file 28: # tech related variables
-[11/30 13:05:13     11s] @file 29: set WORST_LIST $env(WORST_LIST)
-[11/30 13:05:13     11s] @file 30: set BEST_LIST $env(BEST_LIST)
-[11/30 13:05:13     11s] @file 31: set LEF_LIST $env(LEF_LIST)
-[11/30 13:05:13     11s] @file 32: set WORST_CAP_LIST $env(WORST_CAP_LIST)
-[11/30 13:05:13     11s] @file 33: set QRC_LIST $env(QRC_LIST)
-[11/30 13:05:13     11s] @file 34: set CAP_MAX $env(CAP_MAX)
-[11/30 13:05:13     11s] @file 35: set CAP_MIN $env(CAP_MIN)
-[11/30 13:05:13     11s] @file 36: # power nets
-[11/30 13:05:13     11s] @file 37: set NET_ZERO $env(NET_ZERO)
-[11/30 13:05:13     11s] @file 38: set NET_ONE $env(NET_ONE)
-[11/30 13:05:13     11s] @file 39: # cts cells
-[11/30 13:05:13     11s] @file 40: set BUFFERS_CTS $env(BUFFERS_CTS)
-[11/30 13:05:13     11s] @file 41: set INVERTERS_CTS $env(INVERTERS_CTS)
-[11/30 13:05:13     11s] @file 42: # placing core design pins
-[11/30 13:05:13     11s] @file 43: set LEFT_CORE_PINS $env(LEFT_CORE_PINS)
-[11/30 13:05:13     11s] @file 44: set TOP_CORE_PINS $env(TOP_CORE_PINS)
-[11/30 13:05:13     11s] @file 45: set RIGHT_CORE_PINS $env(RIGHT_CORE_PINS)
-[11/30 13:05:13     11s] @file 46: set BOTTOM_CORE_PINS $env(BOTTOM_CORE_PINS)
-[11/30 13:05:13     11s] @file 47:
-[11/30 13:05:13     11s] #@ End verbose source ../../synthesis/scripts/common/variables.tcl
-[11/30 13:05:13     11s] @file 8:
-[11/30 13:05:13     11s] @file 9: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 10: # Load Path File
-[11/30 13:05:13     11s] @file 11: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 12: source ${PROJECT_DIR}/backend/synthesis/scripts/common/path.tcl
-[11/30 13:05:13     11s] #@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/synthesis/scripts/common/path.tcl (pre)
-[11/30 13:05:13     11s] @file 1:
-[11/30 13:05:13     11s] @file 2: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 3: # Common path variables (directory structure dependent)
-[11/30 13:05:13     11s] @file 4: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 5: set BACKEND_DIR ${PROJECT_DIR}/backend
-[11/30 13:05:13     11s] @file 6: set SYNT_DIR ${BACKEND_DIR}/synthesis
-[11/30 13:05:13     11s] @file 7: set SCRIPT_DIR ${SYNT_DIR}/scripts
-[11/30 13:05:13     11s] @file 8: set RPT_DIR ${SYNT_DIR}/reports
-[11/30 13:05:13     11s] @file 9: set DEV_DIR ${SYNT_DIR}/deliverables
-[11/30 13:05:13     11s] @file 10: set LAYOUT_DIR ${BACKEND_DIR}/layout
-[11/30 13:05:13     11s] @file 11:
-[11/30 13:05:13     11s] @file 12: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 13: # Setting rtl search directories
-[11/30 13:05:13     11s] @file 14: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 15: set FRONTEND_DIR ${PROJECT_DIR}/frontend
-[11/30 13:05:13     11s] @file 16: set OTHERS ""
-[11/30 13:05:13     11s] @file 17: lappend FRONTEND_DIR $OTHERS
-[11/30 13:05:13     11s] @file 18:
-[11/30 13:05:13     11s] @file 19: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 20: # Setting technology directories
-[11/30 13:05:13     11s] @file 21: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 22: #set LIB_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/timing
-[11/30 13:05:13     11s] @file 23: lappend LIB_DIR ${TECH_DIR}/io
-[11/30 13:05:13     11s] @file 24:
-[11/30 13:05:13     11s] @file 25: #set LEF_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/lef
-[11/30 13:05:13     11s] @file 26: lappend LEF_DIR ${TECH_DIR}/giolib045_v3.3/lef
-[11/30 13:05:13     11s] @file 27:
-[11/30 13:05:13     11s] @file 28:
-[11/30 13:05:13     11s] @file 29:
-[11/30 13:05:13     11s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/synthesis/scripts/common/path.tcl
-[11/30 13:05:13     11s] @file 13:
-[11/30 13:05:13     11s] @file 14: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 15: # set tech files to be used in ".view"
-[11/30 13:05:13     11s] @file 16: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 17: # run_first.tcl
-[11/30 13:05:13     11s] @file 18:
-[11/30 13:05:13     11s] @file 19: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @file 20: # Initiates the design files (netlist, LEFs, timing libraries)
-[11/30 13:05:13     11s] @file 21: #-----------------------------------------------------------------------------
-[11/30 13:05:13     11s] @@file 22: set_db init_power_nets $NET_ONE
-[11/30 13:05:13     11s] @@file 23: set_db init_ground_nets $NET_ZERO
-[11/30 13:05:13     11s] @@file 24: read_mmmc ${LAYOUT_DIR}/scripts/${DESIGNS}.view
-[11/30 13:05:13     11s] #@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/somador.view (pre)
-[11/30 13:05:13     11s] @file 1:
-[11/30 13:05:13     11s] @file 2:
-[11/30 13:05:13     11s] @file 3: # timing libraries
-[11/30 13:05:13     11s] @@file 4: create_library_set -name fast -timing $BEST_LIST
-[11/30 13:05:13     11s] @@file 5: create_library_set -name slow -timing $WORST_LIST
-[11/30 13:05:13     11s] @file 6:
-[11/30 13:05:13     11s] @file 7: # capacitance files
-[11/30 13:05:13     11s] @@file 8: create_rc_corner -name rc_best -cap_table $CAP_MIN -temperature 0
-[11/30 13:05:13     11s] @@file 9: create_rc_corner -name rc_worst -cap_table $CAP_MAX -temperature 125
-[11/30 13:05:13     11s] @file 10:
-[11/30 13:05:13     11s] @file 11: # operating conditions
-[11/30 13:05:13     11s] @@file 12: create_opcond -name oc_slow -process {1.0} -voltage {0.90} -temperature {125} 
-[11/30 13:05:13     11s] @@file 13: create_opcond -name oc_fast -process {1.0} -voltage {1.32} -temperature {0} 
-[11/30 13:05:13     11s] @file 14:
-[11/30 13:05:13     11s] @file 15: # timing conditions
-[11/30 13:05:13     11s] @@file 16: create_timing_condition -name slow_timing -library_sets [list slow] -opcond oc_slow
-[11/30 13:05:13     11s] @@file 17: create_timing_condition -name fast_timing -library_sets [list fast] -opcond oc_fast
-[11/30 13:05:13     11s] @file 18:
-[11/30 13:05:13     11s] @file 19: # creating delay corners
-[11/30 13:05:13     11s] @@file 20: create_delay_corner -name slow_max -timing_condition slow_timing -rc_corner rc_worst
-[11/30 13:05:13     11s] @@file 21: create_delay_corner -name fast_min -timing_condition fast_timing -rc_corner rc_best
-[11/30 13:05:13     11s] @file 22:
-[11/30 13:05:13     11s] @file 23: # adding constraints
-[11/30 13:05:13     11s] @@file 24: create_constraint_mode -name normal_genus_slow_max -sdc_files ${PROJECT_DIR}/backend/synthesis/constraints/$DESIGNS.sdc
-[11/30 13:05:13     11s] @file 25:
-[11/30 13:05:13     11s] @file 26: # creating analysis views
-[11/30 13:05:13     11s] @@file 27: create_analysis_view -name analysis_normal_slow_max -constraint_mode {normal_genus_slow_max} -delay_corner slow_max
-[11/30 13:05:13     11s] @@file 28: create_analysis_view -name analysis_normal_fast_min -constraint_mode {normal_genus_slow_max} -delay_corner fast_min
-[11/30 13:05:13     11s] @file 29:
-[11/30 13:05:13     11s] @file 30: # defining which views to use in hold and setup analysis
-[11/30 13:05:13     11s] @@file 31: set_analysis_view -setup [list analysis_normal_slow_max] -hold [list analysis_normal_fast_min]
-[11/30 13:05:13     11s] @file 32:
-[11/30 13:05:13     11s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/somador.view
-[11/30 13:05:13     11s] Reading slow timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
-[11/30 13:05:13     11s] Read 489 cells in library 'slow_vdd1v0' 
-[11/30 13:05:13     11s] Reading fast timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib' ...
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
-[11/30 13:05:13     12s] Read 489 cells in library 'fast_vdd1v2' 
-[11/30 13:05:13     12s] Ending "PreSetAnalysisView" (total cpu=0:00:00.5, real=0:00:00.0, peak res=1030.5M, current mem=979.3M)
-[11/30 13:05:13     12s] @@file 25: read_physical -lef $LEF_LIST
-[11/30 13:05:13     12s] 
-[11/30 13:05:13     12s] Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_tech.lef ...
-[11/30 13:05:13     12s] 
-[11/30 13:05:13     12s] Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_macro.lef ...
-[11/30 13:05:13     12s] Set DBUPerIGU to M2 pitch 400.
-[11/30 13:05:13     12s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
-[11/30 13:05:13     12s] Type 'man IMPLF-200' for more detail.
-[11/30 13:05:13     12s] 
-[11/30 13:05:13     12s] ##  Check design process and node:  
-[11/30 13:05:13     12s] ##  Both design process and tech node are not set.
-[11/30 13:05:13     12s] 
-[11/30 13:05:13     12s] @@file 26: read_netlist ../../synthesis/deliverables/${DESIGNS}.v
-[11/30 13:05:13     12s] #% Begin Load netlist data ... (date=11/30 13:05:13, mem=991.8M)
-[11/30 13:05:13     12s] *** Begin netlist parsing (mem=1234.8M) ***
-[11/30 13:05:14     12s] Created 489 new cells from 2 timing libraries.
-[11/30 13:05:14     12s] Reading netlist ...
-[11/30 13:05:14     12s] Backslashed names will retain backslash and a trailing blank character.
-[11/30 13:05:14     12s] Reading verilog netlist '../../synthesis/deliverables/somador.v'
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] *** Memory Usage v#1 (Current mem = 1237.848M, initial mem = 492.887M) ***
-[11/30 13:05:14     12s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:01.0, mem=1237.8M) ***
-[11/30 13:05:14     12s] #% End Load netlist data ... (date=11/30 13:05:14, total cpu=0:00:00.0, real=0:00:01.0, peak res=1006.2M, current mem=1006.2M)
-[11/30 13:05:14     12s] Top level cell is somador.
-[11/30 13:05:14     12s] Hooked 978 DB cells to tlib cells.
-[11/30 13:05:14     12s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1023.6M, current mem=1023.6M)
-[11/30 13:05:14     12s] Starting recursive module instantiation check.
-[11/30 13:05:14     12s] No recursion found.
-[11/30 13:05:14     12s] Building hierarchical netlist for Cell somador ...
-[11/30 13:05:14     12s] *** Netlist is unique.
-[11/30 13:05:14     12s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
-[11/30 13:05:14     12s] ** info: there are 1073 modules.
-[11/30 13:05:14     12s] ** info: there are 17 stdCell insts.
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] *** Memory Usage v#1 (Current mem = 1301.262M, initial mem = 492.887M) ***
-[11/30 13:05:14     12s] @@file 27: init_design
-[11/30 13:05:14     12s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
-[11/30 13:05:14     12s] Type 'man IMPFP-3961' for more detail.
-[11/30 13:05:14     12s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
-[11/30 13:05:14     12s] Type 'man IMPFP-3961' for more detail.
-[11/30 13:05:14     12s] Start create_tracks
-[11/30 13:05:14     12s] Extraction setup Started 
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] Trim Metal Layers:
-[11/30 13:05:14     12s] Initializing multi-corner RC extraction with 2 active RC Corners ...
-[11/30 13:05:14     12s] Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
-[11/30 13:05:14     12s] Cap table was created using Encounter 09.11-s082_1.
-[11/30 13:05:14     12s] Process name: gpdk045.
-[11/30 13:05:14     12s] **WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
-[11/30 13:05:14     12s] Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
-[11/30 13:05:14     12s] Cap table was created using Encounter 09.11-s082_1.
-[11/30 13:05:14     12s] Process name: gpdk045.
-[11/30 13:05:14     12s] **WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
-[11/30 13:05:14     12s] Summary of Active RC-Corners : 
-[11/30 13:05:14     12s]  
-[11/30 13:05:14     12s]  Analysis View: analysis_normal_slow_max
-[11/30 13:05:14     12s]     RC-Corner Name        : rc_worst
-[11/30 13:05:14     12s]     RC-Corner Index       : 0
-[11/30 13:05:14     12s]     RC-Corner Temperature : 125 Celsius
-[11/30 13:05:14     12s]     RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
-[11/30 13:05:14     12s]     RC-Corner PreRoute Res Factor         : 1
-[11/30 13:05:14     12s]     RC-Corner PreRoute Cap Factor         : 1
-[11/30 13:05:14     12s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
-[11/30 13:05:14     12s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
-[11/30 13:05:14     12s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
-[11/30 13:05:14     12s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
-[11/30 13:05:14     12s]  
-[11/30 13:05:14     12s]  Analysis View: analysis_normal_fast_min
-[11/30 13:05:14     12s]     RC-Corner Name        : rc_best
-[11/30 13:05:14     12s]     RC-Corner Index       : 1
-[11/30 13:05:14     12s]     RC-Corner Temperature : 0 Celsius
-[11/30 13:05:14     12s]     RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
-[11/30 13:05:14     12s]     RC-Corner PreRoute Res Factor         : 1
-[11/30 13:05:14     12s]     RC-Corner PreRoute Cap Factor         : 1
-[11/30 13:05:14     12s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
-[11/30 13:05:14     12s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
-[11/30 13:05:14     12s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
-[11/30 13:05:14     12s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
-[11/30 13:05:14     12s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] Trim Metal Layers:
-[11/30 13:05:14     12s] LayerId::1 widthSet size::4
-[11/30 13:05:14     12s] LayerId::2 widthSet size::4
-[11/30 13:05:14     12s] LayerId::3 widthSet size::4
-[11/30 13:05:14     12s] LayerId::4 widthSet size::4
-[11/30 13:05:14     12s] LayerId::5 widthSet size::4
-[11/30 13:05:14     12s] LayerId::6 widthSet size::4
-[11/30 13:05:14     12s] LayerId::7 widthSet size::4
-[11/30 13:05:14     12s] LayerId::8 widthSet size::4
-[11/30 13:05:14     12s] LayerId::9 widthSet size::4
-[11/30 13:05:14     12s] LayerId::10 widthSet size::4
-[11/30 13:05:14     12s] LayerId::11 widthSet size::3
-[11/30 13:05:14     12s] eee: pegSigSF::1.070000
-[11/30 13:05:14     12s] Updating RC grid for preRoute extraction ...
-[11/30 13:05:14     12s] Initializing multi-corner resistance tables ...
-[11/30 13:05:14     12s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::9 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::10 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] eee: l::11 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
-[11/30 13:05:14     12s] {RT rc_worst 0 11 11 {8 0} {10 0} 2}
-[11/30 13:05:14     12s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.772700 newSi=0.000000 wHLS=1.931750 siPrev=0 viaL=0.000000
-[11/30 13:05:14     12s] *Info: initialize multi-corner CTS.
-[11/30 13:05:14     12s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1291.5M, current mem=1052.8M)
-[11/30 13:05:14     12s] Reading timing constraints file '/home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/synthesis/constraints/somador.sdc' ...
-[11/30 13:05:14     12s] Current (total cpu=0:00:12.9, real=0:00:15.0, peak res=1308.3M, current mem=1308.3M)
-[11/30 13:05:14     12s] somador
-[11/30 13:05:14     12s] INFO (CTE): Constraints read successfully.
-[11/30 13:05:14     12s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1402.4M, current mem=1402.4M)
-[11/30 13:05:14     12s] Current (total cpu=0:00:13.0, real=0:00:15.0, peak res=1402.4M, current mem=1402.4M)
-[11/30 13:05:14     12s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
-[11/30 13:05:14     12s] Summary for sequential cells identification: 
-[11/30 13:05:14     12s]   Identified SBFF number: 104
-[11/30 13:05:14     12s]   Identified MBFF number: 0
-[11/30 13:05:14     12s]   Identified SB Latch number: 0
-[11/30 13:05:14     12s]   Identified MB Latch number: 0
-[11/30 13:05:14     12s]   Not identified SBFF number: 16
-[11/30 13:05:14     12s]   Not identified MBFF number: 0
-[11/30 13:05:14     12s]   Not identified SB Latch number: 0
-[11/30 13:05:14     12s]   Not identified MB Latch number: 0
-[11/30 13:05:14     12s]   Number of sequential cells which are not FFs: 32
-[11/30 13:05:14     12s] Total number of combinational cells: 327
-[11/30 13:05:14     12s] Total number of sequential cells: 152
-[11/30 13:05:14     12s] Total number of tristate cells: 10
-[11/30 13:05:14     12s] Total number of level shifter cells: 0
-[11/30 13:05:14     12s] Total number of power gating cells: 0
-[11/30 13:05:14     12s] Total number of isolation cells: 0
-[11/30 13:05:14     12s] Total number of power switch cells: 0
-[11/30 13:05:14     12s] Total number of pulse generator cells: 0
-[11/30 13:05:14     12s] Total number of always on buffers: 0
-[11/30 13:05:14     12s] Total number of retention cells: 0
-[11/30 13:05:14     12s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
-[11/30 13:05:14     12s] Total number of usable buffers: 16
-[11/30 13:05:14     12s] List of unusable buffers:
-[11/30 13:05:14     12s] Total number of unusable buffers: 0
-[11/30 13:05:14     12s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
-[11/30 13:05:14     12s] Total number of usable inverters: 19
-[11/30 13:05:14     12s] List of unusable inverters:
-[11/30 13:05:14     12s] Total number of unusable inverters: 0
-[11/30 13:05:14     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[12/04 16:29:50      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_2258907_lad-09_aluno_1LvAwj.
+[12/04 16:29:50      8s] 
+[12/04 16:29:50      8s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[12/04 16:29:52      8s] [INFO] Loading PVS 23.11 fill procedures
+[12/04 16:29:53      9s] 
+[12/04 16:29:53      9s] **INFO:  MMMC transition support version v31-84 
+[12/04 16:29:53      9s] 
+[12/04 16:29:54     11s] #@ Processing -files option
+[12/04 16:29:54     11s] @innovus 1> source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
+[12/04 16:29:54     11s] #@ Begin verbose source (pre): source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
+[12/04 16:29:54     11s] @file 1:
+[12/04 16:29:54     11s] @file 2: # Last update: 2026/03/08
+[12/04 16:29:54     11s] @file 3:
+[12/04 16:29:54     11s] @file 4: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 5: # Load vriables set in run_first.tcl
+[12/04 16:29:54     11s] @file 6: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 7: source ../../synthesis/scripts/common/variables.tcl
+[12/04 16:29:54     11s] #@ Begin verbose source ../../synthesis/scripts/common/variables.tcl (pre)
+[12/04 16:29:54     11s] @file 1: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 2: # MAIN Custom Variables to be used by GENUS and INNOVUS (set in run_first.tcl)
+[12/04 16:29:54     11s] @file 3: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 4: set PROJECT_DIR $env(PROJECT_DIR)
+[12/04 16:29:54     11s] @file 5: set TECH_DIR $env(TECH_DIR)
+[12/04 16:29:54     11s] @file 6: set LEF_DIR $env(LEF_DIR)
+[12/04 16:29:54     11s] @file 7: set DESIGNS $env(DESIGNS)
+[12/04 16:29:54     11s] @file 8: set DESIGNS $env(DESIGNS)
+[12/04 16:29:54     11s] @file 9: set HDL_NAME $env(HDL_NAME)
+[12/04 16:29:54     11s] @file 10: set RTL_FILES $env(RTL_FILES)
+[12/04 16:29:54     11s] @file 11: set INTERCONNECT_MODE ple
+[12/04 16:29:54     11s] @file 12: # SDC related variables
+[12/04 16:29:54     11s] @file 13: set MAIN_CLOCK_NAME $env(MAIN_CLOCK_NAME)
+[12/04 16:29:54     11s] @file 14: set MAIN_RST_NAME $env(MAIN_RST_NAME)
+[12/04 16:29:54     11s] @file 15: set BEST_LIB_OPERATING_CONDITION $env(BEST_LIB_OPERATING_CONDITION)
+[12/04 16:29:54     11s] @file 16: set WORST_LIB_OPERATING_CONDITION $env(WORST_LIB_OPERATING_CONDITION)
+[12/04 16:29:54     11s] @file 17: set period_clk $env(period_clk)
+[12/04 16:29:54     11s] @file 18: set clk_uncertainty $env(clk_uncertainty)
+[12/04 16:29:54     11s] @file 19: set clk_latency $env(clk_latency)
+[12/04 16:29:54     11s] @file 20: set in_delay $env(in_delay)
+[12/04 16:29:54     11s] @file 21: set out_delay $env(out_delay)
+[12/04 16:29:54     11s] @file 22: set out_load $env(out_load)
+[12/04 16:29:54     11s] @file 23: set slew $env(slew)
+[12/04 16:29:54     11s] @file 24: set slew_min_rise $env(slew_min_rise)
+[12/04 16:29:54     11s] @file 25: set slew_min_fall $env(slew_min_fall)
+[12/04 16:29:54     11s] @file 26: set slew_max_rise $env(slew_max_rise)
+[12/04 16:29:54     11s] @file 27: set slew_max_fall $env(slew_max_fall)
+[12/04 16:29:54     11s] @file 28: # tech related variables
+[12/04 16:29:54     11s] @file 29: set WORST_LIST $env(WORST_LIST)
+[12/04 16:29:54     11s] @file 30: set BEST_LIST $env(BEST_LIST)
+[12/04 16:29:54     11s] @file 31: set LEF_LIST $env(LEF_LIST)
+[12/04 16:29:54     11s] @file 32: set WORST_CAP_LIST $env(WORST_CAP_LIST)
+[12/04 16:29:54     11s] @file 33: set QRC_LIST $env(QRC_LIST)
+[12/04 16:29:54     11s] @file 34: set CAP_MAX $env(CAP_MAX)
+[12/04 16:29:54     11s] @file 35: set CAP_MIN $env(CAP_MIN)
+[12/04 16:29:54     11s] @file 36: # power nets
+[12/04 16:29:54     11s] @file 37: set NET_ZERO $env(NET_ZERO)
+[12/04 16:29:54     11s] @file 38: set NET_ONE $env(NET_ONE)
+[12/04 16:29:54     11s] @file 39: # cts cells
+[12/04 16:29:54     11s] @file 40: set BUFFERS_CTS $env(BUFFERS_CTS)
+[12/04 16:29:54     11s] @file 41: set INVERTERS_CTS $env(INVERTERS_CTS)
+[12/04 16:29:54     11s] @file 42: # placing core design pins
+[12/04 16:29:54     11s] @file 43: set LEFT_CORE_PINS $env(LEFT_CORE_PINS)
+[12/04 16:29:54     11s] @file 44: set TOP_CORE_PINS $env(TOP_CORE_PINS)
+[12/04 16:29:54     11s] @file 45: set RIGHT_CORE_PINS $env(RIGHT_CORE_PINS)
+[12/04 16:29:54     11s] @file 46: set BOTTOM_CORE_PINS $env(BOTTOM_CORE_PINS)
+[12/04 16:29:54     11s] @file 47:
+[12/04 16:29:54     11s] #@ End verbose source ../../synthesis/scripts/common/variables.tcl
+[12/04 16:29:54     11s] @file 8:
+[12/04 16:29:54     11s] @file 9: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 10: # Load Path File
+[12/04 16:29:54     11s] @file 11: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 12: source ${PROJECT_DIR}/backend/synthesis/scripts/common/path.tcl
+[12/04 16:29:54     11s] #@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/synthesis/scripts/common/path.tcl (pre)
+[12/04 16:29:54     11s] @file 1:
+[12/04 16:29:54     11s] @file 2: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 3: # Common path variables (directory structure dependent)
+[12/04 16:29:54     11s] @file 4: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 5: set BACKEND_DIR ${PROJECT_DIR}/backend
+[12/04 16:29:54     11s] @file 6: set SYNT_DIR ${BACKEND_DIR}/synthesis
+[12/04 16:29:54     11s] @file 7: set SCRIPT_DIR ${SYNT_DIR}/scripts
+[12/04 16:29:54     11s] @file 8: set RPT_DIR ${SYNT_DIR}/reports
+[12/04 16:29:54     11s] @file 9: set DEV_DIR ${SYNT_DIR}/deliverables
+[12/04 16:29:54     11s] @file 10: set LAYOUT_DIR ${BACKEND_DIR}/layout
+[12/04 16:29:54     11s] @file 11:
+[12/04 16:29:54     11s] @file 12: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 13: # Setting rtl search directories
+[12/04 16:29:54     11s] @file 14: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 15: set FRONTEND_DIR ${PROJECT_DIR}/frontend
+[12/04 16:29:54     11s] @file 16: set OTHERS ""
+[12/04 16:29:54     11s] @file 17: lappend FRONTEND_DIR $OTHERS
+[12/04 16:29:54     11s] @file 18:
+[12/04 16:29:54     11s] @file 19: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 20: # Setting technology directories
+[12/04 16:29:54     11s] @file 21: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 22: #set LIB_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/timing
+[12/04 16:29:54     11s] @file 23: lappend LIB_DIR ${TECH_DIR}/io
+[12/04 16:29:54     11s] @file 24:
+[12/04 16:29:54     11s] @file 25: #set LEF_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/lef
+[12/04 16:29:54     11s] @file 26: lappend LEF_DIR ${TECH_DIR}/giolib045_v3.3/lef
+[12/04 16:29:54     11s] @file 27:
+[12/04 16:29:54     11s] @file 28:
+[12/04 16:29:54     11s] @file 29:
+[12/04 16:29:54     11s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/synthesis/scripts/common/path.tcl
+[12/04 16:29:54     11s] @file 13:
+[12/04 16:29:54     11s] @file 14: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 15: # set tech files to be used in ".view"
+[12/04 16:29:54     11s] @file 16: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 17: # run_first.tcl
+[12/04 16:29:54     11s] @file 18:
+[12/04 16:29:54     11s] @file 19: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @file 20: # Initiates the design files (netlist, LEFs, timing libraries)
+[12/04 16:29:54     11s] @file 21: #-----------------------------------------------------------------------------
+[12/04 16:29:54     11s] @@file 22: set_db init_power_nets $NET_ONE
+[12/04 16:29:54     11s] @@file 23: set_db init_ground_nets $NET_ZERO
+[12/04 16:29:54     11s] @@file 24: read_mmmc ${LAYOUT_DIR}/scripts/${DESIGNS}.view
+[12/04 16:29:54     11s] #@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/somador.view (pre)
+[12/04 16:29:54     11s] @file 1:
+[12/04 16:29:54     11s] @file 2:
+[12/04 16:29:54     11s] @file 3: # timing libraries
+[12/04 16:29:54     11s] @@file 4: create_library_set -name fast -timing $BEST_LIST
+[12/04 16:29:54     11s] @@file 5: create_library_set -name slow -timing $WORST_LIST
+[12/04 16:29:54     11s] @file 6:
+[12/04 16:29:54     11s] @file 7: # capacitance files
+[12/04 16:29:54     11s] @@file 8: create_rc_corner -name rc_best -cap_table $CAP_MIN -temperature 0
+[12/04 16:29:54     11s] @@file 9: create_rc_corner -name rc_worst -cap_table $CAP_MAX -temperature 125
+[12/04 16:29:54     11s] @file 10:
+[12/04 16:29:54     11s] @file 11: # operating conditions
+[12/04 16:29:54     11s] @@file 12: create_opcond -name oc_slow -process {1.0} -voltage {0.90} -temperature {125} 
+[12/04 16:29:54     11s] @@file 13: create_opcond -name oc_fast -process {1.0} -voltage {1.32} -temperature {0} 
+[12/04 16:29:54     11s] @file 14:
+[12/04 16:29:54     11s] @file 15: # timing conditions
+[12/04 16:29:54     11s] @@file 16: create_timing_condition -name slow_timing -library_sets [list slow] -opcond oc_slow
+[12/04 16:29:54     11s] @@file 17: create_timing_condition -name fast_timing -library_sets [list fast] -opcond oc_fast
+[12/04 16:29:54     11s] @file 18:
+[12/04 16:29:54     11s] @file 19: # creating delay corners
+[12/04 16:29:54     11s] @@file 20: create_delay_corner -name slow_max -timing_condition slow_timing -rc_corner rc_worst
+[12/04 16:29:54     11s] @@file 21: create_delay_corner -name fast_min -timing_condition fast_timing -rc_corner rc_best
+[12/04 16:29:54     11s] @file 22:
+[12/04 16:29:54     11s] @file 23: # adding constraints
+[12/04 16:29:54     11s] @@file 24: create_constraint_mode -name normal_genus_slow_max -sdc_files ${PROJECT_DIR}/backend/synthesis/constraints/$DESIGNS.sdc
+[12/04 16:29:54     11s] @file 25:
+[12/04 16:29:54     11s] @file 26: # creating analysis views
+[12/04 16:29:54     11s] @@file 27: create_analysis_view -name analysis_normal_slow_max -constraint_mode {normal_genus_slow_max} -delay_corner slow_max
+[12/04 16:29:54     11s] @@file 28: create_analysis_view -name analysis_normal_fast_min -constraint_mode {normal_genus_slow_max} -delay_corner fast_min
+[12/04 16:29:54     11s] @file 29:
+[12/04 16:29:54     11s] @file 30: # defining which views to use in hold and setup analysis
+[12/04 16:29:54     11s] @@file 31: set_analysis_view -setup [list analysis_normal_slow_max] -hold [list analysis_normal_fast_min]
+[12/04 16:29:54     11s] @file 32:
+[12/04 16:29:54     11s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/somador.view
+[12/04 16:29:54     11s] Reading slow timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/04 16:29:55     11s] Read 489 cells in library 'slow_vdd1v0' 
+[12/04 16:29:55     11s] Reading fast timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib' ...
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/04 16:29:55     11s] Read 489 cells in library 'fast_vdd1v2' 
+[12/04 16:29:55     11s] Ending "PreSetAnalysisView" (total cpu=0:00:00.5, real=0:00:01.0, peak res=1054.0M, current mem=1003.0M)
+[12/04 16:29:55     11s] @@file 25: read_physical -lef $LEF_LIST
+[12/04 16:29:55     11s] 
+[12/04 16:29:55     11s] Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_tech.lef ...
+[12/04 16:29:55     11s] 
+[12/04 16:29:55     11s] Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_macro.lef ...
+[12/04 16:29:55     11s] Set DBUPerIGU to M2 pitch 400.
+[12/04 16:29:55     11s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/04 16:29:55     11s] Type 'man IMPLF-200' for more detail.
+[12/04 16:29:55     11s] 
+[12/04 16:29:55     11s] ##  Check design process and node:  
+[12/04 16:29:55     11s] ##  Both design process and tech node are not set.
+[12/04 16:29:55     11s] 
+[12/04 16:29:55     11s] @@file 26: read_netlist ../../synthesis/deliverables/${DESIGNS}.v
+[12/04 16:29:55     11s] #% Begin Load netlist data ... (date=12/04 16:29:55, mem=1015.6M)
+[12/04 16:29:55     11s] *** Begin netlist parsing (mem=1236.5M) ***
+[12/04 16:29:55     11s] Created 489 new cells from 2 timing libraries.
+[12/04 16:29:55     11s] Reading netlist ...
+[12/04 16:29:55     11s] Backslashed names will retain backslash and a trailing blank character.
+[12/04 16:29:55     11s] Reading verilog netlist '../../synthesis/deliverables/somador.v'
+[12/04 16:29:55     11s] 
+[12/04 16:29:55     11s] *** Memory Usage v#1 (Current mem = 1238.527M, initial mem = 491.887M) ***
+[12/04 16:29:55     11s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1238.5M) ***
+[12/04 16:29:55     11s] #% End Load netlist data ... (date=12/04 16:29:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1029.8M, current mem=1029.8M)
+[12/04 16:29:55     11s] Top level cell is somador.
+[12/04 16:29:55     12s] Hooked 978 DB cells to tlib cells.
+[12/04 16:29:55     12s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1047.3M, current mem=1047.3M)
+[12/04 16:29:55     12s] Starting recursive module instantiation check.
+[12/04 16:29:55     12s] No recursion found.
+[12/04 16:29:55     12s] Building hierarchical netlist for Cell somador ...
+[12/04 16:29:55     12s] *** Netlist is unique.
+[12/04 16:29:55     12s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[12/04 16:29:55     12s] ** info: there are 1073 modules.
+[12/04 16:29:55     12s] ** info: there are 17 stdCell insts.
+[12/04 16:29:55     12s] 
+[12/04 16:29:55     12s] *** Memory Usage v#1 (Current mem = 1302.941M, initial mem = 491.887M) ***
+[12/04 16:29:55     12s] @@file 27: init_design
+[12/04 16:29:55     12s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/04 16:29:55     12s] Type 'man IMPFP-3961' for more detail.
+[12/04 16:29:55     12s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/04 16:29:55     12s] Type 'man IMPFP-3961' for more detail.
+[12/04 16:29:55     12s] Start create_tracks
+[12/04 16:29:55     12s] Extraction setup Started 
+[12/04 16:29:55     12s] 
+[12/04 16:29:55     12s] Trim Metal Layers:
+[12/04 16:29:55     12s] Initializing multi-corner RC extraction with 2 active RC Corners ...
+[12/04 16:29:55     12s] Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
+[12/04 16:29:55     12s] Cap table was created using Encounter 09.11-s082_1.
+[12/04 16:29:55     12s] Process name: gpdk045.
+[12/04 16:29:55     12s] **WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[12/04 16:29:55     12s] Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
+[12/04 16:29:55     12s] Cap table was created using Encounter 09.11-s082_1.
+[12/04 16:29:55     12s] Process name: gpdk045.
+[12/04 16:29:55     12s] **WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[12/04 16:29:55     12s] Summary of Active RC-Corners : 
+[12/04 16:29:55     12s]  
+[12/04 16:29:55     12s]  Analysis View: analysis_normal_slow_max
+[12/04 16:29:55     12s]     RC-Corner Name        : rc_worst
+[12/04 16:29:55     12s]     RC-Corner Index       : 0
+[12/04 16:29:55     12s]     RC-Corner Temperature : 125 Celsius
+[12/04 16:29:55     12s]     RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
+[12/04 16:29:55     12s]     RC-Corner PreRoute Res Factor         : 1
+[12/04 16:29:55     12s]     RC-Corner PreRoute Cap Factor         : 1
+[12/04 16:29:55     12s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/04 16:29:55     12s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/04 16:29:55     12s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/04 16:29:55     12s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/04 16:29:55     12s]  
+[12/04 16:29:55     12s]  Analysis View: analysis_normal_fast_min
+[12/04 16:29:55     12s]     RC-Corner Name        : rc_best
+[12/04 16:29:55     12s]     RC-Corner Index       : 1
+[12/04 16:29:55     12s]     RC-Corner Temperature : 0 Celsius
+[12/04 16:29:55     12s]     RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
+[12/04 16:29:55     12s]     RC-Corner PreRoute Res Factor         : 1
+[12/04 16:29:55     12s]     RC-Corner PreRoute Cap Factor         : 1
+[12/04 16:29:55     12s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/04 16:29:55     12s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/04 16:29:55     12s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/04 16:29:55     12s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/04 16:29:55     12s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/04 16:29:55     12s] 
+[12/04 16:29:55     12s] Trim Metal Layers:
+[12/04 16:29:55     12s] LayerId::1 widthSet size::4
+[12/04 16:29:55     12s] LayerId::2 widthSet size::4
+[12/04 16:29:55     12s] LayerId::3 widthSet size::4
+[12/04 16:29:55     12s] LayerId::4 widthSet size::4
+[12/04 16:29:55     12s] LayerId::5 widthSet size::4
+[12/04 16:29:55     12s] LayerId::6 widthSet size::4
+[12/04 16:29:55     12s] LayerId::7 widthSet size::4
+[12/04 16:29:55     12s] LayerId::8 widthSet size::4
+[12/04 16:29:55     12s] LayerId::9 widthSet size::4
+[12/04 16:29:55     12s] LayerId::10 widthSet size::4
+[12/04 16:29:55     12s] LayerId::11 widthSet size::3
+[12/04 16:29:55     12s] eee: pegSigSF::1.070000
+[12/04 16:29:55     12s] Updating RC grid for preRoute extraction ...
+[12/04 16:29:55     12s] Initializing multi-corner resistance tables ...
+[12/04 16:29:55     12s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::9 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::10 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] eee: l::11 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/04 16:29:55     12s] {RT rc_worst 0 11 11 {8 0} {10 0} 2}
+[12/04 16:29:55     12s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.772700 newSi=0.000000 wHLS=1.931750 siPrev=0 viaL=0.000000
+[12/04 16:29:55     12s] *Info: initialize multi-corner CTS.
+[12/04 16:29:55     12s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1313.4M, current mem=1073.6M)
+[12/04 16:29:56     12s] Reading timing constraints file '/home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/synthesis/constraints/somador.sdc' ...
+[12/04 16:29:56     12s] Current (total cpu=0:00:12.4, real=0:00:18.0, peak res=1329.1M, current mem=1329.1M)
+[12/04 16:29:56     12s] somador
+[12/04 16:29:56     12s] INFO (CTE): Constraints read successfully.
+[12/04 16:29:56     12s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1423.0M, current mem=1423.0M)
+[12/04 16:29:56     12s] Current (total cpu=0:00:12.5, real=0:00:18.0, peak res=1423.0M, current mem=1423.0M)
+[12/04 16:29:56     12s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[12/04 16:29:56     12s] Summary for sequential cells identification: 
+[12/04 16:29:56     12s]   Identified SBFF number: 104
+[12/04 16:29:56     12s]   Identified MBFF number: 0
+[12/04 16:29:56     12s]   Identified SB Latch number: 0
+[12/04 16:29:56     12s]   Identified MB Latch number: 0
+[12/04 16:29:56     12s]   Not identified SBFF number: 16
+[12/04 16:29:56     12s]   Not identified MBFF number: 0
+[12/04 16:29:56     12s]   Not identified SB Latch number: 0
+[12/04 16:29:56     12s]   Not identified MB Latch number: 0
+[12/04 16:29:56     12s]   Number of sequential cells which are not FFs: 32
+[12/04 16:29:56     12s] Total number of combinational cells: 327
+[12/04 16:29:56     12s] Total number of sequential cells: 152
+[12/04 16:29:56     12s] Total number of tristate cells: 10
+[12/04 16:29:56     12s] Total number of level shifter cells: 0
+[12/04 16:29:56     12s] Total number of power gating cells: 0
+[12/04 16:29:56     12s] Total number of isolation cells: 0
+[12/04 16:29:56     12s] Total number of power switch cells: 0
+[12/04 16:29:56     12s] Total number of pulse generator cells: 0
+[12/04 16:29:56     12s] Total number of always on buffers: 0
+[12/04 16:29:56     12s] Total number of retention cells: 0
+[12/04 16:29:56     12s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/04 16:29:56     12s] Total number of usable buffers: 16
+[12/04 16:29:56     12s] List of unusable buffers:
+[12/04 16:29:56     12s] Total number of unusable buffers: 0
+[12/04 16:29:56     12s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/04 16:29:56     12s] Total number of usable inverters: 19
+[12/04 16:29:56     12s] List of unusable inverters:
+[12/04 16:29:56     12s] Total number of unusable inverters: 0
+[12/04 16:29:56     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/04 16:29:56     12s] Total number of identified usable delay cells: 8
+[12/04 16:29:56     12s] List of identified unusable delay cells:[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
 
-[11/30 13:05:14     12s] Total number of identified usable delay cells: 8
-[11/30 13:05:14     12s] List of identified unusable delay cells:
-[11/30 13:05:14     12s] Total number of identified unusable delay cells: 0
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] TimeStamp Deleting Cell Server Begin ...
-[11/30 13:05:14     12s] 
-[11/30 13:05:14     12s] TimeStamp Deleting Cell Server End ...
-[11/30 13:05:14     13s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1424.7M, current mem=1424.7M)
-[11/30 13:05:14     13s] 
-[11/30 13:05:14     13s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
-[11/30 13:05:14     13s] Summary for sequential cells identification: 
-[11/30 13:05:14     13s]   Identified SBFF number: 104
-[11/30 13:05:14     13s]   Identified MBFF number: 0
-[11/30 13:05:14     13s]   Identified SB Latch number: 0
-[11/30 13:05:14     13s]   Identified MB Latch number: 0
-[11/30 13:05:14     13s]   Not identified SBFF number: 16
-[11/30 13:05:14     13s]   Not identified MBFF number: 0
-[11/30 13:05:14     13s]   Not identified SB Latch number: 0
-[11/30 13:05:14     13s]   Not identified MB Latch number: 0
-[11/30 13:05:14     13s]   Number of sequential cells which are not FFs: 32
-[11/30 13:05:14     13s]  Visiting view : analysis_normal_slow_max
-[11/30 13:05:14     13s]    : PowerDomain = none : Weighted F : unweighted  = 37.80 (1.000) with rcCorner = 0
-[11/30 13:05:14     13s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
-[11/30 13:05:14     13s]  Visiting view : analysis_normal_fast_min
-[11/30 13:05:14     13s]    : PowerDomain = none : Weighted F : unweighted  = 9.90 (1.000) with rcCorner = 1
-[11/30 13:05:14     13s]    : PowerDomain = none : Weighted F : unweighted  = 4.50 (1.000) with rcCorner = -1
-[11/30 13:05:14     13s] TLC MultiMap info (StdDelay):
-[11/30 13:05:14     13s]   : fast_min + fast + 1 + rc_best := 9.9ps
-[11/30 13:05:14     13s]   : slow_max + slow + 1 + no RcCorner := 20.1ps
-[11/30 13:05:14     13s]   : fast_min + fast + 1 + no RcCorner := 4.5ps
-[11/30 13:05:14     13s]   : slow_max + slow + 1 + rc_worst := 37.8ps
-[11/30 13:05:14     13s]  Setting StdDelay to: 37.8ps
-[11/30 13:05:14     13s] 
-[11/30 13:05:14     13s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
-[11/30 13:05:14     13s] 
-[11/30 13:05:14     13s] TimeStamp Deleting Cell Server Begin ...
-[11/30 13:05:14     13s] 
-[11/30 13:05:14     13s] TimeStamp Deleting Cell Server End ...
-[11/30 13:05:14     13s] #@ End verbose source: /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
-[11/30 13:05:14     13s] @innovus 2> check_design -type {netlist}
-
-[11/30 13:07:02     19s] Usage: check_design [-help] [-out_file <string>] {[-type {power_intent timing hierarchical pin_assign budget assign_statements place opt cts route signoff all}] [-no_check ]} [-type {power_intent timing hierarchical pin_assign budget assign_statements place opt cts route signoff all} ]
-[11/30 13:07:02     19s] 
-[11/30 13:07:02     19s] **ERROR: (IMPTCM-23):	"netlist" is not a valid enum for "-type", the allowed values are {power_intent timing hierarchical pin_assign budget assign_statements place opt cts route signoff all}.
-[11/30 13:07:03     19s] 
-[11/30 13:07:03     19s] 
-[11/30 13:07:03     19s] @innovus 3> check_design -type {NETLIST}
-
-[11/30 13:07:15     19s] Usage: check_design [-help] [-out_file <string>] {[-type {power_intent timing hierarchical pin_assign budget assign_statements place opt cts route signoff all}] [-no_check ]} [-type {power_intent timing hierarchical pin_assign budget assign_statements place opt cts route signoff all} ]
-[11/30 13:07:15     19s] 
-[11/30 13:07:15     19s] **ERROR: (IMPTCM-23):	"NETLIST" is not a valid enum for "-type", the allowed values are {power_intent timing hierarchical pin_assign budget assign_statements place opt cts route signoff all}.
-[11/30 13:07:15     19s] 
-[11/30 13:07:15     19s] 
-[11/30 13:07:15     19s] @innovus 4> check_design -type {timing}
-[1C
-[11/30 13:07:44     21s] Begin: Design checking
-[11/30 13:07:44     21s]         No issues found during checks.
-[11/30 13:07:44     21s] 		(Real time: 0:00:00.0, Memory: 1723.8M)
-[11/30 13:07:44     21s] 
-[11/30 13:07:44     21s] **INFO: Identified 0 error(s) and 0 warning(s) during 'check_design -type {timing}'.
-[11/30 13:07:44     21s] End: Design checking
-[11/30 13:07:44     21s] 0
-[11/30 13:07:44     21s] @innovus 5> check_design -type {hierarchical}
-Begin: Design checking
-[11/30 13:08:06     22s] Design does not have Hierarchical Partitions. check_design  will ignore check type hierarchical.
-[11/30 13:08:06     22s]         No issues found during checks.
-[11/30 13:08:06     22s] 		(Real time: 0:00:00.0, Memory: 1723.8M)
-[11/30 13:08:06     22s] 
-[11/30 13:08:06     22s] **INFO: Identified 0 error(s) and 0 warning(s) during 'check_design -type {hierarchical}'.
-[11/30 13:08:06     22s] End: Design checking
-[11/30 13:08:06     22s] 0
-[11/30 13:08:06     22s] @innovus 6> -stylus -overwrite
-[11/30 13:08:35     24s] invalid command name "-stylus"
-invalid command name "-stylus"
-[11/30 13:08:35     24s] @innovus 7> report_timing > ../reports/timing_init.rpt
-AAE_INFO: opIsDesignInPostRouteState() is 0
-[11/30 13:11:16     33s] AAE DB initialization (MEM=1723.81 CPU=0:00:00.0 REAL=0:00:00.0) 
-[11/30 13:11:16     33s] #################################################################################
-[11/30 13:11:16     33s] # Design Stage: PreRoute
-[11/30 13:11:16     33s] # Design Name: somador
-[11/30 13:11:16     33s] # Design Mode: 90nm
-[11/30 13:11:16     33s] # Analysis Mode: MMMC Non-OCV 
-[11/30 13:11:16     33s] # Parasitics Mode: No SPEF/RCDB 
-[11/30 13:11:16     33s] # Signoff Settings: SI Off 
-[11/30 13:11:16     33s] #################################################################################
-[11/30 13:11:16     33s] Calculate delays in BcWc mode...
-[11/30 13:11:16     33s] Topological Sorting (REAL = 0:00:00.0, MEM = 1735.3M, InitMEM = 1735.3M)
-[11/30 13:11:16     33s] Start delay calculation (fullDC) (1 T). (MEM=1735.32)
-[11/30 13:11:16     33s] Start AAE Lib Loading. (MEM=1735.32)
-[11/30 13:11:16     33s] End AAE Lib Loading. (MEM=1763.94 CPU=0:00:00.0 Real=0:00:00.0)
-[11/30 13:11:16     33s] End AAE Lib Interpolated Model. (MEM=1763.94 CPU Time=0:00:00.0, Real Time=0:00:00.0)
-[11/30 13:11:17     33s] Total number of fetched objects 44
-[11/30 13:11:17     33s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
-[11/30 13:11:17     33s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
-[11/30 13:11:17     33s] End delay calculation. (MEM=1845.88 CPU=0:00:00.0 REAL=0:00:00.0)
-[11/30 13:11:17     33s] *** CDM Built up (cpu=0:00:00.1  real=0:00:01.0  mem= 1845.9M) ***
-[11/30 13:11:17     33s] End delay calculation (fullDC). (MEM=1845.88 CPU=0:00:00.1 REAL=0:00:01.0)
-[11/30 13:11:17     33s] @innovus 8> 
+[12/04 16:29:56     12s] Total number of identified unusable delay cells: 0
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Deleting Cell Server Begin ...
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Deleting Cell Server End ...
+[12/04 16:29:56     12s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1445.3M, current mem=1445.2M)
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[12/04 16:29:56     12s] Summary for sequential cells identification: 
+[12/04 16:29:56     12s]   Identified SBFF number: 104
+[12/04 16:29:56     12s]   Identified MBFF number: 0
+[12/04 16:29:56     12s]   Identified SB Latch number: 0
+[12/04 16:29:56     12s]   Identified MB Latch number: 0
+[12/04 16:29:56     12s]   Not identified SBFF number: 16
+[12/04 16:29:56     12s]   Not identified MBFF number: 0
+[12/04 16:29:56     12s]   Not identified SB Latch number: 0
+[12/04 16:29:56     12s]   Not identified MB Latch number: 0
+[12/04 16:29:56     12s]   Number of sequential cells which are not FFs: 32
+[12/04 16:29:56     12s]  Visiting view : analysis_normal_slow_max
+[12/04 16:29:56     12s]    : PowerDomain = none : Weighted F : unweighted  = 37.80 (1.000) with rcCorner = 0
+[12/04 16:29:56     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/04 16:29:56     12s]  Visiting view : analysis_normal_fast_min
+[12/04 16:29:56     12s]    : PowerDomain = none : Weighted F : unweighted  = 9.90 (1.000) with rcCorner = 1
+[12/04 16:29:56     12s]    : PowerDomain = none : Weighted F : unweighted  = 4.50 (1.000) with rcCorner = -1
+[12/04 16:29:56     12s] TLC MultiMap info (StdDelay):
+[12/04 16:29:56     12s]   : fast_min + fast + 1 + no RcCorner := 4.5ps
+[12/04 16:29:56     12s]   : fast_min + fast + 1 + rc_best := 9.9ps
+[12/04 16:29:56     12s]   : slow_max + slow + 1 + no RcCorner := 20.1ps
+[12/04 16:29:56     12s]   : slow_max + slow + 1 + rc_worst := 37.8ps
+[12/04 16:29:56     12s]  Setting StdDelay to: 37.8ps
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Deleting Cell Server Begin ...
+[12/04 16:29:56     12s] 
+[12/04 16:29:56     12s] TimeStamp Deleting Cell Server End ...
+[12/04 16:29:56     12s] #@ End verbose source: /home/aluno/njr/CI-inovador/projeto-fisico/lab7/lab07/somador/backend/layout/scripts/layout.tcl
+[12/04 16:29:56     12s] @innovus 2> 
