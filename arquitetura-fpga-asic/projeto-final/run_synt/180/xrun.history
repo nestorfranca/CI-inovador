@@ -1,2 +1,0 @@
-#e1(30Nov2026:15:46:15): source ./xcelium.d/env.d/env.history.30Nov2026_15_46_15
-s1(30Nov2026:15:46:15):  xrun -64bit -sv -clean -access +r -top ula_tb /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/tb/ula_tb.sv /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/outputs/180/ula.v /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/projeto-final/library/180/osu018_stdcells.v 
