@@ -1,6 +1,6 @@
 `timescale 1ns/10ps
 
-module tb_design;
+module tb;
     logic       clk = 0;
     logic       reset = 1;
     logic [7:0] dado;
@@ -21,10 +21,10 @@ module tb_design;
         end
 
     initial begin
-        $shm_open("waves.shm");
-        $shm_probe(tb_design, "AS");
+        $dumpfile("waves.vcd");
+        $dumpvars(0, tb);
 
-        repeat (3) @(negedge clk);
+        repeat (110) @(negedge clk);
         if (fim !== 0) $error("fim deveria ser 0 no reset");
         reset = 0;
 

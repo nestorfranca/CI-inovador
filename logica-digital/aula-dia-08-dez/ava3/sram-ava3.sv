@@ -2,7 +2,7 @@
  
 module design_multiplexa_sram
 #(
-    parameter logic [7:0] LEITURA = 8'hEA
+    parameter logic [7:0] LEITURA = 8'h0A
 )(
     //Entradas
 	input logic clk,
@@ -89,7 +89,7 @@ SPRAM256X8
 	.D(data_memory),		// RAM data input bus
 	.ADR(address_memory),	// RAM address bus
 	.CLK(clk),	// RAM clock
-	.ENB(1'b0),	// RAM enable
+	.ENB(reset),	// RAM enable
 	.WEB(web),	// RAM write enable, 0-active
 	.OEB(1'b0),	// RAM output enable, 0-active
 	.RTEST(),	// RAM reset test output
