@@ -1,0 +1,1659 @@
+[12/09 09:34:35      0s] 
+[12/09 09:34:35      0s] Cadence Innovus(TM) Implementation System.
+[12/09 09:34:35      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/09 09:34:35      0s] 
+[12/09 09:34:35      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[12/09 09:34:35      0s] Options:	-stylus -overwrite -file /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl 
+[12/09 09:34:35      0s] Date:		Wed Dec  9 09:34:27 2026
+[12/09 09:34:35      0s] Host:		lad-09 (x86_64 w/Linux 4.18.0-553.183.1.el8_10.x86_64) (14cores*20cpus*13th Gen Intel(R) Core(TM) i5-13500 24576KB)
+[12/09 09:34:35      0s] OS:		Rocky Linux release 8.10 (Green Obsidian)
+[12/09 09:34:35      0s] 
+[12/09 09:34:35      0s] License:
+[12/09 09:34:35      0s] 		[09:34:35.461249] Configured Lic search path (21.01-s002): 5280@melicense.embedded.ufcg.edu.br
+[12/09 09:34:35      0s] 
+[12/09 09:34:35      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/09 09:34:35      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/09 09:34:41      4s] 
+[12/09 09:34:41      4s] 
+[12/09 09:34:43      7s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[12/09 09:34:44      8s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[12/09 09:34:44      8s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[12/09 09:34:44      8s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[12/09 09:34:44      8s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[12/09 09:34:44      8s] @(#)CDS: CPE v21.15-s076
+[12/09 09:34:44      8s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[12/09 09:34:44      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[12/09 09:34:44      8s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/09 09:34:44      8s] @(#)CDS: RCDB 11.15.0
+[12/09 09:34:44      8s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[12/09 09:34:44      8s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[12/09 09:34:44      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_2553712_lad-09_aluno_tgPege.
+
+[12/09 09:34:44      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_2553712_lad-09_aluno_tgPege.
+[12/09 09:34:44      8s] 
+[12/09 09:34:44      8s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[12/09 09:34:45      8s] [INFO] Loading PVS 23.11 fill procedures
+[12/09 09:34:46      9s] 
+[12/09 09:34:46      9s] **INFO:  MMMC transition support version v31-84 
+[12/09 09:34:46      9s] 
+[12/09 09:34:48     11s] #@ Processing -files option
+[12/09 09:34:48     11s] @innovus 1> source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl
+[12/09 09:34:48     11s] #@ Begin verbose source (pre): source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl
+[12/09 09:34:48     11s] @file 1:
+[12/09 09:34:48     11s] @file 2: # Last update: 2026/03/08
+[12/09 09:34:48     11s] @file 3:
+[12/09 09:34:48     11s] @file 4: # LAB 07 (down)
+[12/09 09:34:48     11s] @file 5:
+[12/09 09:34:48     11s] @file 6: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 7: # Load vriables set in run_first.tcl
+[12/09 09:34:48     11s] @file 8: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 9: source ../../synthesis/scripts/common/variables.tcl
+[12/09 09:34:48     11s] #@ Begin verbose source ../../synthesis/scripts/common/variables.tcl (pre)
+[12/09 09:34:48     11s] @file 1: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 2: # MAIN Custom Variables to be used by GENUS and INNOVUS (set in run_first.tcl)
+[12/09 09:34:48     11s] @file 3: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 4: set PROJECT_DIR $env(PROJECT_DIR)
+[12/09 09:34:48     11s] @file 5: set TECH_DIR $env(TECH_DIR)
+[12/09 09:34:48     11s] @file 6: set LEF_DIR $env(LEF_DIR)
+[12/09 09:34:48     11s] @file 7: set DESIGNS $env(DESIGNS)
+[12/09 09:34:48     11s] @file 8: set DESIGNS $env(DESIGNS)
+[12/09 09:34:48     11s] @file 9: set HDL_NAME $env(HDL_NAME)
+[12/09 09:34:48     11s] @file 10: set RTL_FILES $env(RTL_FILES)
+[12/09 09:34:48     11s] @file 11: set INTERCONNECT_MODE ple
+[12/09 09:34:48     11s] @file 12: # SDC related variables
+[12/09 09:34:48     11s] @file 13: set MAIN_CLOCK_NAME $env(MAIN_CLOCK_NAME)
+[12/09 09:34:48     11s] @file 14: set MAIN_RST_NAME $env(MAIN_RST_NAME)
+[12/09 09:34:48     11s] @file 15: set BEST_LIB_OPERATING_CONDITION $env(BEST_LIB_OPERATING_CONDITION)
+[12/09 09:34:48     11s] @file 16: set WORST_LIB_OPERATING_CONDITION $env(WORST_LIB_OPERATING_CONDITION)
+[12/09 09:34:48     11s] @file 17: set period_clk $env(period_clk)
+[12/09 09:34:48     11s] @file 18: set clk_uncertainty $env(clk_uncertainty)
+[12/09 09:34:48     11s] @file 19: set clk_latency $env(clk_latency)
+[12/09 09:34:48     11s] @file 20: set in_delay $env(in_delay)
+[12/09 09:34:48     11s] @file 21: set out_delay $env(out_delay)
+[12/09 09:34:48     11s] @file 22: set out_load $env(out_load)
+[12/09 09:34:48     11s] @file 23: set slew $env(slew)
+[12/09 09:34:48     11s] @file 24: set slew_min_rise $env(slew_min_rise)
+[12/09 09:34:48     11s] @file 25: set slew_min_fall $env(slew_min_fall)
+[12/09 09:34:48     11s] @file 26: set slew_max_rise $env(slew_max_rise)
+[12/09 09:34:48     11s] @file 27: set slew_max_fall $env(slew_max_fall)
+[12/09 09:34:48     11s] @file 28: # tech related variables
+[12/09 09:34:48     11s] @file 29: set WORST_LIST $env(WORST_LIST)
+[12/09 09:34:48     11s] @file 30: set BEST_LIST $env(BEST_LIST)
+[12/09 09:34:48     11s] @file 31: set LEF_LIST $env(LEF_LIST)
+[12/09 09:34:48     11s] @file 32: set WORST_CAP_LIST $env(WORST_CAP_LIST)
+[12/09 09:34:48     11s] @file 33: set QRC_LIST $env(QRC_LIST)
+[12/09 09:34:48     11s] @file 34: set CAP_MAX $env(CAP_MAX)
+[12/09 09:34:48     11s] @file 35: set CAP_MIN $env(CAP_MIN)
+[12/09 09:34:48     11s] @file 36: # power nets
+[12/09 09:34:48     11s] @file 37: set NET_ZERO $env(NET_ZERO)
+[12/09 09:34:48     11s] @file 38: set NET_ONE $env(NET_ONE)
+[12/09 09:34:48     11s] @file 39: # cts cells
+[12/09 09:34:48     11s] @file 40: set BUFFERS_CTS $env(BUFFERS_CTS)
+[12/09 09:34:48     11s] @file 41: set INVERTERS_CTS $env(INVERTERS_CTS)
+[12/09 09:34:48     11s] @file 42: # placing core design pins
+[12/09 09:34:48     11s] @file 43: set LEFT_CORE_PINS $env(LEFT_CORE_PINS)
+[12/09 09:34:48     11s] @file 44: set TOP_CORE_PINS $env(TOP_CORE_PINS)
+[12/09 09:34:48     11s] @file 45: set RIGHT_CORE_PINS $env(RIGHT_CORE_PINS)
+[12/09 09:34:48     11s] @file 46: set BOTTOM_CORE_PINS $env(BOTTOM_CORE_PINS)
+[12/09 09:34:48     11s] @file 47:
+[12/09 09:34:48     11s] #@ End verbose source ../../synthesis/scripts/common/variables.tcl
+[12/09 09:34:48     11s] @file 10:
+[12/09 09:34:48     11s] @file 11: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 12: # Load Path File
+[12/09 09:34:48     11s] @file 13: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 14: source ${PROJECT_DIR}/backend/synthesis/scripts/common/path.tcl
+[12/09 09:34:48     11s] #@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/synthesis/scripts/common/path.tcl (pre)
+[12/09 09:34:48     11s] @file 1:
+[12/09 09:34:48     11s] @file 2: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 3: # Common path variables (directory structure dependent)
+[12/09 09:34:48     11s] @file 4: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 5: set BACKEND_DIR ${PROJECT_DIR}/backend
+[12/09 09:34:48     11s] @file 6: set SYNT_DIR ${BACKEND_DIR}/synthesis
+[12/09 09:34:48     11s] @file 7: set SCRIPT_DIR ${SYNT_DIR}/scripts
+[12/09 09:34:48     11s] @file 8: set RPT_DIR ${SYNT_DIR}/reports
+[12/09 09:34:48     11s] @file 9: set DEV_DIR ${SYNT_DIR}/deliverables
+[12/09 09:34:48     11s] @file 10: set LAYOUT_DIR ${BACKEND_DIR}/layout
+[12/09 09:34:48     11s] @file 11:
+[12/09 09:34:48     11s] @file 12: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 13: # Setting rtl search directories
+[12/09 09:34:48     11s] @file 14: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 15: set FRONTEND_DIR ${PROJECT_DIR}/frontend
+[12/09 09:34:48     11s] @file 16: set OTHERS ""
+[12/09 09:34:48     11s] @file 17: lappend FRONTEND_DIR $OTHERS
+[12/09 09:34:48     11s] @file 18:
+[12/09 09:34:48     11s] @file 19: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 20: # Setting technology directories
+[12/09 09:34:48     11s] @file 21: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 22: #set LIB_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/timing
+[12/09 09:34:48     11s] @file 23: lappend LIB_DIR ${TECH_DIR}/io
+[12/09 09:34:48     11s] @file 24:
+[12/09 09:34:48     11s] @file 25: #set LEF_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/lef
+[12/09 09:34:48     11s] @file 26: lappend LEF_DIR ${TECH_DIR}/giolib045_v3.3/lef
+[12/09 09:34:48     11s] @file 27:
+[12/09 09:34:48     11s] @file 28:
+[12/09 09:34:48     11s] @file 29:
+[12/09 09:34:48     11s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/synthesis/scripts/common/path.tcl
+[12/09 09:34:48     11s] @file 15:
+[12/09 09:34:48     11s] @file 16: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 17: # set tech files to be used in ".view"
+[12/09 09:34:48     11s] @file 18: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 19: # run_first.tcl
+[12/09 09:34:48     11s] @file 20:
+[12/09 09:34:48     11s] @file 21: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @file 22: # Initiates the design files (netlist, LEFs, timing libraries)
+[12/09 09:34:48     11s] @file 23: #-----------------------------------------------------------------------------
+[12/09 09:34:48     11s] @@file 24: set_db init_power_nets $NET_ONE
+[12/09 09:34:48     11s] @@file 25: set_db init_ground_nets $NET_ZERO
+[12/09 09:34:48     11s] @@file 26: read_mmmc ${LAYOUT_DIR}/scripts/${DESIGNS}.view
+[12/09 09:34:48     11s] #@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/somador.view (pre)
+[12/09 09:34:48     11s] @file 1:
+[12/09 09:34:48     11s] @file 2:
+[12/09 09:34:48     11s] @file 3: # timing libraries
+[12/09 09:34:48     11s] @@file 4: create_library_set -name fast -timing $BEST_LIST
+[12/09 09:34:48     11s] @@file 5: create_library_set -name slow -timing $WORST_LIST
+[12/09 09:34:48     11s] @file 6:
+[12/09 09:34:48     11s] @file 7: # capacitance files
+[12/09 09:34:48     11s] @@file 8: create_rc_corner -name rc_best -cap_table $CAP_MIN -temperature 0
+[12/09 09:34:48     11s] @@file 9: create_rc_corner -name rc_worst -cap_table $CAP_MAX -temperature 125
+[12/09 09:34:48     11s] @file 10:
+[12/09 09:34:48     11s] @file 11: # operating conditions
+[12/09 09:34:48     11s] @@file 12: create_opcond -name oc_slow -process {1.0} -voltage {0.90} -temperature {125} 
+[12/09 09:34:48     11s] @@file 13: create_opcond -name oc_fast -process {1.0} -voltage {1.32} -temperature {0} 
+[12/09 09:34:48     11s] @file 14:
+[12/09 09:34:48     11s] @file 15: # timing conditions
+[12/09 09:34:48     11s] @@file 16: create_timing_condition -name slow_timing -library_sets [list slow] -opcond oc_slow
+[12/09 09:34:48     11s] @@file 17: create_timing_condition -name fast_timing -library_sets [list fast] -opcond oc_fast
+[12/09 09:34:48     11s] @file 18:
+[12/09 09:34:48     11s] @file 19: # creating delay corners
+[12/09 09:34:48     11s] @@file 20: create_delay_corner -name slow_max -timing_condition slow_timing -rc_corner rc_worst
+[12/09 09:34:48     11s] @@file 21: create_delay_corner -name fast_min -timing_condition fast_timing -rc_corner rc_best
+[12/09 09:34:48     11s] @file 22:
+[12/09 09:34:48     11s] @file 23: # adding constraints
+[12/09 09:34:48     11s] @@file 24: create_constraint_mode -name normal_genus_slow_max -sdc_files ${PROJECT_DIR}/backend/synthesis/constraints/$DESIGNS.sdc
+[12/09 09:34:48     11s] @file 25:
+[12/09 09:34:48     11s] @file 26: # creating analysis views
+[12/09 09:34:48     11s] @@file 27: create_analysis_view -name analysis_normal_slow_max -constraint_mode {normal_genus_slow_max} -delay_corner slow_max
+[12/09 09:34:48     11s] @@file 28: create_analysis_view -name analysis_normal_fast_min -constraint_mode {normal_genus_slow_max} -delay_corner fast_min
+[12/09 09:34:48     11s] @file 29:
+[12/09 09:34:48     11s] @file 30: # defining which views to use in hold and setup analysis
+[12/09 09:34:48     11s] @@file 31: set_analysis_view -setup [list analysis_normal_slow_max] -hold [list analysis_normal_fast_min]
+[12/09 09:34:48     11s] @file 32:
+[12/09 09:34:48     11s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/somador.view
+[12/09 09:34:48     11s] Reading slow timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 09:34:48     11s] Read 489 cells in library 'slow_vdd1v0' 
+[12/09 09:34:48     11s] Reading fast timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib' ...
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+[12/09 09:34:48     11s] Read 489 cells in library 'fast_vdd1v2' 
+[12/09 09:34:48     11s] Ending "PreSetAnalysisView" (total cpu=0:00:00.4, real=0:00:00.0, peak res=1103.4M, current mem=1051.9M)
+[12/09 09:34:48     11s] @@file 27: read_physical -lef $LEF_LIST
+[12/09 09:34:48     11s] 
+[12/09 09:34:48     11s] Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_tech.lef ...
+[12/09 09:34:48     11s] 
+[12/09 09:34:48     11s] Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_macro.lef ...
+[12/09 09:34:48     11s] Set DBUPerIGU to M2 pitch 400.
+[12/09 09:34:48     11s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/09 09:34:48     11s] Type 'man IMPLF-200' for more detail.
+[12/09 09:34:48     11s] 
+[12/09 09:34:48     11s] ##  Check design process and node:  
+[12/09 09:34:48     11s] ##  Both design process and tech node are not set.
+[12/09 09:34:48     11s] 
+[12/09 09:34:48     11s] @@file 28: read_netlist ../../synthesis/deliverables/${DESIGNS}.v
+[12/09 09:34:48     11s] #% Begin Load netlist data ... (date=12/09 09:34:48, mem=1064.5M)
+[12/09 09:34:48     11s] *** Begin netlist parsing (mem=1237.2M) ***
+[12/09 09:34:48     11s] Created 489 new cells from 2 timing libraries.
+[12/09 09:34:48     11s] Reading netlist ...
+[12/09 09:34:48     11s] Backslashed names will retain backslash and a trailing blank character.
+[12/09 09:34:48     11s] Reading verilog netlist '../../synthesis/deliverables/somador.v'
+[12/09 09:34:48     11s] 
+[12/09 09:34:48     11s] *** Memory Usage v#1 (Current mem = 1238.152M, initial mem = 491.887M) ***
+[12/09 09:34:48     11s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1238.2M) ***
+[12/09 09:34:48     11s] #% End Load netlist data ... (date=12/09 09:34:48, total cpu=0:00:00.0, real=0:00:00.0, peak res=1078.8M, current mem=1078.8M)
+[12/09 09:34:48     11s] Top level cell is somador.
+[12/09 09:34:49     12s] Hooked 978 DB cells to tlib cells.
+[12/09 09:34:49     12s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1096.2M, current mem=1096.2M)
+[12/09 09:34:49     12s] Starting recursive module instantiation check.
+[12/09 09:34:49     12s] No recursion found.
+[12/09 09:34:49     12s] Building hierarchical netlist for Cell somador ...
+[12/09 09:34:49     12s] *** Netlist is unique.
+[12/09 09:34:49     12s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[12/09 09:34:49     12s] ** info: there are 1073 modules.
+[12/09 09:34:49     12s] ** info: there are 17 stdCell insts.
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] *** Memory Usage v#1 (Current mem = 1302.566M, initial mem = 491.887M) ***
+[12/09 09:34:49     12s] @@file 29: init_design
+[12/09 09:34:49     12s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 09:34:49     12s] Type 'man IMPFP-3961' for more detail.
+[12/09 09:34:49     12s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 09:34:49     12s] Type 'man IMPFP-3961' for more detail.
+[12/09 09:34:49     12s] Start create_tracks
+[12/09 09:34:49     12s] Extraction setup Started 
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Trim Metal Layers:
+[12/09 09:34:49     12s] Initializing multi-corner RC extraction with 2 active RC Corners ...
+[12/09 09:34:49     12s] Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
+[12/09 09:34:49     12s] Cap table was created using Encounter 09.11-s082_1.
+[12/09 09:34:49     12s] Process name: gpdk045.
+[12/09 09:34:49     12s] **WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[12/09 09:34:49     12s] Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
+[12/09 09:34:49     12s] Cap table was created using Encounter 09.11-s082_1.
+[12/09 09:34:49     12s] Process name: gpdk045.
+[12/09 09:34:49     12s] **WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[12/09 09:34:49     12s] Summary of Active RC-Corners : 
+[12/09 09:34:49     12s]  
+[12/09 09:34:49     12s]  Analysis View: analysis_normal_slow_max
+[12/09 09:34:49     12s]     RC-Corner Name        : rc_worst
+[12/09 09:34:49     12s]     RC-Corner Index       : 0
+[12/09 09:34:49     12s]     RC-Corner Temperature : 125 Celsius
+[12/09 09:34:49     12s]     RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
+[12/09 09:34:49     12s]     RC-Corner PreRoute Res Factor         : 1
+[12/09 09:34:49     12s]     RC-Corner PreRoute Cap Factor         : 1
+[12/09 09:34:49     12s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/09 09:34:49     12s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/09 09:34:49     12s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/09 09:34:49     12s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/09 09:34:49     12s]  
+[12/09 09:34:49     12s]  Analysis View: analysis_normal_fast_min
+[12/09 09:34:49     12s]     RC-Corner Name        : rc_best
+[12/09 09:34:49     12s]     RC-Corner Index       : 1
+[12/09 09:34:49     12s]     RC-Corner Temperature : 0 Celsius
+[12/09 09:34:49     12s]     RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
+[12/09 09:34:49     12s]     RC-Corner PreRoute Res Factor         : 1
+[12/09 09:34:49     12s]     RC-Corner PreRoute Cap Factor         : 1
+[12/09 09:34:49     12s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/09 09:34:49     12s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/09 09:34:49     12s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/09 09:34:49     12s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/09 09:34:49     12s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Trim Metal Layers:
+[12/09 09:34:49     12s] LayerId::1 widthSet size::4
+[12/09 09:34:49     12s] LayerId::2 widthSet size::4
+[12/09 09:34:49     12s] LayerId::3 widthSet size::4
+[12/09 09:34:49     12s] LayerId::4 widthSet size::4
+[12/09 09:34:49     12s] LayerId::5 widthSet size::4
+[12/09 09:34:49     12s] LayerId::6 widthSet size::4
+[12/09 09:34:49     12s] LayerId::7 widthSet size::4
+[12/09 09:34:49     12s] LayerId::8 widthSet size::4
+[12/09 09:34:49     12s] LayerId::9 widthSet size::4
+[12/09 09:34:49     12s] LayerId::10 widthSet size::4
+[12/09 09:34:49     12s] LayerId::11 widthSet size::3
+[12/09 09:34:49     12s] eee: pegSigSF::1.070000
+[12/09 09:34:49     12s] Updating RC grid for preRoute extraction ...
+[12/09 09:34:49     12s] Initializing multi-corner resistance tables ...
+[12/09 09:34:49     12s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::9 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::10 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] eee: l::11 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/09 09:34:49     12s] {RT rc_worst 0 11 11 {8 0} {10 0} 2}
+[12/09 09:34:49     12s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.772700 newSi=0.000000 wHLS=1.931750 siPrev=0 viaL=0.000000
+[12/09 09:34:49     12s] *Info: initialize multi-corner CTS.
+[12/09 09:34:49     12s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1362.1M, current mem=1122.6M)
+[12/09 09:34:49     12s] Reading timing constraints file '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/synthesis/constraints/somador.sdc' ...
+[12/09 09:34:49     12s] Current (total cpu=0:00:12.4, real=0:00:22.0, peak res=1378.2M, current mem=1378.2M)
+[12/09 09:34:49     12s] somador
+[12/09 09:34:49     12s] INFO (CTE): Constraints read successfully.
+[12/09 09:34:49     12s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1474.0M, current mem=1474.0M)
+[12/09 09:34:49     12s] Current (total cpu=0:00:12.5, real=0:00:22.0, peak res=1474.0M, current mem=1474.0M)
+[12/09 09:34:49     12s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[12/09 09:34:49     12s] Summary for sequential cells identification: 
+[12/09 09:34:49     12s]   Identified SBFF number: 104
+[12/09 09:34:49     12s]   Identified MBFF number: 0
+[12/09 09:34:49     12s]   Identified SB Latch number: 0
+[12/09 09:34:49     12s]   Identified MB Latch number: 0
+[12/09 09:34:49     12s]   Not identified SBFF number: 16
+[12/09 09:34:49     12s]   Not identified MBFF number: 0
+[12/09 09:34:49     12s]   Not identified SB Latch number: 0
+[12/09 09:34:49     12s]   Not identified MB Latch number: 0
+[12/09 09:34:49     12s]   Number of sequential cells which are not FFs: 32
+[12/09 09:34:49     12s] Total number of combinational cells: 327
+[12/09 09:34:49     12s] Total number of sequential cells: 152
+[12/09 09:34:49     12s] Total number of tristate cells: 10
+[12/09 09:34:49     12s] Total number of level shifter cells: 0
+[12/09 09:34:49     12s] Total number of power gating cells: 0
+[12/09 09:34:49     12s] Total number of isolation cells: 0
+[12/09 09:34:49     12s] Total number of power switch cells: 0
+[12/09 09:34:49     12s] Total number of pulse generator cells: 0
+[12/09 09:34:49     12s] Total number of always on buffers: 0
+[12/09 09:34:49     12s] Total number of retention cells: 0
+[12/09 09:34:49     12s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/09 09:34:49     12s] Total number of usable buffers: 16
+[12/09 09:34:49     12s] List of unusable buffers:
+[12/09 09:34:49     12s] Total number of unusable buffers: 0
+[12/09 09:34:49     12s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/09 09:34:49     12s] Total number of usable inverters: 19
+[12/09 09:34:49     12s] List of unusable inverters:
+[12/09 09:34:49     12s] Total number of unusable inverters: 0
+[12/09 09:34:49     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/09 09:34:49     12s] Total number of identified usable delay cells: 8
+[12/09 09:34:49     12s] List of identified unusable delay cells:
+[12/09 09:34:49     12s] Total number of identified unusable delay cells: 0
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Deleting Cell Server Begin ...
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Deleting Cell Server End ...
+[12/09 09:34:49     12s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1496.3M, current mem=1496.3M)
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[12/09 09:34:49     12s] Summary for sequential cells identification: 
+[12/09 09:34:49     12s]   Identified SBFF number: 104
+[12/09 09:34:49     12s]   Identified MBFF number: 0
+[12/09 09:34:49     12s]   Identified SB Latch number: 0
+[12/09 09:34:49     12s]   Identified MB Latch number: 0
+[12/09 09:34:49     12s]   Not identified SBFF number: 16
+[12/09 09:34:49     12s]   Not identified MBFF number: 0
+[12/09 09:34:49     12s]   Not identified SB Latch number: 0
+[12/09 09:34:49     12s]   Not identified MB Latch number: 0
+[12/09 09:34:49     12s]   Number of sequential cells which are not FFs: 32
+[12/09 09:34:49     12s]  Visiting view : analysis_normal_slow_max
+[12/09 09:34:49     12s]    : PowerDomain = none : Weighted F : unweighted  = 37.80 (1.000) with rcCorner = 0
+[12/09 09:34:49     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/09 09:34:49     12s]  Visiting view : analysis_normal_fast_min
+[12/09 09:34:49     12s]    : PowerDomain = none : Weighted F : unweighted  = 9.90 (1.000) with rcCorner = 1
+[12/09 09:34:49     12s]    : PowerDomain = none : Weighted F : unweighted  = 4.50 (1.000) with rcCorner = -1
+[12/09 09:34:49     12s] TLC MultiMap info (StdDelay):
+[12/09 09:34:49     12s]   : fast_min + fast + 1 + no RcCorner := 4.5ps
+[12/09 09:34:49     12s]   : fast_min + fast + 1 + rc_best := 9.9ps
+[12/09 09:34:49     12s]   : slow_max + slow + 1 + no RcCorner := 20.1ps
+[12/09 09:34:49     12s]   : slow_max + slow + 1 + rc_worst := 37.8ps
+[12/09 09:34:49     12s]  Setting StdDelay to: 37.8ps
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Deleting Cell Server Begin ...
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] TimeStamp Deleting Cell Server End ...
+[12/09 09:34:49     12s] @file 30:
+[12/09 09:34:49     12s] @file 31:
+[12/09 09:34:49     12s] @file 32:
+[12/09 09:34:49     12s] @file 33:
+[12/09 09:34:49     12s] @file 34:
+[12/09 09:34:49     12s] @file 35:
+[12/09 09:34:49     12s] @file 36:
+[12/09 09:34:49     12s] @file 37:
+[12/09 09:34:49     12s] @file 38:
+[12/09 09:34:49     12s] @file 39: # LAB 08 (down)
+[12/09 09:34:49     12s] @file 40:
+[12/09 09:34:49     12s] @file 41:
+[12/09 09:34:49     12s] @file 42:
+[12/09 09:34:49     12s] @file 43:
+[12/09 09:34:49     12s] @file 44:
+[12/09 09:34:49     12s] @file 45:
+[12/09 09:34:49     12s] @file 46: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 47: # General settings
+[12/09 09:34:49     12s] @file 48: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 49: set NODEPROCESS 45 ;
+[12/09 09:34:49     12s] @file 49: # used in physical synthesis
+[12/09 09:34:49     12s] @file 50: set METAL_LAYERS "Metal1 Metal2 Metal3 Metal4 Metal5 Metal6 Metal7 Metal8 Metal9 Metal10 Metal11"
+[12/09 09:34:49     12s] @file 51: set RING_DISTRIBUTION "bottom Metal11 top Metal11 right Metal10 left Metal10" ;
+[12/09 09:34:49     12s] @file 51: # add_rings
+[12/09 09:34:49     12s] @file 52: set RING_BOTTOM_TOP "Metal11" ;
+[12/09 09:34:49     12s] @file 52: # add_rings
+[12/09 09:34:49     12s] @file 53: set RING_LEFT_RIGHT "Metal10" ;
+[12/09 09:34:49     12s] @file 53: # add_rings
+[12/09 09:34:49     12s] @file 54: set STRIPE_LAYER "Metal6" ;
+[12/09 09:34:49     12s] @file 54: # add_stripes: Metal6 avoids maxviastack violation later on DRC check
+[12/09 09:34:49     12s] @file 55: set TOP_ROUTING_LAYER 11 ;
+[12/09 09:34:49     12s] @file 55: # used in physical synthesis, affects the CTS
+[12/09 09:34:49     12s] @file 56: set METAL1 Metal1 ;
+[12/09 09:34:49     12s] @file 56: # used in routing commands
+[12/09 09:34:49     12s] @file 57: set METAL2 Metal2 ;
+[12/09 09:34:49     12s] @file 57: # used in routing commands
+[12/09 09:34:49     12s] @file 58: set METAL3 Metal3 ;
+[12/09 09:34:49     12s] @file 58: # used in routing commands
+[12/09 09:34:49     12s] @file 59: set METAL4 Metal4 ;
+[12/09 09:34:49     12s] @file 59: # used in routing commands
+[12/09 09:34:49     12s] @file 60: set METAL5 Metal5 ;
+[12/09 09:34:49     12s] @file 60: # used in routing commands
+[12/09 09:34:49     12s] @file 61: set METAL6 Metal6 ;
+[12/09 09:34:49     12s] @file 61: # used in routing commands
+[12/09 09:34:49     12s] @file 62: set METAL7 Metal7 ;
+[12/09 09:34:49     12s] @file 62: # used in routing commands
+[12/09 09:34:49     12s] @file 63: set METAL8 Metal8 ;
+[12/09 09:34:49     12s] @file 63: # used in routing commands
+[12/09 09:34:49     12s] @file 64: set METAL9 Metal9 ;
+[12/09 09:34:49     12s] @file 64: # used in routing commands
+[12/09 09:34:49     12s] @file 65: set METAL10 Metal10 ;
+[12/09 09:34:49     12s] @file 65: # used in routing commands
+[12/09 09:34:49     12s] @file 66: set METAL11 Metal11 ;
+[12/09 09:34:49     12s] @file 66: # used in routing commands
+[12/09 09:34:49     12s] @file 67: set METALTOP Metal11 ;
+[12/09 09:34:49     12s] @file 67: # used in routing commands
+[12/09 09:34:49     12s] @file 68:
+[12/09 09:34:49     12s] @file 69:
+[12/09 09:34:49     12s] @@file 70: set_db design_power_effort high ;
+[12/09 09:34:49     12s] @file 70: # none low high
+[12/09 09:34:49     12s] @@file 71: set_db design_flow_effort extreme ;
+[12/09 09:34:49     12s] **INFO: setDesignMode -flowEffort extreme -> setting 'setOptMode -expExtremeHighEffOpt true'
+[12/09 09:34:49     12s] @file 71: # standard extreme
+[12/09 09:34:49     12s] @@file 72: set_db design_process_node $NODEPROCESS ;
+[12/09 09:34:49     12s] ##  Process: 45            (User Set)               
+[12/09 09:34:49     12s] ##     Node: (not set)                           
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] ##  Check design process and node:  
+[12/09 09:34:49     12s] ##  Design tech node is not set.
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+[12/09 09:34:49     12s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/09 09:34:49     12s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[12/09 09:34:49     12s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'high'.
+[12/09 09:34:49     12s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+[12/09 09:34:49     12s] @file 72: # integer
+[12/09 09:34:49     12s] @@file 73: set_db extract_rc_effort_level high ;
+[12/09 09:34:49     12s] @file 73: # low - medium and high require additional QRC files to be set
+[12/09 09:34:49     12s] @file 74:
+[12/09 09:34:49     12s] @file 75: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 76: # Net connections
+[12/09 09:34:49     12s] @file 77: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @@file 78: get_db design_top_routing_layer
+[12/09 09:34:49     12s] @@file 79: set_db design_top_routing_layer $TOP_ROUTING_LAYER ;
+[12/09 09:34:49     12s] @file 79: # top layer for the current PDK. Affects the CTS.
+[12/09 09:34:49     12s] @@file 80: delete_global_net_connections
+[12/09 09:34:49     12s] @@file 81: connect_global_net $NET_ONE -type pg_pin -pin_base_name $NET_ONE -inst_base_name *
+[12/09 09:34:49     12s] @@file 82: connect_global_net $NET_ZERO -type pg_pin -pin_base_name $NET_ZERO -inst_base_name *
+[12/09 09:34:49     12s] @@file 83: connect_global_net $NET_ONE -type tie_hi
+[12/09 09:34:49     12s] @@file 84: connect_global_net $NET_ZERO -type tie_lo
+[12/09 09:34:49     12s] @@file 85: connect_global_net $NET_ONE -type tie_hi -pin $NET_ONE -inst *
+[12/09 09:34:49     12s] @@file 86: connect_global_net $NET_ZERO -type tie_lo  -pin $NET_ZERO -inst *
+[12/09 09:34:49     12s] @file 87:
+[12/09 09:34:49     12s] @file 88: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 89: # Specify floorplan: define the dimensions and layout of the floorplan
+[12/09 09:34:49     12s] @file 90: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @@file 91: create_floorplan -site CoreSite -core_density_size 1 .75 5.0 5.0 5.0 5.0
+[12/09 09:34:49     12s] Adjusting coreMargin bottom  to finFet grid (PlacementGrid) : after adjusting :5.13
+[12/09 09:34:49     12s] Adjusting coreMargin top     to finFet grid (PlacementGrid) : after adjusting :5.13
+[12/09 09:34:49     12s] Adjusting core size to PlacementGrid : width :14 height : 13.68
+[12/09 09:34:49     12s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 09:34:49     12s] Type 'man IMPFP-3961' for more detail.
+[12/09 09:34:49     12s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 09:34:49     12s] Type 'man IMPFP-3961' for more detail.
+[12/09 09:34:49     12s] Start create_tracks
+[12/09 09:34:49     12s] **WARN: (IMPFP-325):	Floorplan of the design is resized. All current create_floorplan objects are automatically derived based on specified new create_floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+[12/09 09:34:49     12s] @file 92:
+[12/09 09:34:49     12s] @file 93: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 94: # Placing core design pins (graphical or command)
+[12/09 09:34:49     12s] @file 95: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 96: # "a_i" operand
+[12/09 09:34:49     12s] @@file 97: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -side Left -layer 1 -spread_type center -spacing 1.0 -pin $LEFT_CORE_PINS
+[12/09 09:34:49     12s] To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+[12/09 09:34:49     12s] #create default rule from bind_ndr_rule rule=0x7f7c9c30d0e0 0x7f7c7a340568
+[12/09 09:34:49     12s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[12/09 09:34:49     12s] Successfully spread [8] pins.
+[12/09 09:34:49     12s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1707.0M).
+[12/09 09:34:49     12s] @file 98: # "b_i" operand
+[12/09 09:34:49     12s] @@file 99: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 1 -layer 1 -spread_type center -spacing 1.0 -pin $TOP_CORE_PINS
+[12/09 09:34:49     12s] To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+[12/09 09:34:49     12s] ### import design signature (2): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[12/09 09:34:49     12s] Successfully spread [8] pins.
+[12/09 09:34:49     12s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1708.0M).
+[12/09 09:34:49     12s] @file 100: # "sum_o" result
+[12/09 09:34:49     12s] @@file 101: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 2 -layer 1 -spread_type center -spacing 1.0 -pin $RIGHT_CORE_PINS
+[12/09 09:34:49     12s] To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+[12/09 09:34:49     12s] ### import design signature (3): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[12/09 09:34:49     12s] Successfully spread [8] pins.
+[12/09 09:34:49     12s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1708.0M).
+[12/09 09:34:49     12s] @file 102: # other signals
+[12/09 09:34:49     12s] @@file 103: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 3 -layer 1 -spread_type center -spacing 1.0 -pin $BOTTOM_CORE_PINS
+[12/09 09:34:49     12s] To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+[12/09 09:34:49     12s] ### import design signature (4): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[12/09 09:34:49     12s] Successfully spread [4] pins.
+[12/09 09:34:49     12s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1708.0M).
+[12/09 09:34:49     12s] @file 104:
+[12/09 09:34:49     12s] @file 105:
+[12/09 09:34:49     12s] @file 106: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 107: # Add ring (Power planning) 
+[12/09 09:34:49     12s] @file 108: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @@file 109: set_db add_rings_skip_shared_inner_ring none
+[12/09 09:34:49     12s] @@file 110: set_db add_rings_avoid_short 1
+[12/09 09:34:49     12s] add_rings command will avoid shorts while creating rings.
+[12/09 09:34:49     12s] @@file 111: set_db add_rings_ignore_rows 0
+[12/09 09:34:49     12s] add_rings command will consider rows while creating rings.
+[12/09 09:34:49     12s] @@file 112: set_db add_rings_extend_over_row 0
+[12/09 09:34:49     12s] add_rings command will disallow rings to go over rows.
+[12/09 09:34:49     12s] @file 113: # creating with DRC metal spacing error
+[12/09 09:34:49     12s] @file 114: #add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 0.2 -offset 0.5 ;# -layer {bottom Metal11 top Metal11 right Metal10 left Metal10}
+[12/09 09:34:49     12s] @file 115: # creating with DRC clean
+[12/09 09:34:49     12s] @@file 116: add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 1.25 -offset 0.5 ;
+[12/09 09:34:49     12s] #% Begin add_rings (date=12/09 09:34:49, mem=1513.1M)
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] viaInitial starts at Wed Dec  9 09:34:49 2026
+[12/09 09:34:49     12s] viaInitial ends at Wed Dec  9 09:34:49 2026
+[12/09 09:34:49     12s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+[12/09 09:34:49     12s] Ring generation is complete.
+[12/09 09:34:49     12s] vias are now being generated.
+[12/09 09:34:49     12s] add_rings created 8 wires.
+[12/09 09:34:49     12s] ViaGen created 8 vias, deleted 0 via to avoid violation.
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] |  Layer |     Created    |     Deleted    |
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] | Metal10|        4       |       NA       |
+[12/09 09:34:49     12s] |  Via10 |        8       |        0       |
+[12/09 09:34:49     12s] | Metal11|        4       |       NA       |
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] #% End add_rings (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1516.9M, current mem=1516.9M)
+[12/09 09:34:49     12s] @file 116: # -layer {bottom Metal11 top Metal11 right Metal10 left Metal10}
+[12/09 09:34:49     12s] @file 117:
+[12/09 09:34:49     12s] @file 118:
+[12/09 09:34:49     12s] @file 119:
+[12/09 09:34:49     12s] @file 120: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 121: # Add stripes (Power planning) 
+[12/09 09:34:49     12s] @file 122: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 123: # 45 nm: Metal6 avoids maxviastack violation later on DRC check
+[12/09 09:34:49     12s] @@file 124: add_stripes -nets "$NET_ONE $NET_ZERO" -layer $STRIPE_LAYER -direction vertical -width 0.28 -spacing 0.22 -set_to_set_distance 5 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -pad_core_ring_top_layer_limit $METALTOP -pad_core_ring_bottom_layer_limit $METAL1 -block_ring_top_layer_limit $METAL1 -block_ring_bottom_layer_limit $METAL1 -use_wire_group 0 -snap_wire_center_to_grid none -start_offset 1 ;
+[12/09 09:34:49     12s] #% Begin add_stripes (date=12/09 09:34:49, mem=1516.9M)
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Initialize fgc environment(mem: 1708.0M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+[12/09 09:34:49     12s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+[12/09 09:34:49     12s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+[12/09 09:34:49     12s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+[12/09 09:34:49     12s] **WARN: (IMPPP-193):	The currently specified  spacing 0.220000 in -spacing option might create min enclosed area violation. The required min enclosed area for layer Metal6 is 0.055000. If violation happens, increase the spacing to around 0.284521. The recommended spacing is the square root of min enclosure area.
+[12/09 09:34:49     12s] Starting stripe generation ...
+[12/09 09:34:49     12s] Non-Default Mode Option Settings :
+[12/09 09:34:49     12s]   NONE
+[12/09 09:34:49     12s] Stripe generation is complete.
+[12/09 09:34:49     12s] vias are now being generated.
+[12/09 09:34:49     12s] add_stripes created 6 wires.
+[12/09 09:34:49     12s] ViaGen created 60 vias, deleted 0 via to avoid violation.
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] |  Layer |     Created    |     Deleted    |
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] | Metal6 |        6       |       NA       |
+[12/09 09:34:49     12s] |  Via6  |       12       |        0       |
+[12/09 09:34:49     12s] |  Via7  |       12       |        0       |
+[12/09 09:34:49     12s] |  Via8  |       12       |        0       |
+[12/09 09:34:49     12s] |  Via9  |       12       |        0       |
+[12/09 09:34:49     12s] |  Via10 |       12       |        0       |
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] #% End add_stripes (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1518.1M, current mem=1518.1M)
+[12/09 09:34:49     12s] @file 124: # (!) stripe layer maybe adjusted to a lower layer in order to avoid maxviastack violation later on DRC check
+[12/09 09:34:49     12s] @file 125:
+[12/09 09:34:49     12s] @file 126: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 127: # Sroute
+[12/09 09:34:49     12s] @file 128: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @@file 129: route_special -connect core_pin -layer_change_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -block_pin_target nearest_target -core_pin_target first_after_row_end -allow_jogging 1 -crossover_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -nets "$NET_ONE $NET_ZERO" -allow_layer_change 1 -target_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -stripe_layer_range "1 $TOP_ROUTING_LAYER"
+[12/09 09:34:49     12s] #% Begin route_special (date=12/09 09:34:49, mem=1518.1M)
+[12/09 09:34:49     12s] **WARN: (IMPSR-4058):	Route_special option: blockPinTarget should be used in conjunction with option: -connect blockPin. 
+[12/09 09:34:49     12s] *** Begin SPECIAL ROUTE on Wed Dec  9 09:34:49 2026 ***
+[12/09 09:34:49     12s] SPECIAL ROUTE ran on directory: /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/work
+[12/09 09:34:49     12s] SPECIAL ROUTE ran on machine: lad-09 (Linux 4.18.0-553.183.1.el8_10.x86_64 x86_64 2.50Ghz)
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Begin option processing ...
+[12/09 09:34:49     12s] srouteConnectPowerBump set to false
+[12/09 09:34:49     12s] routeSelectNet set to "VDD VSS"
+[12/09 09:34:49     12s] routeSpecial set to true
+[12/09 09:34:49     12s] srouteBottomLayerLimit set to 1
+[12/09 09:34:49     12s] srouteBottomTargetLayerLimit set to 1
+[12/09 09:34:49     12s] srouteConnectBlockPin set to false
+[12/09 09:34:49     12s] srouteConnectConverterPin set to false
+[12/09 09:34:49     12s] srouteConnectPadPin set to false
+[12/09 09:34:49     12s] srouteConnectStripe set to false
+[12/09 09:34:49     12s] srouteCrossoverViaBottomLayer set to 1
+[12/09 09:34:49     12s] srouteCrossoverViaTopLayer set to 11
+[12/09 09:34:49     12s] srouteFollowCorePinEnd set to 3
+[12/09 09:34:49     12s] srouteFollowPadPin set to false
+[12/09 09:34:49     12s] srouteJogControl set to "preferWithChanges differentLayer"
+[12/09 09:34:49     12s] srouteMaxStripeLayer set to 11
+[12/09 09:34:49     12s] srouteMinStripeLayer set to 1
+[12/09 09:34:49     12s] sroutePadPinAllPorts set to true
+[12/09 09:34:49     12s] sroutePreserveExistingRoutes set to true
+[12/09 09:34:49     12s] srouteRoutePowerBarPortOnBothDir set to true
+[12/09 09:34:49     12s] srouteStopBlockPin set to "nearestTarget"
+[12/09 09:34:49     12s] srouteTopLayerLimit set to 11
+[12/09 09:34:49     12s] srouteTopTargetLayerLimit set to 11
+[12/09 09:34:49     12s] End option processing: cpu: 0:00:00, real: 0:00:00, peak: 3230.00 megs.
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Reading DB technology information...
+[12/09 09:34:49     12s] Finished reading DB technology information.
+[12/09 09:34:49     12s] Reading floorplan and netlist information...
+[12/09 09:34:49     12s] Finished reading floorplan and netlist information.
+[12/09 09:34:49     12s] Read in 24 layers, 11 routing layers, 1 overlap layer
+[12/09 09:34:49     12s] Read in 2 nondefault rules, 0 used
+[12/09 09:34:49     12s] Read in 583 macros, 2 used
+[12/09 09:34:49     12s] Read in 2 components
+[12/09 09:34:49     12s]   2 core components: 2 unplaced, 0 placed, 0 fixed
+[12/09 09:34:49     12s] Read in 28 physical pins
+[12/09 09:34:49     12s]   28 physical pins: 0 unplaced, 0 placed, 28 fixed
+[12/09 09:34:49     12s] Read in 28 nets
+[12/09 09:34:49     12s] Read in 2 special nets, 2 routed
+[12/09 09:34:49     12s] Read in 32 terminals
+[12/09 09:34:49     12s] 2 nets selected.
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] Begin power routing ...
+[12/09 09:34:49     12s] CPU time for VDD FollowPin 0 seconds
+[12/09 09:34:49     12s] CPU time for VSS FollowPin 0 seconds
+[12/09 09:34:49     12s]   Number of Core ports routed: 18
+[12/09 09:34:49     12s]   Number of Followpin connections: 9
+[12/09 09:34:49     12s] End power routing: cpu: 0:00:00, real: 0:00:00, peak: 3233.00 megs.
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s]  Begin updating DB with routing results ...
+[12/09 09:34:49     12s]  Updating DB with 28 io pins ...
+[12/09 09:34:49     12s]  Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+[12/09 09:34:49     12s] Pin and blockage extraction finished
+[12/09 09:34:49     12s] 
+[12/09 09:34:49     12s] route_special created 27 wires.
+[12/09 09:34:49     12s] ViaGen created 297 vias, deleted 0 via to avoid violation.
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] |  Layer |     Created    |     Deleted    |
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] | Metal1 |       27       |       NA       |
+[12/09 09:34:49     12s] |  Via1  |       45       |        0       |
+[12/09 09:34:49     12s] |  Via2  |       45       |        0       |
+[12/09 09:34:49     12s] |  Via3  |       45       |        0       |
+[12/09 09:34:49     12s] |  Via4  |       45       |        0       |
+[12/09 09:34:49     12s] |  Via5  |       45       |        0       |
+[12/09 09:34:49     12s] |  Via6  |       18       |        0       |
+[12/09 09:34:49     12s] |  Via7  |       18       |        0       |
+[12/09 09:34:49     12s] |  Via8  |       18       |        0       |
+[12/09 09:34:49     12s] |  Via9  |       18       |        0       |
+[12/09 09:34:49     12s] +--------+----------------+----------------+
+[12/09 09:34:49     12s] #% End route_special (date=12/09 09:34:49, total cpu=0:00:00.2, real=0:00:00.0, peak res=1543.0M, current mem=1529.2M)
+[12/09 09:34:49     12s] @file 130:
+[12/09 09:34:49     12s] @file 131:
+[12/09 09:34:49     12s] @file 132:
+[12/09 09:34:49     12s] @file 133:
+[12/09 09:34:49     12s] @file 134:
+[12/09 09:34:49     12s] @file 135:
+[12/09 09:34:49     12s] @file 136: # LAB 09 (down)
+[12/09 09:34:49     12s] @file 137:
+[12/09 09:34:49     12s] @file 138:
+[12/09 09:34:49     12s] @file 139: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @file 140: # Save Design: 01_power.enc
+[12/09 09:34:49     12s] @file 141: #-----------------------------------------------------------------------------
+[12/09 09:34:49     12s] @@file 142: write_db 01_power.enc
+[12/09 09:34:49     12s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[12/09 09:34:49     12s] #% Begin save design ... (date=12/09 09:34:49, mem=1530.1M)
+[12/09 09:34:49     12s] % Begin Save ccopt configuration ... (date=12/09 09:34:49, mem=1530.1M)
+[12/09 09:34:49     12s] % End Save ccopt configuration ... (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1531.5M, current mem=1531.5M)
+[12/09 09:34:49     12s] % Begin Save netlist data ... (date=12/09 09:34:49, mem=1531.5M)
+[12/09 09:34:49     12s] Writing Binary DB to 01_power.enc.tmp/somador.v.bin in single-threaded mode...
+[12/09 09:34:49     12s] % End Save netlist data ... (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1532.1M, current mem=1532.1M)
+[12/09 09:34:49     12s] Saving symbol-table file ...
+[12/09 09:34:50     12s] Saving congestion map file 01_power.enc.tmp/somador.route.congmap.gz ...
+[12/09 09:34:50     12s] % Begin Save AAE data ... (date=12/09 09:34:50, mem=1532.1M)
+[12/09 09:34:50     12s] Saving AAE Data ...
+[12/09 09:34:50     12s] % End Save AAE data ... (date=12/09 09:34:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1532.1M, current mem=1532.1M)
+[12/09 09:34:50     12s] Saving preference file 01_power.enc.tmp/gui.pref.tcl ...
+[12/09 09:34:50     12s] Saving mode setting ...
+[12/09 09:34:50     12s] Saving root attributes to be loaded post write_db ...
+[12/09 09:34:50     13s] Saving global file ...
+[12/09 09:34:50     13s] Saving root attributes to be loaded previous write_db ...
+[12/09 09:34:50     13s] % Begin Save floorplan data ... (date=12/09 09:34:50, mem=1535.7M)
+[12/09 09:34:50     13s] Saving floorplan file ...
+[12/09 09:34:51     13s] % End Save floorplan data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:01.0, peak res=1535.8M, current mem=1535.8M)
+[12/09 09:34:51     13s] Saving PG file 01_power.enc.tmp/somador.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Wed Dec  9 09:34:51 2026)
+[12/09 09:34:51     13s] *** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1712.9M) ***
+[12/09 09:34:51     13s] Saving Drc markers ...
+[12/09 09:34:51     13s] ... No Drc file written since there is no markers found.
+[12/09 09:34:51     13s] % Begin Save placement data ... (date=12/09 09:34:51, mem=1535.8M)
+[12/09 09:34:51     13s] ** Saving stdCellPlacement_binary (version# 2) ...
+[12/09 09:34:51     13s] Save Adaptive View Pruning View Names to Binary file
+[12/09 09:34:51     13s] *** Completed savePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1715.9M) ***
+[12/09 09:34:51     13s] % End Save placement data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1536.5M, current mem=1536.5M)
+[12/09 09:34:51     13s] % Begin Save routing data ... (date=12/09 09:34:51, mem=1536.5M)
+[12/09 09:34:51     13s] Saving route file ...
+[12/09 09:34:51     13s] *** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1712.9M) ***
+[12/09 09:34:51     13s] % End Save routing data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1536.6M, current mem=1536.6M)
+[12/09 09:34:51     13s] Saving property file 01_power.enc.tmp/somador.prop
+[12/09 09:34:51     13s] *** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1715.9M) ***
+[12/09 09:34:51     13s] % Begin Save power constraints data ... (date=12/09 09:34:51, mem=1538.0M)
+[12/09 09:34:51     13s] % End Save power constraints data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1538.0M, current mem=1538.0M)
+[12/09 09:34:51     13s] Generated self-contained design 01_power.enc.tmp
+[12/09 09:34:51     13s] #% End save design ... (date=12/09 09:34:51, total cpu=0:00:00.7, real=0:00:02.0, peak res=1566.4M, current mem=1539.9M)
+[12/09 09:34:51     13s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[12/09 09:34:51     13s] *** Message Summary: 0 warning(s), 0 error(s)
+[12/09 09:34:51     13s] 
+[12/09 09:34:51     13s] @file 143:
+[12/09 09:34:51     13s] @file 144: #-----------------------------------------------------------------------------
+[12/09 09:34:51     13s] @file 145: # Placement
+[12/09 09:34:51     13s] @file 146: #-----------------------------------------------------------------------------
+[12/09 09:34:51     13s] @@file 147: set_db place_global_cong_effort high
+[12/09 09:34:51     13s] @@file 148: place_design -no_pre_place_opt
+[12/09 09:34:51     13s] *** placeDesign #1 [begin] : totSession cpu/real = 0:00:13.5/0:00:15.4 (0.9), mem = 1747.2M
+[12/09 09:34:51     13s] [check_scan_connected]: number of scan connected with missing definition = 0, number of scan = 0, number of sequential = 9, percentage of missing scan cell = 0.00% (0 / 9)
+[12/09 09:34:51     13s] #Start colorize_geometry on Wed Dec  9 09:34:51 2026
+[12/09 09:34:51     13s] #
+[12/09 09:34:51     13s] ### Time Record (colorize_geometry) is installed.
+[12/09 09:34:51     13s] ### Time Record (Pre Callback) is installed.
+[12/09 09:34:51     13s] ### Time Record (Pre Callback) is uninstalled.
+[12/09 09:34:51     13s] ### Time Record (DB Import) is installed.
+[12/09 09:34:51     13s] ### info: trigger incremental cell import ( 583 new cells ).
+[12/09 09:34:51     13s] ### info: trigger incremental reloading library data ( #cell = 583 ).
+[12/09 09:34:51     13s] ### import design signature (5): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=21220570 placement=984943660 pin_access=1 inst_pattern=1
+[12/09 09:34:51     13s] ### Time Record (DB Import) is uninstalled.
+[12/09 09:34:51     13s] ### Time Record (DB Export) is installed.
+[12/09 09:34:51     13s] Extracting standard cell pins and blockage ...... 
+[12/09 09:34:51     13s] Pin and blockage extraction finished
+[12/09 09:34:51     13s] ### export design design signature (6): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=21220570 placement=984943660 pin_access=1 inst_pattern=1
+[12/09 09:34:51     13s] ### Time Record (DB Export) is uninstalled.
+[12/09 09:34:51     13s] ### Time Record (Post Callback) is installed.
+[12/09 09:34:51     13s] ### Time Record (Post Callback) is uninstalled.
+[12/09 09:34:51     13s] #
+[12/09 09:34:51     13s] #colorize_geometry statistics:
+[12/09 09:34:51     13s] #Cpu time = 00:00:00
+[12/09 09:34:51     13s] #Elapsed time = 00:00:00
+[12/09 09:34:51     13s] #Increased memory = 34.65 (MB)
+[12/09 09:34:51     13s] #Total memory = 1576.19 (MB)
+[12/09 09:34:51     13s] #Peak memory = 1579.41 (MB)
+[12/09 09:34:51     13s] #Number of warnings = 0
+[12/09 09:34:51     13s] #Total number of warnings = 0
+[12/09 09:34:51     13s] #Number of fails = 0
+[12/09 09:34:51     13s] #Total number of fails = 0
+[12/09 09:34:51     13s] #Complete colorize_geometry on Wed Dec  9 09:34:51 2026
+[12/09 09:34:51     13s] #
+[12/09 09:34:51     13s] ### import design signature (7): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[12/09 09:34:51     13s] ### Time Record (colorize_geometry) is uninstalled.
+[12/09 09:34:51     13s] ### 
+[12/09 09:34:51     13s] ###   Scalability Statistics
+[12/09 09:34:51     13s] ### 
+[12/09 09:34:51     13s] ### ------------------------+----------------+----------------+----------------+
+[12/09 09:34:51     13s] ###   colorize_geometry     |        cpu time|    elapsed time|     scalability|
+[12/09 09:34:51     13s] ### ------------------------+----------------+----------------+----------------+
+[12/09 09:34:51     13s] ###   Pre Callback          |        00:00:00|        00:00:00|             1.0|
+[12/09 09:34:51     13s] ###   Post Callback         |        00:00:00|        00:00:00|             1.0|
+[12/09 09:34:51     13s] ###   DB Import             |        00:00:00|        00:00:00|             1.0|
+[12/09 09:34:51     13s] ###   DB Export             |        00:00:00|        00:00:00|             1.0|
+[12/09 09:34:51     13s] ###   Entire Command        |        00:00:00|        00:00:00|             1.0|
+[12/09 09:34:51     13s] ### ------------------------+----------------+----------------+----------------+
+[12/09 09:34:51     13s] ### 
+[12/09 09:34:51     13s] *** Starting place_design default flow ***
+[12/09 09:34:51     13s] **INFO: Enable pre-place timing setting for timing analysis
+[12/09 09:34:51     13s] Set Using Default Delay Limit as 101.
+[12/09 09:34:51     13s] **WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+[12/09 09:34:51     13s] Set Default Net Delay as 0 ps.
+[12/09 09:34:51     13s] Set Default Net Load as 0 pF. 
+[12/09 09:34:51     13s] Set Default Input Pin Transition as 1 ps.
+[12/09 09:34:51     13s] **INFO: Analyzing IO path groups for slack adjustment
+[12/09 09:34:51     13s] Effort level <high> specified for reg2reg_tmp.2553712 path_group
+[12/09 09:34:51     13s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[12/09 09:34:52     14s] AAE DB initialization (MEM=1806.02 CPU=0:00:00.0 REAL=0:00:00.0) 
+[12/09 09:34:52     14s] #################################################################################
+[12/09 09:34:52     14s] # Design Stage: PreRoute
+[12/09 09:34:52     14s] # Design Name: somador
+[12/09 09:34:52     14s] # Design Mode: 45nm
+[12/09 09:34:52     14s] # Analysis Mode: MMMC Non-OCV 
+[12/09 09:34:52     14s] # Parasitics Mode: No SPEF/RCDB 
+[12/09 09:34:52     14s] # Signoff Settings: SI Off 
+[12/09 09:34:52     14s] #################################################################################
+[12/09 09:34:52     14s] Calculate delays in BcWc mode...
+[12/09 09:34:52     14s] Topological Sorting (REAL = 0:00:00.0, MEM = 1817.5M, InitMEM = 1817.5M)
+[12/09 09:34:52     14s] Start delay calculation (fullDC) (1 T). (MEM=1817.54)
+[12/09 09:34:52     14s] Start AAE Lib Loading. (MEM=1817.54)
+[12/09 09:34:52     14s] End AAE Lib Loading. (MEM=1846.15 CPU=0:00:00.0 Real=0:00:00.0)
+[12/09 09:34:52     14s] End AAE Lib Interpolated Model. (MEM=1846.15 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/09 09:34:52     14s] Total number of fetched objects 44
+[12/09 09:34:52     14s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[12/09 09:34:52     14s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/09 09:34:52     14s] End delay calculation. (MEM=1943.08 CPU=0:00:00.0 REAL=0:00:00.0)
+[12/09 09:34:52     14s] *** CDM Built up (cpu=0:00:00.1  real=0:00:00.0  mem= 1943.1M) ***
+[12/09 09:34:52     14s] End delay calculation (fullDC). (MEM=1943.08 CPU=0:00:00.1 REAL=0:00:00.0)
+[12/09 09:34:52     14s] **INFO: Disable pre-place timing setting for timing analysis
+[12/09 09:34:52     14s] Set Using Default Delay Limit as 1000.
+[12/09 09:34:52     14s] Set Default Net Delay as 1000 ps.
+[12/09 09:34:52     14s] Set Default Input Pin Transition as 0.1 ps.
+[12/09 09:34:52     14s] Set Default Net Load as 0.5 pF. 
+[12/09 09:34:52     14s] OPERPROF: Starting PlacementDelFiller
+ at level 1, MEM:1925.6M, EPOCH TIME: 1796819692.282401
+[12/09 09:34:52     14s] OPERPROF: Finished PlacementDelFiller
+ at level 1, CPU:0.000, REAL:0.000, MEM:1925.6M, EPOCH TIME: 1796819692.282464
+[12/09 09:34:52     14s] Deleted 0 physical inst  (cell - / prefix -).
+[12/09 09:34:52     14s] INFO: #ExclusiveGroups=0
+[12/09 09:34:52     14s] INFO: There are no Exclusive Groups.
+[12/09 09:34:52     14s] *** Starting "NanoPlace(TM) placement v#6 (mem=1925.6M)" ...
+[12/09 09:34:52     14s] Wait...
+[12/09 09:34:52     14s] *** Build Buffered Sizing Timing Model
+[12/09 09:34:52     14s] (cpu=0:00:00.4 mem=1933.6M) ***
+[12/09 09:34:52     14s] *** Build Virtual Sizing Timing Model
+[12/09 09:34:52     14s] (cpu=0:00:00.5 mem=1933.6M) ***
+[12/09 09:34:52     14s] no activity file in design. spp won't run.
+[12/09 09:34:52     14s] No user-set net weight.
+[12/09 09:34:52     14s] Net fanout histogram:
+[12/09 09:34:52     14s] 2		: 42 (95.5%) nets
+[12/09 09:34:52     14s] 3		: 0 (0.0%) nets
+[12/09 09:34:52     14s] 4     -	14	: 2 (4.5%) nets
+[12/09 09:34:52     14s] 15    -	39	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 40    -	79	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 80    -	159	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 160   -	319	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 320   -	639	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 640   -	1279	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 1280  -	2559	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 2560  -	5119	: 0 (0.0%) nets
+[12/09 09:34:52     14s] 5120+		: 0 (0.0%) nets
+[12/09 09:34:52     14s] Options: timingDriven clkGateAware ignoreScan pinGuide congEffort=high gpeffort=medium 
+[12/09 09:34:52     14s] Scan chains were not defined.
+[12/09 09:34:52     14s] Processing tracks to init pin-track alignment.
+[12/09 09:34:52     14s] z: 2, totalTracks: 1
+[12/09 09:34:52     14s] z: 4, totalTracks: 1
+[12/09 09:34:52     14s] z: 6, totalTracks: 1
+[12/09 09:34:52     14s] z: 8, totalTracks: 1
+[12/09 09:34:52     14s] #spOpts: N=45 hrOri=1 hrSnap=1 rpCkHalo=4 
+[12/09 09:34:52     14s] All LLGs are deleted
+[12/09 09:34:52     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:52     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:52     14s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1933.6M, EPOCH TIME: 1796819692.837063
+[12/09 09:34:52     14s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.837231
+[12/09 09:34:52     14s] # Building somador llgBox search-tree.
+[12/09 09:34:52     14s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1933.6M, EPOCH TIME: 1796819692.837385
+[12/09 09:34:52     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:52     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:52     14s] #std cell=17 (0 fixed + 17 movable) #buf cell=0 #inv cell=0 #block=0 (0 floating + 0 preplaced)
+[12/09 09:34:52     14s] #ioInst=0 #net=44 #term=104 #term/net=2.36, #fixedIo=0, #floatIo=0, #fixedPin=28, #floatPin=0
+[12/09 09:34:52     14s] stdCell: 17 single + 0 double + 0 multi
+[12/09 09:34:52     14s] Total standard cell length = 0.0834 (mm), area = 0.0001 (mm^2)
+[12/09 09:34:52     14s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1933.6M, EPOCH TIME: 1796819692.838072
+[12/09 09:34:52     14s] Max number of tech site patterns supported in site array is 256.
+[12/09 09:34:52     14s] Core basic site is CoreSite
+[12/09 09:34:52     14s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1933.6M, EPOCH TIME: 1796819692.849633
+[12/09 09:34:52     14s] After signature check, allow fast init is false, keep pre-filter is false.
+[12/09 09:34:52     14s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[12/09 09:34:52     14s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.849771
+[12/09 09:34:52     14s] Use non-trimmed site array because memory saving is not enough.
+[12/09 09:34:52     14s] SiteArray: non-trimmed site array dimensions = 8 x 70
+[12/09 09:34:52     14s] SiteArray: use 12,288 bytes
+[12/09 09:34:52     14s] SiteArray: current memory after site array memory allocation 1933.6M
+[12/09 09:34:52     14s] SiteArray: FP blocked sites are writable
+[12/09 09:34:52     14s] Estimated cell power/ground rail width = 0.160 um
+[12/09 09:34:52     14s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[12/09 09:34:52     14s] OPERPROF:     Starting RoutingBlockageFromWireViaStBox at level 3, MEM:1933.6M, EPOCH TIME: 1796819692.851044
+[12/09 09:34:52     14s] OPERPROF:     Finished RoutingBlockageFromWireViaStBox at level 3, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851196
+[12/09 09:34:52     14s] SiteArray: number of non floorplan blocked sites for llg default is 560
+[12/09 09:34:52     14s] Atter site array init, number of instance map data is 0.
+[12/09 09:34:52     14s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.013, REAL:0.014, MEM:1933.6M, EPOCH TIME: 1796819692.851593
+[12/09 09:34:52     14s] 
+[12/09 09:34:52     14s]  Pre_CCE_Colorizing is not ON! (0:0:583:0)
+[12/09 09:34:52     14s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.013, REAL:0.014, MEM:1933.6M, EPOCH TIME: 1796819692.851683
+[12/09 09:34:52     14s] 
+[12/09 09:34:52     14s]  Pre_CCE_Colorizing is not ON! (0:0:583:0)
+[12/09 09:34:52     14s] OPERPROF: Starting spSetupSpareRegionBox at level 1, MEM:1933.6M, EPOCH TIME: 1796819692.851770
+[12/09 09:34:52     14s] Average module density = 0.745.
+[12/09 09:34:52     14s] Density for the design = 0.745.
+[12/09 09:34:52     14s]        = stdcell_area 417 sites (143 um^2) / alloc_area 560 sites (192 um^2).
+[12/09 09:34:52     14s] Pin Density = 0.1857.
+[12/09 09:34:52     14s]             = total # of pins 104 / total area 560.
+[12/09 09:34:52     14s] OPERPROF: Finished spSetupSpareRegionBox at level 1, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851798
+[12/09 09:34:52     14s] OPERPROF: Starting pre-place ADS at level 1, MEM:1933.6M, EPOCH TIME: 1796819692.851814
+[12/09 09:34:52     14s] OPERPROF:   Starting pre-place ADS Build Supply Map at level 2, MEM:1933.6M, EPOCH TIME: 1796819692.851845
+[12/09 09:34:52     14s] OPERPROF:     Starting ADS RRMInitG at level 3, MEM:1933.6M, EPOCH TIME: 1796819692.851855
+[12/09 09:34:52     14s] OPERPROF:     Finished ADS RRMInitG at level 3, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851872
+[12/09 09:34:52     14s] OPERPROF:     Starting ADS RRMCPTSL at level 3, MEM:1933.6M, EPOCH TIME: 1796819692.851883
+[12/09 09:34:52     14s] OPERPROF:       Starting ADS RRMBLKB at level 4, MEM:1933.6M, EPOCH TIME: 1796819692.851894
+[12/09 09:34:52     14s] OPERPROF:       Finished ADS RRMBLKB at level 4, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851949
+[12/09 09:34:52     14s] OPERPROF:       Starting ADS RRMCPTTR at level 4, MEM:1933.6M, EPOCH TIME: 1796819692.851959
+[12/09 09:34:52     14s] OPERPROF:       Finished ADS RRMCPTTR at level 4, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851973
+[12/09 09:34:52     14s] OPERPROF:     Finished ADS RRMCPTSL at level 3, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851984
+[12/09 09:34:52     14s] OPERPROF:   Finished pre-place ADS Build Supply Map at level 2, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.851995
+[12/09 09:34:52     14s] ADSU 0.745 -> 0.874. site 560.000 -> 477.200. GS 13.680
+[12/09 09:34:52     14s] OPERPROF: Finished pre-place ADS at level 1, CPU:0.000, REAL:0.000, MEM:1933.6M, EPOCH TIME: 1796819692.852036
+[12/09 09:34:52     14s] OPERPROF: Starting spMPad at level 1, MEM:1902.6M, EPOCH TIME: 1796819692.852220
+[12/09 09:34:52     14s] OPERPROF:   Starting spContextMPad at level 2, MEM:1902.6M, EPOCH TIME: 1796819692.852236
+[12/09 09:34:52     14s] OPERPROF:   Finished spContextMPad at level 2, CPU:0.000, REAL:0.000, MEM:1902.6M, EPOCH TIME: 1796819692.852247
+[12/09 09:34:52     14s] OPERPROF: Finished spMPad at level 1, CPU:0.000, REAL:0.000, MEM:1902.6M, EPOCH TIME: 1796819692.852258
+[12/09 09:34:52     14s] InitPadU 0.874 -> 0.874 for top
+[12/09 09:34:52     14s] OPERPROF: Starting spSectionHeadInit at level 1, MEM:1902.6M, EPOCH TIME: 1796819692.852341
+[12/09 09:34:52     14s] OPERPROF: Finished spSectionHeadInit at level 1, CPU:0.000, REAL:0.000, MEM:1902.6M, EPOCH TIME: 1796819692.852357
+[12/09 09:34:52     14s] OPERPROF: Starting spInitNetWt at level 1, MEM:1902.6M, EPOCH TIME: 1796819692.852398
+[12/09 09:34:52     14s] === lastAutoLevel = 4 
+[12/09 09:34:52     14s] no activity file in design. spp won't run.
+[12/09 09:34:52     14s] [spp] 0
+[12/09 09:34:52     14s] [adp] 0:1:1:3
+[12/09 09:34:52     14s] OPERPROF: Finished spInitNetWt at level 1, CPU:0.044, REAL:0.044, MEM:1935.7M, EPOCH TIME: 1796819692.896303
+[12/09 09:34:52     14s] no activity file in design. spp won't run.
+[12/09 09:34:52     14s] no activity file in design. spp won't run.
+[12/09 09:34:52     14s] Clock gating cells determined by native netlist tracing.
+[12/09 09:34:52     14s] Effort level <high> specified for reg2reg path_group
+[12/09 09:34:52     14s] OPERPROF: Starting npMain at level 1, MEM:1938.7M, EPOCH TIME: 1796819692.932098
+[12/09 09:34:53     14s] OPERPROF:   Starting npPlace at level 2, MEM:1946.7M, EPOCH TIME: 1796819693.932914
+[12/09 09:34:53     14s] Iteration  1: Total net bbox = 4.484e+02 (2.41e+02 2.07e+02)
+[12/09 09:34:53     14s]               Est.  stn bbox = 4.582e+02 (2.44e+02 2.15e+02)
+[12/09 09:34:53     14s]               cpu = 0:00:00.0 real = 0:00:00.0 mem = 1946.7M
+[12/09 09:34:53     14s] Iteration  2: Total net bbox = 4.484e+02 (2.41e+02 2.07e+02)
+[12/09 09:34:53     14s]               Est.  stn bbox = 4.582e+02 (2.44e+02 2.15e+02)
+[12/09 09:34:53     14s]               cpu = 0:00:00.0 real = 0:00:00.0 mem = 1946.7M
+[12/09 09:34:53     14s] exp_mt_sequential is set from setPlaceMode option to 1
+[12/09 09:34:53     14s] Setting dotProdMode from setPlaceMode option to Multi-thread sequential mode (nrThread=1)
+[12/09 09:34:53     14s] place_exp_mt_interval set to default 32
+[12/09 09:34:53     14s] place_exp_mt_interval_bias (first half) set to default 0.750000
+[12/09 09:34:53     14s] Total number of setup views is 1.
+[12/09 09:34:53     14s] Total number of active setup views is 1.
+[12/09 09:34:53     14s] Iteration  3: Total net bbox = 4.001e+02 (2.18e+02 1.82e+02)
+[12/09 09:34:53     14s]               Est.  stn bbox = 4.105e+02 (2.20e+02 1.91e+02)
+[12/09 09:34:53     14s]               cpu = 0:00:00.0 real = 0:00:00.0 mem = 1948.1M
+[12/09 09:34:53     14s] Active setup views:
+[12/09 09:34:53     14s]     analysis_normal_slow_max
+[12/09 09:34:53     14s] Iteration  4: Total net bbox = 4.570e+02 (2.47e+02 2.10e+02)
+[12/09 09:34:53     14s]               Est.  stn bbox = 4.734e+02 (2.53e+02 2.21e+02)
+[12/09 09:34:53     14s]               cpu = 0:00:00.0 real = 0:00:00.0 mem = 1948.1M
+[12/09 09:34:53     14s] Iteration  5: Total net bbox = 4.813e+02 (2.62e+02 2.19e+02)
+[12/09 09:34:53     14s]               Est.  stn bbox = 4.988e+02 (2.67e+02 2.31e+02)
+[12/09 09:34:53     14s] OPERPROF:   Finished npPlace at level 2, CPU:0.019, REAL:0.020, MEM:1948.1M, EPOCH TIME: 1796819693.953013
+[12/09 09:34:53     14s]               cpu = 0:00:00.0 real = 0:00:00.0 mem = 1948.1M
+[12/09 09:34:53     14s] OPERPROF: Finished npMain at level 1, CPU:0.021, REAL:1.021, MEM:1948.1M, EPOCH TIME: 1796819693.953219
+[12/09 09:34:53     14s] [adp] clock
+[12/09 09:34:53     14s] [adp] weight, nr nets, wire length
+[12/09 09:34:53     14s] [adp]      0        1  25.502000
+[12/09 09:34:53     14s] [adp] data
+[12/09 09:34:53     14s] [adp] weight, nr nets, wire length
+[12/09 09:34:53     14s] [adp]      0       43  497.158500
+[12/09 09:34:53     14s] [adp] 0.000000|0.000000|0.000000
+[12/09 09:34:53     14s] Iteration  6: Total net bbox = 5.227e+02 (2.96e+02 2.27e+02)
+[12/09 09:34:53     14s]               Est.  stn bbox = 5.403e+02 (3.01e+02 2.40e+02)
+[12/09 09:34:53     14s]               cpu = 0:00:00.1 real = 0:00:01.0 mem = 1948.1M
+[12/09 09:34:53     14s] *** cost = 5.227e+02 (2.96e+02 2.27e+02) (cpu for global=0:00:00.1) real=0:00:01.0***
+[12/09 09:34:53     14s] Info: 0 clock gating cells identified, 0 (on average) moved 0/1
+[12/09 09:34:53     14s] Saved padding area to DB
+[12/09 09:34:53     14s] All LLGs are deleted
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1948.1M, EPOCH TIME: 1796819693.969337
+[12/09 09:34:53     14s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.969521
+[12/09 09:34:53     14s] Solver runtime cpu: 0:00:00.0 real: 0:00:00.0
+[12/09 09:34:53     14s] Core Placement runtime cpu: 0:00:00.0 real: 0:00:01.0
+[12/09 09:34:53     14s] **WARN: (IMPSP-9025):	No scan chain specified/traced.
+[12/09 09:34:53     14s] Type 'man IMPSP-9025' for more detail.
+[12/09 09:34:53     14s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:1948.1M, EPOCH TIME: 1796819693.970369
+[12/09 09:34:53     14s] OPERPROF:   Starting DPlace-Init at level 2, MEM:1948.1M, EPOCH TIME: 1796819693.970413
+[12/09 09:34:53     14s] Processing tracks to init pin-track alignment.
+[12/09 09:34:53     14s] z: 2, totalTracks: 1
+[12/09 09:34:53     14s] z: 4, totalTracks: 1
+[12/09 09:34:53     14s] z: 6, totalTracks: 1
+[12/09 09:34:53     14s] z: 8, totalTracks: 1
+[12/09 09:34:53     14s] #spOpts: N=45 mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[12/09 09:34:53     14s] All LLGs are deleted
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:1948.1M, EPOCH TIME: 1796819693.971913
+[12/09 09:34:53     14s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.972045
+[12/09 09:34:53     14s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:1948.1M, EPOCH TIME: 1796819693.972072
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:1948.1M, EPOCH TIME: 1796819693.972749
+[12/09 09:34:53     14s] Max number of tech site patterns supported in site array is 256.
+[12/09 09:34:53     14s] Core basic site is CoreSite
+[12/09 09:34:53     14s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:1948.1M, EPOCH TIME: 1796819693.984464
+[12/09 09:34:53     14s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/09 09:34:53     14s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/09 09:34:53     14s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.984572
+[12/09 09:34:53     14s] Fast DP-INIT is on for default
+[12/09 09:34:53     14s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[12/09 09:34:53     14s] Atter site array init, number of instance map data is 0.
+[12/09 09:34:53     14s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.012, REAL:0.012, MEM:1948.1M, EPOCH TIME: 1796819693.985200
+[12/09 09:34:53     14s] 
+[12/09 09:34:53     14s]  Pre_CCE_Colorizing is not ON! (0:0:583:0)
+[12/09 09:34:53     14s] OPERPROF:       Starting CMU at level 4, MEM:1948.1M, EPOCH TIME: 1796819693.985272
+[12/09 09:34:53     14s] OPERPROF:       Finished CMU at level 4, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.985477
+[12/09 09:34:53     14s] 
+[12/09 09:34:53     14s] Bad Lib Cell Checking (CMU) is done! (0)
+[12/09 09:34:53     14s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.013, REAL:0.013, MEM:1948.1M, EPOCH TIME: 1796819693.985523
+[12/09 09:34:53     14s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:1948.1M, EPOCH TIME: 1796819693.985536
+[12/09 09:34:53     14s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.985550
+[12/09 09:34:53     14s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=1948.1MB).
+[12/09 09:34:53     14s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:1948.1M, EPOCH TIME: 1796819693.985589
+[12/09 09:34:53     14s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:1948.1M, EPOCH TIME: 1796819693.985605
+[12/09 09:34:53     14s] TDRefine: refinePlace mode is spiral
+[12/09 09:34:53     14s] GigaOpt Checkpoint: Intermediate DB Saving Point beforeRefinePlace.2553712.1
+[12/09 09:34:53     14s] OPERPROF: Starting RefinePlace at level 1, MEM:1948.1M, EPOCH TIME: 1796819693.985629
+[12/09 09:34:53     14s] 
+[12/09 09:34:53     14s]  Pre_CCE_Colorizing is not ON! (0:0:583:0)
+[12/09 09:34:53     14s] Move report: placeLevelShifters moves 0 insts, mean move: 0.00 um, max move: 0.00 um 
+[12/09 09:34:53     14s] *** Starting place_detail (0:00:14.9 mem=1948.1M) ***
+[12/09 09:34:53     14s] Total net bbox length = 5.227e+02 (2.955e+02 2.271e+02) (ext = 3.606e+02)
+[12/09 09:34:53     14s] (I)      Default pattern map key = somador_default.
+[12/09 09:34:53     14s] (I)      Default pattern map key = somador_default.
+[12/09 09:34:53     14s] OPERPROF:   Starting RefinePlace2 at level 2, MEM:1948.1M, EPOCH TIME: 1796819693.986913
+[12/09 09:34:53     14s] Starting refinePlace ...
+[12/09 09:34:53     14s] (I)      Default pattern map key = somador_default.
+[12/09 09:34:53     14s] (I)      Default pattern map key = somador_default.
+[12/09 09:34:53     14s] OPERPROF:     Starting AdvanceDataManager::initSiteMarkMT at level 3, MEM:1948.1M, EPOCH TIME: 1796819693.987887
+[12/09 09:34:53     14s] DDP initSite1 nrRow 8 nrJob 8
+[12/09 09:34:53     14s] OPERPROF:       Starting AdvanceDataManager::initSite1 at level 4, MEM:1948.1M, EPOCH TIME: 1796819693.987910
+[12/09 09:34:53     14s] OPERPROF:       Finished AdvanceDataManager::initSite1 at level 4, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.987922
+[12/09 09:34:53     14s] OPERPROF:       Starting AdvanceDataManager::markSite at level 4, MEM:1948.1M, EPOCH TIME: 1796819693.987934
+[12/09 09:34:53     14s] DDP markSite nrRow 8 nrJob 8
+[12/09 09:34:53     14s] OPERPROF:       Finished AdvanceDataManager::markSite at level 4, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.987947
+[12/09 09:34:53     14s] OPERPROF:     Finished AdvanceDataManager::initSiteMarkMT at level 3, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.987958
+[12/09 09:34:53     14s] OPERPROF:     Starting AdvanceRowAssigner::collectAndSplitActiveRowMT() at level 3, MEM:1948.1M, EPOCH TIME: 1796819693.987989
+[12/09 09:34:53     14s] OPERPROF:       Starting AdvanceRowAssigner::cut row at level 4, MEM:1948.1M, EPOCH TIME: 1796819693.988000
+[12/09 09:34:53     14s] OPERPROF:       Finished AdvanceRowAssigner::cut row at level 4, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.988015
+[12/09 09:34:53     14s] ** Cut row section cpu time 0:00:00.0.
+[12/09 09:34:53     14s]  ** Cut row section real time 0:00:00.0.
+[12/09 09:34:53     14s]  OPERPROF:     Finished AdvanceRowAssigner::collectAndSplitActiveRowMT() at level 3, CPU:0.000, REAL:0.000, MEM:1948.1M, EPOCH TIME: 1796819693.988035
+[12/09 09:34:53     14s]   Spread Effort: high, standalone mode, useDDP on.
+[12/09 09:34:53     14s] [CPU] RefinePlace/preRPlace (cpu=0:00:00.0, real=0:00:00.0, mem=1948.1MB) @(0:00:14.9 - 0:00:14.9).
+[12/09 09:34:53     14s] Move report: preRPlace moves 17 insts, mean move: 0.44 um, max move: 1.51 um 
+[12/09 09:34:53     14s] 	Max move on inst (g518__4319): (6.21, 12.18) --> (6.20, 13.68)
+[12/09 09:34:53     14s] 	Length: 15 sites, height: 1 rows, site name: CoreSite, cell type: ADDFX1
+[12/09 09:34:53     14s] wireLenOptFixPriorityInst 0 inst fixed
+[12/09 09:34:53     14s] Placement tweakage begins.
+[12/09 09:34:53     14s] wire length = 5.451e+02
+[12/09 09:34:53     14s] wire length = 5.422e+02
+[12/09 09:34:53     14s] Placement tweakage ends.
+[12/09 09:34:53     14s] Move report: tweak moves 5 insts, mean move: 5.45 um, max move: 7.00 um 
+[12/09 09:34:53     14s] 	Max move on inst (sum_temp_reg[6]): (12.40, 6.84) --> (5.40, 6.84)
+[12/09 09:34:53     14s] 
+[12/09 09:34:53     14s] Running Spiral with 1 thread in Normal Mode  fetchWidth=8 
+[12/09 09:34:53     14s] Move report: legalization moves 0 insts, mean move: 0.00 um, max move: 0.00 um spiral
+[12/09 09:34:53     14s] [CPU] RefinePlace/Spiral (cpu=0:00:00.0, real=0:00:00.0)
+[12/09 09:34:53     14s] [CPU] RefinePlace/Commit (cpu=0:00:00.0, real=0:00:00.0), EEQ(cpu=0:00:00.0, real=0:00:00.0), MTComit(cpu=0:00:00.0, real=0:00:00.0), leftOver(cpu=0:00:00.0, real=0:00:00.0)
+[12/09 09:34:53     14s] [CPU] RefinePlace/Legalization (cpu=0:00:00.0, real=0:00:00.0, mem=1973.1MB) @(0:00:14.9 - 0:00:14.9).
+[12/09 09:34:53     14s] Move report: Detail placement moves 17 insts, mean move: 1.75 um, max move: 7.79 um 
+[12/09 09:34:53     14s] 	Max move on inst (sum_temp_reg[6]): (12.37, 7.67) --> (5.40, 6.84)
+[12/09 09:34:53     14s] 	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 1973.1MB
+[12/09 09:34:53     14s] Statistics of distance of Instance movement in refine placement:
+[12/09 09:34:53     14s]   maximum (X+Y) =         7.79 um
+[12/09 09:34:53     14s]   inst (sum_temp_reg[6]) with max move: (12.366, 7.665) -> (5.4, 6.84)
+[12/09 09:34:53     14s]   mean    (X+Y) =         1.75 um
+[12/09 09:34:53     14s] Total instances moved : 17
+[12/09 09:34:53     14s] OPERPROF:   Finished RefinePlace2 at level 2, CPU:0.005, REAL:0.005, MEM:1973.1M, EPOCH TIME: 1796819693.992257
+[12/09 09:34:53     14s] Summary Report:
+[12/09 09:34:53     14s] Instances move: 17 (out of 17 movable)
+[12/09 09:34:53     14s] Instances flipped: 0
+[12/09 09:34:53     14s] Mean displacement: 1.75 um
+[12/09 09:34:53     14s] Max displacement: 7.79 um (Instance: sum_temp_reg[6]) (12.366, 7.665) -> (5.4, 6.84)
+[12/09 09:34:53     14s] 	Length: 33 sites, height: 1 rows, site name: CoreSite, cell type: DFFRHQX8
+[12/09 09:34:53     14s] Total net bbox length = 5.247e+02 (2.977e+02 2.270e+02) (ext = 3.624e+02)
+[12/09 09:34:53     14s] [CPU] RefinePlace/total (cpu=0:00:00.0, real=0:00:00.0, mem=1973.1MB) @(0:00:14.9 - 0:00:14.9).
+[12/09 09:34:53     14s] Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 1973.1MB
+[12/09 09:34:53     14s] GigaOpt Checkpoint: Intermediate DB Saving Point afterRefinePlace.2553712.1
+[12/09 09:34:53     14s] OPERPROF: Finished RefinePlace at level 1, CPU:0.007, REAL:0.007, MEM:1973.1M, EPOCH TIME: 1796819693.992335
+[12/09 09:34:53     14s] OPERPROF: Starting spDPlaceCleanup(auto) at level 1, MEM:1973.1M, EPOCH TIME: 1796819693.992348
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:17).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] *** Finished place_detail (0:00:14.9 mem=1973.1M) ***
+[12/09 09:34:53     14s] All LLGs are deleted
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1973.1M, EPOCH TIME: 1796819693.992652
+[12/09 09:34:53     14s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1973.1M, EPOCH TIME: 1796819693.992810
+[12/09 09:34:53     14s] OPERPROF: Finished spDPlaceCleanup(auto) at level 1, CPU:0.001, REAL:0.001, MEM:1973.1M, EPOCH TIME: 1796819693.993412
+[12/09 09:34:53     14s] Processing tracks to init pin-track alignment.
+[12/09 09:34:53     14s] z: 2, totalTracks: 1
+[12/09 09:34:53     14s] z: 4, totalTracks: 1
+[12/09 09:34:53     14s] z: 6, totalTracks: 1
+[12/09 09:34:53     14s] z: 8, totalTracks: 1
+[12/09 09:34:53     14s] *** End of Placement (cpu=0:00:00.7, real=0:00:01.0, mem=1973.1M) ***
+[12/09 09:34:53     14s] #spOpts: N=45 mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[12/09 09:34:53     14s] All LLGs are deleted
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1973.1M, EPOCH TIME: 1796819693.994804
+[12/09 09:34:53     14s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1973.1M, EPOCH TIME: 1796819693.994932
+[12/09 09:34:53     14s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1973.1M, EPOCH TIME: 1796819693.994955
+[12/09 09:34:53     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:53     14s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1973.1M, EPOCH TIME: 1796819693.995643
+[12/09 09:34:53     14s] Max number of tech site patterns supported in site array is 256.
+[12/09 09:34:53     14s] Core basic site is CoreSite
+[12/09 09:34:54     14s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1973.1M, EPOCH TIME: 1796819694.010780
+[12/09 09:34:54     14s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/09 09:34:54     14s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/09 09:34:54     14s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.000, MEM:1973.1M, EPOCH TIME: 1796819694.010938
+[12/09 09:34:54     14s] Fast DP-INIT is on for default
+[12/09 09:34:54     14s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[12/09 09:34:54     14s] Atter site array init, number of instance map data is 0.
+[12/09 09:34:54     14s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.016, REAL:0.016, MEM:1973.1M, EPOCH TIME: 1796819694.011616
+[12/09 09:34:54     14s] 
+[12/09 09:34:54     14s]  Pre_CCE_Colorizing is not ON! (0:0:583:0)
+[12/09 09:34:54     14s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.017, REAL:0.017, MEM:1973.1M, EPOCH TIME: 1796819694.011826
+[12/09 09:34:54     14s] OPERPROF: Starting spReportDensityMap (include fixed instaces) at level 1, MEM:1973.1M, EPOCH TIME: 1796819694.011854
+[12/09 09:34:54     14s] OPERPROF:   Starting Cal-LLG-Density-Map at level 2, MEM:1973.1M, EPOCH TIME: 1796819694.011876
+[12/09 09:34:54     14s] OPERPROF:   Finished Cal-LLG-Density-Map at level 2, CPU:0.000, REAL:0.000, MEM:1973.1M, EPOCH TIME: 1796819694.011892
+[12/09 09:34:54     14s] Density distribution unevenness ratio (U70) = 0.000%
+[12/09 09:34:54     14s] Density distribution unevenness ratio (U80) = 0.000%
+[12/09 09:34:54     14s] Density distribution unevenness ratio (U90) = 0.000%
+[12/09 09:34:54     14s] OPERPROF: Finished spReportDensityMap (include fixed instaces) at level 1, CPU:0.000, REAL:0.000, MEM:1973.1M, EPOCH TIME: 1796819694.011915
+[12/09 09:34:54     14s] OPERPROF: Starting spDPlaceCleanup(auto) at level 1, MEM:1973.1M, EPOCH TIME: 1796819694.011927
+[12/09 09:34:54     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     14s] default core: bins with density > 0.750 =  0.00 % ( 0 / 1 )
+[12/09 09:34:54     14s] Density distribution unevenness ratio = 0.000%
+[12/09 09:34:54     14s] All LLGs are deleted
+[12/09 09:34:54     14s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     14s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     14s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1973.1M, EPOCH TIME: 1796819694.012259
+[12/09 09:34:54     14s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1973.1M, EPOCH TIME: 1796819694.012395
+[12/09 09:34:54     14s] OPERPROF: Finished spDPlaceCleanup(auto) at level 1, CPU:0.001, REAL:0.001, MEM:1973.1M, EPOCH TIME: 1796819694.013226
+[12/09 09:34:54     14s] *** Free Virtual Timing Model ...(mem=1973.1M)
+[12/09 09:34:54     14s] UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[12/09 09:34:54     14s] UM:*                                                                   final
+[12/09 09:34:54     14s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[12/09 09:34:54     14s] UM:*                                                                   global_place
+[12/09 09:34:54     14s] **INFO: Enable pre-place timing setting for timing analysis
+[12/09 09:34:54     14s] Set Using Default Delay Limit as 101.
+[12/09 09:34:54     14s] **WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+[12/09 09:34:54     14s] Set Default Net Delay as 0 ps.
+[12/09 09:34:54     14s] Set Default Net Load as 0 pF. 
+[12/09 09:34:54     14s] **INFO: Analyzing IO path groups for slack adjustment
+[12/09 09:34:54     14s] Effort level <high> specified for reg2reg_tmp.2553712 path_group
+[12/09 09:34:54     15s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[12/09 09:34:54     15s] #################################################################################
+[12/09 09:34:54     15s] # Design Stage: PreRoute
+[12/09 09:34:54     15s] # Design Name: somador
+[12/09 09:34:54     15s] # Design Mode: 45nm
+[12/09 09:34:54     15s] # Analysis Mode: MMMC Non-OCV 
+[12/09 09:34:54     15s] # Parasitics Mode: No SPEF/RCDB 
+[12/09 09:34:54     15s] # Signoff Settings: SI Off 
+[12/09 09:34:54     15s] #################################################################################
+[12/09 09:34:54     15s] Calculate delays in BcWc mode...
+[12/09 09:34:54     15s] Topological Sorting (REAL = 0:00:00.0, MEM = 1974.1M, InitMEM = 1974.1M)
+[12/09 09:34:54     15s] Start delay calculation (fullDC) (1 T). (MEM=1974.1)
+[12/09 09:34:54     15s] End AAE Lib Interpolated Model. (MEM=1974.1 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/09 09:34:54     15s] Total number of fetched objects 44
+[12/09 09:34:54     15s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[12/09 09:34:54     15s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/09 09:34:54     15s] End delay calculation. (MEM=1997.8 CPU=0:00:00.0 REAL=0:00:00.0)
+[12/09 09:34:54     15s] End delay calculation (fullDC). (MEM=1997.8 CPU=0:00:00.0 REAL=0:00:00.0)
+[12/09 09:34:54     15s] *** CDM Built up (cpu=0:00:00.0  real=0:00:00.0  mem= 1997.8M) ***
+[12/09 09:34:54     15s] **INFO: Disable pre-place timing setting for timing analysis
+[12/09 09:34:54     15s] Set Using Default Delay Limit as 1000.
+[12/09 09:34:54     15s] Set Default Net Delay as 1000 ps.
+[12/09 09:34:54     15s] Set Default Net Load as 0.5 pF. 
+[12/09 09:34:54     15s] User Input Parameters:
+[12/09 09:34:54     15s] - Congestion Driven    : On
+[12/09 09:34:54     15s] - Timing Driven        : Off
+[12/09 09:34:54     15s] - Area-Violation Based : On
+[12/09 09:34:54     15s] - Start Rollback Level : -5
+[12/09 09:34:54     15s] - Legalized            : On
+[12/09 09:34:54     15s] - Window Based         : Off
+[12/09 09:34:54     15s] - eDen incr mode       : Off
+[12/09 09:34:54     15s] - Small incr mode      : Off
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] Info: Disable timing driven in postCTS congRepair.
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] Starting congRepair ...
+[12/09 09:34:54     15s] OPERPROF: Starting GP-eGR-Init at level 1, MEM:1988.3M, EPOCH TIME: 1796819694.165120
+[12/09 09:34:54     15s] OPERPROF: Finished GP-eGR-Init at level 1, CPU:0.004, REAL:0.004, MEM:1988.3M, EPOCH TIME: 1796819694.168926
+[12/09 09:34:54     15s] OPERPROF: Starting GP-eGR-Route-Cong-Est-Phase1 at level 1, MEM:1988.3M, EPOCH TIME: 1796819694.168980
+[12/09 09:34:54     15s] Starting Early Global Route congestion estimation: mem = 1988.3M
+[12/09 09:34:54     15s] (I)      ==================== Layers =====================
+[12/09 09:34:54     15s] (I)      +-----+----+---------+---------+--------+-------+
+[12/09 09:34:54     15s] (I)      | DB# | ID |    Name |    Type | #Masks | Extra |
+[12/09 09:34:54     15s] (I)      +-----+----+---------+---------+--------+-------+
+[12/09 09:34:54     15s] (I)      |  33 |  0 |    Cont |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   1 |  1 |  Metal1 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  34 |  1 |    Via1 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   2 |  2 |  Metal2 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  35 |  2 |    Via2 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   3 |  3 |  Metal3 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  36 |  3 |    Via3 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   4 |  4 |  Metal4 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  37 |  4 |    Via4 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   5 |  5 |  Metal5 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  38 |  5 |    Via5 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   6 |  6 |  Metal6 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  39 |  6 |    Via6 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   7 |  7 |  Metal7 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  40 |  7 |    Via7 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   8 |  8 |  Metal8 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  41 |  8 |    Via8 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |   9 |  9 |  Metal9 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  42 |  9 |    Via9 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |  10 | 10 | Metal10 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      |  43 | 10 |   Via10 |     cut |      1 |       |
+[12/09 09:34:54     15s] (I)      |  11 | 11 | Metal11 |    wire |      1 |       |
+[12/09 09:34:54     15s] (I)      +-----+----+---------+---------+--------+-------+
+[12/09 09:34:54     15s] (I)      |  64 | 64 | OVERLAP | overlap |        |       |
+[12/09 09:34:54     15s] (I)      |  65 | 65 | PWdummy |   other |        |    MS |
+[12/09 09:34:54     15s] (I)      |  66 | 66 |   Nwell |   other |        |    MS |
+[12/09 09:34:54     15s] (I)      |  67 | 67 |   Oxide |   other |        |    MS |
+[12/09 09:34:54     15s] (I)      |  68 | 68 |    Nhvt | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  69 | 69 |    Nimp | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  70 | 70 |    Phvt | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  71 | 71 |    Pimp | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  72 | 72 |    Nzvt | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  73 | 73 |    Nlvt | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  74 | 74 |    Plvt | implant |        |       |
+[12/09 09:34:54     15s] (I)      |  75 | 75 |  SiProt | implant |        |       |
+[12/09 09:34:54     15s] (I)      |   0 |  0 |    Poly |   other |        |    MS |
+[12/09 09:34:54     15s] (I)      |  44 | 44 | Bondpad |   other |        |       |
+[12/09 09:34:54     15s] (I)      +-----+----+---------+---------+--------+-------+
+[12/09 09:34:54     15s] (I)      Started Import and model ( Curr Mem: 1988.28 MB )
+[12/09 09:34:54     15s] (I)      Default pattern map key = somador_default.
+[12/09 09:34:54     15s] (I)      == Non-default Options ==
+[12/09 09:34:54     15s] (I)      Maximum routing layer                              : 11
+[12/09 09:34:54     15s] (I)      Number of threads                                  : 1
+[12/09 09:34:54     15s] (I)      Use non-blocking free Dbs wires                    : false
+[12/09 09:34:54     15s] (I)      Method to set GCell size                           : row
+[12/09 09:34:54     15s] (I)      Counted 406 PG shapes. We will not process PG shapes layer by layer.
+[12/09 09:34:54     15s] (I)      Use row-based GCell size
+[12/09 09:34:54     15s] (I)      Use row-based GCell align
+[12/09 09:34:54     15s] (I)      layer 0 area = 80000
+[12/09 09:34:54     15s] (I)      layer 1 area = 80000
+[12/09 09:34:54     15s] (I)      layer 2 area = 80000
+[12/09 09:34:54     15s] (I)      layer 3 area = 80000
+[12/09 09:34:54     15s] (I)      layer 4 area = 80000
+[12/09 09:34:54     15s] (I)      layer 5 area = 80000
+[12/09 09:34:54     15s] (I)      layer 6 area = 80000
+[12/09 09:34:54     15s] (I)      layer 7 area = 80000
+[12/09 09:34:54     15s] (I)      layer 8 area = 80000
+[12/09 09:34:54     15s] (I)      layer 9 area = 400000
+[12/09 09:34:54     15s] (I)      layer 10 area = 400000
+[12/09 09:34:54     15s] (I)      GCell unit size   : 3420
+[12/09 09:34:54     15s] (I)      GCell multiplier  : 1
+[12/09 09:34:54     15s] (I)      GCell row height  : 3420
+[12/09 09:34:54     15s] (I)      Actual row height : 3420
+[12/09 09:34:54     15s] (I)      GCell align ref   : 10000 10260
+[12/09 09:34:54     15s] [NR-eGR] Track table information for default rule: 
+[12/09 09:34:54     15s] [NR-eGR] Metal1 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal2 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal3 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal4 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal5 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal6 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal7 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal8 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal9 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal10 has single uniform track structure
+[12/09 09:34:54     15s] [NR-eGR] Metal11 has single uniform track structure
+[12/09 09:34:54     15s] (I)      ==================== Default via =====================
+[12/09 09:34:54     15s] (I)      +----+------------------+----------------------------+
+[12/09 09:34:54     15s] (I)      |  Z | Code  Single-Cut | Code  Multi-Cut            |
+[12/09 09:34:54     15s] (I)      +----+------------------+----------------------------+
+[12/09 09:34:54     15s] (I)      |  1 |    3  M2_M1_VH   |  100  M2_M1_1x2_VV_N       |
+[12/09 09:34:54     15s] (I)      |  2 |   11  M3_M2_HV   |   16  M3_M2_2x1_VH_W       |
+[12/09 09:34:54     15s] (I)      |  3 |   21  M4_M3_VH   |   26  M4_M3_2x1_HV_W       |
+[12/09 09:34:54     15s] (I)      |  4 |   31  M5_M4_HV   |   37  M5_M4_1x2_VH_N       |
+[12/09 09:34:54     15s] (I)      |  5 |   41  M6_M5_VH   |   46  M6_M5_2x1_HV_W       |
+[12/09 09:34:54     15s] (I)      |  6 |   51  M7_M6_HV   |   56  M7_M6_2x1_VH_W       |
+[12/09 09:34:54     15s] (I)      |  7 |   61  M8_M7_VH   |   67  M8_M7_1x2_HV_N       |
+[12/09 09:34:54     15s] (I)      |  8 |   71  M9_M8_HV   |   76  M9_M8_2x1_VH_W       |
+[12/09 09:34:54     15s] (I)      |  9 |   81  M10_M9_VH  |   83  M10_M9_2x1_HV_E      |
+[12/09 09:34:54     15s] (I)      | 10 |   89  M11_M10_HV |  119  M11_M10_1x2_VH_S_NEW |
+[12/09 09:34:54     15s] (I)      +----+------------------+----------------------------+
+[12/09 09:34:54     15s] [NR-eGR] Read 699 PG shapes
+[12/09 09:34:54     15s] [NR-eGR] Read 0 clock shapes
+[12/09 09:34:54     15s] [NR-eGR] Read 0 other shapes
+[12/09 09:34:54     15s] [NR-eGR] #Routing Blockages  : 0
+[12/09 09:34:54     15s] [NR-eGR] #Instance Blockages : 0
+[12/09 09:34:54     15s] [NR-eGR] #PG Blockages       : 699
+[12/09 09:34:54     15s] [NR-eGR] #Halo Blockages     : 0
+[12/09 09:34:54     15s] [NR-eGR] #Boundary Blockages : 0
+[12/09 09:34:54     15s] [NR-eGR] #Clock Blockages    : 0
+[12/09 09:34:54     15s] [NR-eGR] #Other Blockages    : 0
+[12/09 09:34:54     15s] (I)      Design has 0 blackboxes considered as all layer blockages.
+[12/09 09:34:54     15s] (I)      early_global_route_priority property id does not exist.
+[12/09 09:34:54     15s] [NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[12/09 09:34:54     15s] [NR-eGR] Read 44 nets ( ignored 0 )
+[12/09 09:34:54     15s] (I)      Read Num Blocks=699  Num Prerouted Wires=0  Num CS=0
+[12/09 09:34:54     15s] (I)      Layer 1 (V) : #blockages 90 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 2 (H) : #blockages 90 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 3 (V) : #blockages 90 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 4 (H) : #blockages 90 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 5 (V) : #blockages 81 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 6 (H) : #blockages 60 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 7 (V) : #blockages 60 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 8 (H) : #blockages 60 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 9 (V) : #blockages 54 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Layer 10 (H) : #blockages 24 : #preroutes 0
+[12/09 09:34:54     15s] (I)      Number of ignored nets                =      0
+[12/09 09:34:54     15s] (I)      Number of connected nets              =      0
+[12/09 09:34:54     15s] (I)      Number of fixed nets                  =      0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Number of clock nets                  =      1.  Ignored: No
+[12/09 09:34:54     15s] (I)      Number of analog nets                 =      0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Number of special nets                =      0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Number of mixed signal nets           =      0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Number of skip routing nets           =      0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Number of nets with ignore route flag =      0.  Ignored: No
+[12/09 09:34:54     15s] (I)      Number of nets with one or no pins    =      0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Number of two pin nets which has pins at the same location = 0.  Ignored: Yes
+[12/09 09:34:54     15s] (I)      Ndr track 0 does not exist
+[12/09 09:34:54     15s] (I)      ---------------------Grid Graph Info--------------------
+[12/09 09:34:54     15s] (I)      Routing area        : (0, 0) - (48000, 47880)
+[12/09 09:34:54     15s] (I)      Core area           : (10000, 10260) - (38000, 37620)
+[12/09 09:34:54     15s] (I)      Site width          :   400  (dbu)
+[12/09 09:34:54     15s] (I)      Row height          :  3420  (dbu)
+[12/09 09:34:54     15s] (I)      GCell row height    :  3420  (dbu)
+[12/09 09:34:54     15s] [NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[12/09 09:34:54     15s] (I)      GCell width         :  3420  (dbu)
+[12/09 09:34:54     15s] (I)      GCell height        :  3420  (dbu)
+[12/09 09:34:54     15s] (I)      Grid                :    14    14    11
+[12/09 09:34:54     15s] (I)      Layer numbers       :     1     2     3     4     5     6     7     8     9    10    11
+[12/09 09:34:54     15s] (I)      Vertical capacity   :     0  3420     0  3420     0  3420     0  3420     0  3420     0
+[12/09 09:34:54     15s] (I)      Horizontal capacity :     0     0  3420     0  3420     0  3420     0  3420     0  3420
+[12/09 09:34:54     15s] (I)      Default wire width  :   120   160   160   160   160   160   160   160   160   440   440
+[12/09 09:34:54     15s] (I)      Default wire space  :   120   140   140   140   140   140   140   140   140   400   400
+[12/09 09:34:54     15s] (I)      Default wire pitch  :   240   300   300   300   300   300   300   300   300   840   840
+[12/09 09:34:54     15s] (I)      Default pitch size  :   240   400   380   400   380   400   380   400   380  1000   950
+[12/09 09:34:54     15s] (I)      First track coord   :   190   200   190   200   190   200   190   200   190  1200   950
+[12/09 09:34:54     15s] (I)      Num tracks per GCell: 14.25  8.55  9.00  8.55  9.00  8.55  9.00  8.55  9.00  3.42  3.60
+[12/09 09:34:54     15s] (I)      Total num of tracks :   126   120   126   120   126   120   126   120   126    47    50
+[12/09 09:34:54     15s] (I)      Num of masks        :     1     1     1     1     1     1     1     1     1     1     1
+[12/09 09:34:54     15s] (I)      Num of trim masks   :     0     0     0     0     0     0     0     0     0     0     0
+[12/09 09:34:54     15s] (I)      --------------------------------------------------------
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] [NR-eGR] ============ Routing rule table ============
+[12/09 09:34:54     15s] [NR-eGR] Rule id: 0  Nets: 44
+[12/09 09:34:54     15s] (I)      ID:0 Default:yes NDR Track ID:0 NDR ViaID:-1 Extra space:0 #Shields:0 Max Demand(H/V):1/1
+[12/09 09:34:54     15s] (I)                    Layer    2    3    4    5    6    7    8    9    10   11 
+[12/09 09:34:54     15s] (I)                    Pitch  400  380  400  380  400  380  400  380  1000  950 
+[12/09 09:34:54     15s] (I)             #Used tracks    1    1    1    1    1    1    1    1     1    1 
+[12/09 09:34:54     15s] (I)       #Fully used tracks    1    1    1    1    1    1    1    1     1    1 
+[12/09 09:34:54     15s] [NR-eGR] ========================================
+[12/09 09:34:54     15s] [NR-eGR] 
+[12/09 09:34:54     15s] (I)      =============== Blocked Tracks ===============
+[12/09 09:34:54     15s] (I)      +-------+---------+----------+---------------+
+[12/09 09:34:54     15s] (I)      | Layer | #Tracks | #Blocked | Blocked Ratio |
+[12/09 09:34:54     15s] (I)      +-------+---------+----------+---------------+
+[12/09 09:34:54     15s] (I)      |     1 |       0 |        0 |         0.00% |
+[12/09 09:34:54     15s] (I)      |     2 |    1680 |      370 |        22.02% |
+[12/09 09:34:54     15s] (I)      |     3 |    1764 |      124 |         7.03% |
+[12/09 09:34:54     15s] (I)      |     4 |    1680 |      370 |        22.02% |
+[12/09 09:34:54     15s] (I)      |     5 |    1764 |      124 |         7.03% |
+[12/09 09:34:54     15s] (I)      |     6 |    1680 |      448 |        26.67% |
+[12/09 09:34:54     15s] (I)      |     7 |    1764 |      176 |         9.98% |
+[12/09 09:34:54     15s] (I)      |     8 |    1680 |      286 |        17.02% |
+[12/09 09:34:54     15s] (I)      |     9 |    1764 |      230 |        13.04% |
+[12/09 09:34:54     15s] (I)      |    10 |     658 |      210 |        31.91% |
+[12/09 09:34:54     15s] (I)      |    11 |     700 |      205 |        29.29% |
+[12/09 09:34:54     15s] (I)      +-------+---------+----------+---------------+
+[12/09 09:34:54     15s] (I)      Finished Import and model ( CPU: 0.00 sec, Real: 0.03 sec, Curr Mem: 1988.28 MB )
+[12/09 09:34:54     15s] (I)      Reset routing kernel
+[12/09 09:34:54     15s] (I)      Started Global Routing ( Curr Mem: 1988.28 MB )
+[12/09 09:34:54     15s] (I)      totalPins=104  totalGlobalPin=104 (100.00%)
+[12/09 09:34:54     15s] (I)      total 2D Cap : 13730 = (7172 H, 6558 V)
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] (I)      ============  Phase 1a Route ============
+[12/09 09:34:54     15s] [NR-eGR] Layer group 1: route 44 net(s) in layer range [2, 11]
+[12/09 09:34:54     15s] (I)      Usage: 294 = (164 H, 130 V) = (2.29% H, 1.98% V) = (2.804e+02um H, 2.223e+02um V)
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] (I)      ============  Phase 1b Route ============
+[12/09 09:34:54     15s] (I)      Usage: 294 = (164 H, 130 V) = (2.29% H, 1.98% V) = (2.804e+02um H, 2.223e+02um V)
+[12/09 09:34:54     15s] (I)      Overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 5.027400e+02um
+[12/09 09:34:54     15s] (I)      Congestion metric : 0.00%H 0.00%V, 0.00%HV
+[12/09 09:34:54     15s] (I)      Congestion threshold : each 60.00, sum 90.00
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] (I)      ============  Phase 1c Route ============
+[12/09 09:34:54     15s] (I)      Usage: 294 = (164 H, 130 V) = (2.29% H, 1.98% V) = (2.804e+02um H, 2.223e+02um V)
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] (I)      ============  Phase 1d Route ============
+[12/09 09:34:54     15s] (I)      Usage: 294 = (164 H, 130 V) = (2.29% H, 1.98% V) = (2.804e+02um H, 2.223e+02um V)
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] (I)      ============  Phase 1e Route ============
+[12/09 09:34:54     15s] (I)      Usage: 294 = (164 H, 130 V) = (2.29% H, 1.98% V) = (2.804e+02um H, 2.223e+02um V)
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] (I)      ============  Phase 1l Route ============
+[12/09 09:34:54     15s] [NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 5.027400e+02um
+[12/09 09:34:54     15s] (I)                  capacity    demand   overflow    blocked   non-blocked   
+[12/09 09:34:54     15s] (I)      Layer  2:       1460       149         0           0        1556    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  3:       1567       165         0           0        1638    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  4:       1460        16         0           0        1556    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  5:       1567         0         0           0        1638    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  6:       1295         0         0           0        1556    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  7:       1546         0         0           0        1638    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  8:       1459         0         0           0        1556    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer  9:       1520         0         0           0        1638    ( 0.00%) 
+[12/09 09:34:54     15s] (I)      Layer 10:        416         0         0         113         510    (18.13%) 
+[12/09 09:34:54     15s] (I)      Layer 11:        451         0         0         108         547    (16.48%) 
+[12/09 09:34:54     15s] (I)      Total:         12741       330         0         220       13832    ( 1.57%) 
+[12/09 09:34:54     15s] (I)      
+[12/09 09:34:54     15s] [NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[12/09 09:34:54     15s] [NR-eGR]                        OverCon            
+[12/09 09:34:54     15s] [NR-eGR]                         #Gcell     %Gcell
+[12/09 09:34:54     15s] [NR-eGR]        Layer             (1-0)    OverCon
+[12/09 09:34:54     15s] [NR-eGR] ----------------------------------------------
+[12/09 09:34:54     15s] [NR-eGR]  Metal1 ( 1)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal2 ( 2)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal3 ( 3)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal4 ( 4)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal5 ( 5)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal6 ( 6)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal7 ( 7)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal8 ( 8)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR]  Metal9 ( 9)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR] Metal10 (10)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR] Metal11 (11)         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR] ----------------------------------------------
+[12/09 09:34:54     15s] [NR-eGR]        Total         0( 0.00%)   ( 0.00%) 
+[12/09 09:34:54     15s] [NR-eGR] 
+[12/09 09:34:54     15s] (I)      Finished Global Routing ( CPU: 0.01 sec, Real: 0.04 sec, Curr Mem: 1996.28 MB )
+[12/09 09:34:54     15s] (I)      total 2D Cap : 13781 = (7177 H, 6604 V)
+[12/09 09:34:54     15s] [NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+[12/09 09:34:54     15s] Early Global Route congestion estimation runtime: 0.07 seconds, mem = 1996.3M
+[12/09 09:34:54     15s] OPERPROF: Finished GP-eGR-Route-Cong-Est-Phase1 at level 1, CPU:0.015, REAL:0.074, MEM:1996.3M, EPOCH TIME: 1796819694.243078
+[12/09 09:34:54     15s] OPERPROF: Starting HotSpotCal at level 1, MEM:1996.3M, EPOCH TIME: 1796819694.243094
+[12/09 09:34:54     15s] [hotspot] +------------+---------------+---------------+
+[12/09 09:34:54     15s] [hotspot] |            |   max hotspot | total hotspot |
+[12/09 09:34:54     15s] [hotspot] +------------+---------------+---------------+
+[12/09 09:34:54     15s] [hotspot] | normalized |          0.00 |          0.00 |
+[12/09 09:34:54     15s] [hotspot] +------------+---------------+---------------+
+[12/09 09:34:54     15s] [hotspot] max/total 0.00/0.00, big hotspot (>10) total 0.00
+[12/09 09:34:54     15s] Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+[12/09 09:34:54     15s] OPERPROF: Finished HotSpotCal at level 1, CPU:0.000, REAL:0.000, MEM:1996.3M, EPOCH TIME: 1796819694.243211
+[12/09 09:34:54     15s] Skipped repairing congestion.
+[12/09 09:34:54     15s] OPERPROF: Starting GP-eGR-Wiring-Phae2 at level 1, MEM:1996.3M, EPOCH TIME: 1796819694.243232
+[12/09 09:34:54     15s] Starting Early Global Route wiring: mem = 1996.3M
+[12/09 09:34:54     15s] (I)      ============= Track Assignment ============
+[12/09 09:34:54     15s] (I)      Started Track Assignment (1T) ( Curr Mem: 1996.28 MB )
+[12/09 09:34:54     15s] (I)      Initialize Track Assignment ( max pin layer : 11 )
+[12/09 09:34:54     15s] (I)      Run Multi-thread track assignment
+[12/09 09:34:54     15s] (I)      Finished Track Assignment (1T) ( CPU: 0.00 sec, Real: 0.00 sec, Curr Mem: 1996.28 MB )
+[12/09 09:34:54     15s] (I)      Started Export ( Curr Mem: 1996.28 MB )
+[12/09 09:34:54     15s] [NR-eGR]                  Length (um)  Vias 
+[12/09 09:34:54     15s] [NR-eGR] -----------------------------------
+[12/09 09:34:54     15s] [NR-eGR]  Metal1   (1H)             0   104 
+[12/09 09:34:54     15s] [NR-eGR]  Metal2   (2V)           221   148 
+[12/09 09:34:54     15s] [NR-eGR]  Metal3   (3H)           305     4 
+[12/09 09:34:54     15s] [NR-eGR]  Metal4   (4V)            28     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal5   (5H)             0     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal6   (6V)             0     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal7   (7H)             0     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal8   (8V)             0     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal9   (9H)             0     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal10  (10V)            0     0 
+[12/09 09:34:54     15s] [NR-eGR]  Metal11  (11H)            0     0 
+[12/09 09:34:54     15s] [NR-eGR] -----------------------------------
+[12/09 09:34:54     15s] [NR-eGR]           Total          554   256 
+[12/09 09:34:54     15s] [NR-eGR] --------------------------------------------------------------------------
+[12/09 09:34:54     15s] [NR-eGR] Total half perimeter of net bounding box: 525um
+[12/09 09:34:54     15s] [NR-eGR] Total length: 554um, number of vias: 256
+[12/09 09:34:54     15s] [NR-eGR] --------------------------------------------------------------------------
+[12/09 09:34:54     15s] [NR-eGR] Total eGR-routed clock nets wire length: 33um, number of vias: 25
+[12/09 09:34:54     15s] [NR-eGR] --------------------------------------------------------------------------
+[12/09 09:34:54     15s] (I)      Finished Export ( CPU: 0.00 sec, Real: 0.00 sec, Curr Mem: 1996.28 MB )
+[12/09 09:34:54     15s] OPERPROF: Finished GP-eGR-Wiring-Phae2 at level 1, CPU:0.003, REAL:0.003, MEM:1996.3M, EPOCH TIME: 1796819694.245751
+[12/09 09:34:54     15s] Early Global Route wiring runtime: 0.00 seconds, mem = 1996.3M
+[12/09 09:34:54     15s] Tdgp not successfully inited but do clear! skip clearing
+[12/09 09:34:54     15s] End of congRepair (cpu=0:00:00.0, real=0:00:00.0)
+[12/09 09:34:54     15s] *** Finishing place_design default flow ***
+[12/09 09:34:54     15s] ***** Total cpu  0:0:2
+[12/09 09:34:54     15s] ***** Total real time  0:0:3
+[12/09 09:34:54     15s] **place_design ... cpu = 0: 0: 2, real = 0: 0: 3, mem = 1929.3M **
+[12/09 09:34:54     15s] Tdgp not successfully inited but do clear! skip clearing
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] *** Summary of all messages that are not suppressed in this session:
+[12/09 09:34:54     15s] Severity  ID               Count  Summary                                  
+[12/09 09:34:54     15s] WARNING   IMPDC-1629           2  The default delay limit was set to %d. T...
+[12/09 09:34:54     15s] WARNING   IMPSP-9025           1  No scan chain specified/traced.          
+[12/09 09:34:54     15s] *** Message Summary: 3 warning(s), 0 error(s)
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[12/09 09:34:54     15s] UM:*                                                                   final
+[12/09 09:34:54     15s] UM: Running design category ...
+[12/09 09:34:54     15s] All LLGs are deleted
+[12/09 09:34:54     15s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1929.3M, EPOCH TIME: 1796819694.293483
+[12/09 09:34:54     15s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1929.3M, EPOCH TIME: 1796819694.293646
+[12/09 09:34:54     15s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1929.3M, EPOCH TIME: 1796819694.293672
+[12/09 09:34:54     15s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1929.3M, EPOCH TIME: 1796819694.294339
+[12/09 09:34:54     15s] Max number of tech site patterns supported in site array is 256.
+[12/09 09:34:54     15s] Core basic site is CoreSite
+[12/09 09:34:54     15s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1929.3M, EPOCH TIME: 1796819694.305931
+[12/09 09:34:54     15s] After signature check, allow fast init is false, keep pre-filter is true.
+[12/09 09:34:54     15s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[12/09 09:34:54     15s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.000, MEM:1929.3M, EPOCH TIME: 1796819694.306021
+[12/09 09:34:54     15s] SiteArray: non-trimmed site array dimensions = 8 x 70
+[12/09 09:34:54     15s] SiteArray: use 12,288 bytes
+[12/09 09:34:54     15s] SiteArray: current memory after site array memory allocation 1929.3M
+[12/09 09:34:54     15s] SiteArray: FP blocked sites are writable
+[12/09 09:34:54     15s] OPERPROF:     Starting RoutingBlockageFromWireViaStBox at level 3, MEM:1929.3M, EPOCH TIME: 1796819694.306311
+[12/09 09:34:54     15s] OPERPROF:     Finished RoutingBlockageFromWireViaStBox at level 3, CPU:0.000, REAL:0.000, MEM:1929.3M, EPOCH TIME: 1796819694.306437
+[12/09 09:34:54     15s] SiteArray: number of non floorplan blocked sites for llg default is 560
+[12/09 09:34:54     15s] Atter site array init, number of instance map data is 0.
+[12/09 09:34:54     15s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.012, REAL:0.012, MEM:1929.3M, EPOCH TIME: 1796819694.306817
+[12/09 09:34:54     15s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.013, REAL:0.013, MEM:1929.3M, EPOCH TIME: 1796819694.306841
+[12/09 09:34:54     15s] All LLGs are deleted
+[12/09 09:34:54     15s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1929.3M, EPOCH TIME: 1796819694.307144
+[12/09 09:34:54     15s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1929.3M, EPOCH TIME: 1796819694.307257
+[12/09 09:34:54     15s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/09 09:34:54     15s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[12/09 09:34:54     15s] Summary for sequential cells identification: 
+[12/09 09:34:54     15s]   Identified SBFF number: 104
+[12/09 09:34:54     15s]   Identified MBFF number: 0
+[12/09 09:34:54     15s]   Identified SB Latch number: 0
+[12/09 09:34:54     15s]   Identified MB Latch number: 0
+[12/09 09:34:54     15s]   Not identified SBFF number: 16
+[12/09 09:34:54     15s]   Not identified MBFF number: 0
+[12/09 09:34:54     15s]   Not identified SB Latch number: 0
+[12/09 09:34:54     15s]   Not identified MB Latch number: 0
+[12/09 09:34:54     15s]   Number of sequential cells which are not FFs: 32
+[12/09 09:34:54     15s]  Visiting view : analysis_normal_slow_max
+[12/09 09:34:54     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.80 (1.000) with rcCorner = 0
+[12/09 09:34:54     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/09 09:34:54     15s]  Visiting view : analysis_normal_fast_min
+[12/09 09:34:54     15s]    : PowerDomain = none : Weighted F : unweighted  = 9.90 (1.000) with rcCorner = 1
+[12/09 09:34:54     15s]    : PowerDomain = none : Weighted F : unweighted  = 4.50 (1.000) with rcCorner = -1
+[12/09 09:34:54     15s] TLC MultiMap info (StdDelay):
+[12/09 09:34:54     15s]   : fast_min + fast + 1 + no RcCorner := 4.5ps
+[12/09 09:34:54     15s]   : fast_min + fast + 1 + rc_best := 9.9ps
+[12/09 09:34:54     15s]   : slow_max + slow + 1 + no RcCorner := 20.1ps
+[12/09 09:34:54     15s]   : slow_max + slow + 1 + rc_worst := 37.8ps
+[12/09 09:34:54     15s]  Setting StdDelay to: 37.8ps
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] 	Current design flip-flop statistics
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] Single-Bit FF Count          :            9
+[12/09 09:34:54     15s] Multi-Bit FF Count           :            0
+[12/09 09:34:54     15s] Total Bit Count              :            9
+[12/09 09:34:54     15s] Total FF Count               :            9
+[12/09 09:34:54     15s] Bits Per Flop                :        1.000
+[12/09 09:34:54     15s] Total Clock Pin Cap(FF)      :        1.872
+[12/09 09:34:54     15s] Multibit Conversion Ratio(%) :         0.00
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s]             Multi-bit cell usage statistics
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] ============================================================
+[12/09 09:34:54     15s] Sequential Multibit cells usage statistics
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s]             Not Merged-bits         Merged-bits     Multibit Conversion %     Bits Per Flop
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] -FlipFlops                9                    0        0.00                    1.00
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] Seq_Mbit libcell              Bitwidth        Count
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] Total 0
+[12/09 09:34:54     15s] ============================================================
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] Category            Num of Insts Rejected     Reasons
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s] ------------------------------------------------------------
+[12/09 09:34:54     15s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[12/09 09:34:54     15s] UM:          15.18             27                                      place_design
+[12/09 09:34:54     15s] *** placeDesign #1 [finish] : cpu/real = 0:00:01.7/0:00:02.8 (0.6), totSession cpu/real = 0:00:15.2/0:00:18.2 (0.8), mem = 1933.3M
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] =============================================================================================
+[12/09 09:34:54     15s]  Final TAT Report : placeDesign #1                                              21.15-s110_1
+[12/09 09:34:54     15s] =============================================================================================
+[12/09 09:34:54     15s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[12/09 09:34:54     15s] ---------------------------------------------------------------------------------------------
+[12/09 09:34:54     15s] [ CellServerInit         ]      1   0:00:00.0  (   0.2 % )     0:00:00.0 /  0:00:00.0    0.0
+[12/09 09:34:54     15s] [ TimingUpdate           ]      6   0:00:00.0  (   0.5 % )     0:00:00.0 /  0:00:00.0    1.4
+[12/09 09:34:54     15s] [ FullDelayCalc          ]      3   0:00:00.1  (   3.6 % )     0:00:00.1 /  0:00:00.1    1.0
+[12/09 09:34:54     15s] [ MISC                   ]          0:00:02.7  (  95.7 % )     0:00:02.7 /  0:00:01.6    0.6
+[12/09 09:34:54     15s] ---------------------------------------------------------------------------------------------
+[12/09 09:34:54     15s]  placeDesign #1 TOTAL               0:00:02.8  ( 100.0 % )     0:00:02.8 /  0:00:01.7    0.6
+[12/09 09:34:54     15s] ---------------------------------------------------------------------------------------------
+[12/09 09:34:54     15s] 
+[12/09 09:34:54     15s] @@file 149: get_db extract_rc_engine
+[12/09 09:34:54     15s] @@file 150: set_db opt_enable_podv2_clock_opt_flow false
+[12/09 09:34:54     15s] **ERROR: (IMPDBTCL-247):	'opt_enable_podv2_clock_opt_flow' is not a recognized object or root attribute. Run 'help root:' to get a list of all root attributes, or 'man get_db' for more information about accessing objects and attributes.
+[12/09 09:34:54     15s] **ERROR: (IMPSE-110):	File '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl' line 150: errors out.
+[12/09 09:34:54     15s] #@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl
+[12/09 09:34:54     15s] **ERROR: (IMPSYT-6692):	Invalid return code while executing '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl' was returned and script processing was stopped. Review the following error in '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl' then restart.
+[12/09 09:34:54     15s] Error info: /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl: 
+[12/09 09:34:54     15s]     while executing
+[12/09 09:34:54     15s] "set_db opt_enable_podv2_clock_opt_flow false"
+[12/09 09:34:54     15s]     (file "/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl" line 150)
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "::se_source_orig /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl"
+[12/09 09:34:54     15s]     ("uplevel" body line 1)
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "uplevel [concat ::se_source_orig $args]"
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "if {[::SE::source_verbose_file_state $file_name] == 1} {
+[12/09 09:34:54     15s]               ::SE::source_verbose_start $file_name
+[12/09 09:34:54     15s]               set st [uplevel [concat ::s..."
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "if {$useTclVerbose} {
+[12/09 09:34:54     15s]           # use tcl internal method
+[12/09 09:34:54     15s]           set st ""
+[12/09 09:34:54     15s]           if {[::SE::source_verbose_file_state $file_name] == 1} {
+[12/09 09:34:54     15s]      ..."
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "if {$largeFile == 1} {
+[12/09 09:34:54     15s]     if {$enableVerbose == 0 && [::SE::isEchoFile] == 1} {
+[12/09 09:34:54     15s]       $putCmd "Sourcing $file_name"
+[12/09 09:34:54     15s]     }
+[12/09 09:34:54     15s]     set st [uplevel [concat..."
+[12/09 09:34:54     15s]     (procedure "source" line 157)
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl"
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "::se::run_command_from_console "source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl""
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "eval_novus {::se::run_command_from_console "source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl"}"
+[12/09 09:34:54     15s]     (in namespace inscope "::" script line 1)
+[12/09 09:34:54     15s]     invoked from within
+[12/09 09:34:54     15s] "namespace inscope :: eval_novus "::se::run_command_from_console \"source $fileName\""".
+[12/09 09:34:54     15s] @innovus 2> 

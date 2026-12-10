@@ -1,0 +1,30 @@
+#e1(09Dec2026:17:10:37): source ./xcelium.d/env.d/env.history.09Dec2026_17_10_37
+s1(09Dec2026:17:10:37):  xrun -64bit tb_count.sv contador.sv 
+#e2(09Dec2026:17:10:51): source ./xcelium.d/env.d/env.history.09Dec2026_17_10_51
+s2(09Dec2026:17:10:51):  xrun -64bit tb_count.sv contador.sv 
+#e3(09Dec2026:17:11:06): source ./xcelium.d/env.d/env.history.09Dec2026_17_11_06
+s3(09Dec2026:17:11:06):  xrun -64bit tb_count.sv contador.sv 
+#e4(09Dec2026:17:11:23): source ./xcelium.d/env.d/env.history.09Dec2026_17_11_23
+s4(09Dec2026:17:11:23):  xrun -64bit tb_count.sv contador.sv 
+#e5(09Dec2026:17:12:07): source ./xcelium.d/env.d/env.history.09Dec2026_17_12_07
+s5(09Dec2026:17:12:07):  xrun -64bit tb_count.sv contador.sv 
+#e6(09Dec2026:19:51:59): source ./xcelium.d/env.d/env.history.09Dec2026_19_51_59
+s6(09Dec2026:19:51:59):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb.sv -top tb -l xrun.log -gui 
+#e7(09Dec2026:19:52:12): source ./xcelium.d/env.d/env.history.09Dec2026_19_52_12
+s7(09Dec2026:19:52:12):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e8(09Dec2026:19:56:18): source ./xcelium.d/env.d/env.history.09Dec2026_19_56_18
+s8(09Dec2026:19:56:18):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e9(09Dec2026:19:57:13): source ./xcelium.d/env.d/env.history.09Dec2026_19_57_13
+s9(09Dec2026:19:57:13):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui "-s " 
+#e10(09Dec2026:20:01:04): source ./xcelium.d/env.d/env.history.09Dec2026_20_01_04
+s10(09Dec2026:20:01:04):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui -s 
+#e11(09Dec2026:20:01:07): source ./xcelium.d/env.d/env.history.09Dec2026_20_01_07
+s11(09Dec2026:20:01:07):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui -s 
+#e12(09Dec2026:20:01:20): source ./xcelium.d/env.d/env.history.09Dec2026_20_01_20
+s12(09Dec2026:20:01:20):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e13(09Dec2026:20:01:36): source ./xcelium.d/env.d/env.history.09Dec2026_20_01_36
+s13(09Dec2026:20:01:36):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e14(09Dec2026:20:01:44): source ./xcelium.d/env.d/env.history.09Dec2026_20_01_44
+s14(09Dec2026:20:01:44):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e15(09Dec2026:20:02:27): source ./xcelium.d/env.d/env.history.09Dec2026_20_02_27
+s15(09Dec2026:20:02:27):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 

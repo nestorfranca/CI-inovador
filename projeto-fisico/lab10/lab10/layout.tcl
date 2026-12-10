@@ -72,6 +72,9 @@ set_db design_flow_effort extreme ;# standard extreme
 set_db design_process_node $NODEPROCESS ;# integer
 set_db extract_rc_effort_level high ;# low - medium and high require additional QRC files to be set
 
+# Prevent negative source latency after CTS to compensate for the internal clock latency
+set_db cts_update_clock_latency false 
+
 #-----------------------------------------------------------------------------
 # Net connections
 #-----------------------------------------------------------------------------
@@ -110,8 +113,6 @@ set_db add_rings_skip_shared_inner_ring none
 set_db add_rings_avoid_short 1
 set_db add_rings_ignore_rows 0
 set_db add_rings_extend_over_row 0
-# creating with DRC metal spacing error
-#add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 0.2 -offset 0.5 ;# -layer {bottom Metal11 top Metal11 right Metal10 left Metal10}
 # creating with DRC clean
 add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 1.25 -offset 0.5 ;# -layer {bottom Metal11 top Metal11 right Metal10 left Metal10}
 
@@ -127,6 +128,17 @@ add_stripes -nets "$NET_ONE $NET_ZERO" -layer $STRIPE_LAYER -direction vertical 
 # Sroute
 #-----------------------------------------------------------------------------
 route_special -connect core_pin -layer_change_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -block_pin_target nearest_target -core_pin_target first_after_row_end -allow_jogging 1 -crossover_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -nets "$NET_ONE $NET_ZERO" -allow_layer_change 1 -target_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -stripe_layer_range "1 $TOP_ROUTING_LAYER"
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +234,7 @@ ccopt_design
 gui_ctd_open
 
 
+
 #-----------------------------------------------------------------------------
 # Extract RC (pre-route after clock tree synthesis)
 #-----------------------------------------------------------------------------
@@ -267,6 +280,119 @@ write_db 03_cts.enc
 report_timing -output_format binary > preroute.mtarpt
 read_timing_debug_report preroute.mtarpt
 # GUI: Timing -> Debug Timing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# LAB 10 (down)
+
+
+#-----------------------------------------------------------------------------
+# Routing
+#-----------------------------------------------------------------------------
+get_db timing_analysis_type ;# The Advanced Analysis Engine (AAE) requires timing analysis to be run in On-Chip Variation (OCV) mode
+set_db timing_analysis_type ocv ;# single best_case_worst_case ocv
+get_db timing_analysis_cppr ;# Common Path Pessimism Removal (CPPR)
+set_db timing_analysis_cppr both ;# both none setup hold
+reset_ideal_net rst_n ;# get_db [get_nets rst_n] .is_ideal
+route_design
+
+#-----------------------------------------------------------------------------
+# Post-route timing verification
+#-----------------------------------------------------------------------------
+set_db timing_analysis_type ocv ;# allows for more accurate timing analysis by accounting for variations in manufacturing processes.
+set_db extract_rc_effort_level low
+time_design -post_route
+#
+set_interactive_constraint_modes {normal_genus_slow_max} ;# mode name define in ".view" configuration file
+set_propagated_clock [all_clocks] 
+#
+set_db timing_analysis_check_type setup
+report_timing
+#
+set_db timing_analysis_check_type hold
+report_timing
+
+#-----------------------------------------------------------------------------
+# Save Design: 04_route.enc
+#-----------------------------------------------------------------------------
+write_db 04_route.enc
+
+#-----------------------------------------------------------------------------
+# Filler Cells Insertion
+#-----------------------------------------------------------------------------
+add_fillers -base_cells {FILL8 FILL64 FILL4 FILL32 FILL2 FILL16 FILL1}
+
+#-----------------------------------------------------------------------------
+# Save Design: 05_filler.enc
+#-----------------------------------------------------------------------------
+write_db 05_filler.enc
+
+#-----------------------------------------------------------------------------
+# Add metal fill
+#-----------------------------------------------------------------------------
+#add_metal_fill -layers $METAL_LAYERS
+
+#-----------------------------------------------------------------------------
+# Fix DRC violations after routing (some commands maybe optional)
+#-----------------------------------------------------------------------------
+check_drc -out_file ../reports/drc.rpt
+
+#-----------------------------------------------------------------------------
+# Check connectivity
+#-----------------------------------------------------------------------------
+check_connectivity -type all -check_geometry_loops -ignore_soft_pg_connects -error 1000 -warning 50
+
+#-----------------------------------------------------------------------------
+# Save Design: 06_drc.enc
+#-----------------------------------------------------------------------------
+write_db 06_drc.enc
+
+#-----------------------------------------------------------------------------
+# Write verilog to be used in Virtuoso
+#-----------------------------------------------------------------------------
+write_netlist ../deliverables/${DESIGNS}_layout.v
+
+#-----------------------------------------------------------------------------
+# Write SDF for gate level simulation and VCD creation
+#-----------------------------------------------------------------------------
+write_sdf -edge check_edge -map_setuphold merge_always -map_recrem split -map_removal -version 3.0 ../deliverables/${DESIGNS}_layout.sdf
+
+#-----------------------------------------------------------------------------
+# Write DEF to be used in Virtuoso
+#-----------------------------------------------------------------------------
+write_def -floorplan -netlist -routing ../deliverables/${DESIGNS}_layout.def
+
+suspend
+# use "resume" after "suspend"
+
+#-----------------------------------------------------------------------------
+# (!) Simulate design and generate VDC file(s) so you can analyse power
+#-----------------------------------------------------------------------------
+# Xcelium: layout gate level simulation with SDF
+# Xcelium: need to create VCD files before use them in the power analysis
+
+
+#-----------------------------------------------------------------------------
+# Power Analysis
+#-----------------------------------------------------------------------------
+# read VCD
+read_activity_file -format VCD -scope ${DESIGNS}_tb(verification)/DUV ../../../frontend/${DESIGNS}_layout_5kns.vcd -reset 
+report_power -power_unit uW -view analysis_normal_fast_min > ../reports/layout_power_report_5kns_clkperiod-${period_clk}ns.rpt
+report_power -power_unit uW -view analysis_normal_slow_max > ../reports/layout_power_report_5kns_clkperiod-${period_clk}ns.rpt
+#set_db power_view analysis_normal_fast_min
+#set_db power_corner max 
 
 
 

@@ -1,0 +1,19 @@
+$date
+    Dec  9, 2026  14:18:02
+$end
+$version
+    TOOL:	xmsim(64)	24.09-s001
+$end
+$timescale
+    1 ps
+$end
+
+$scope module tb_counter_random $end
+$var parameter 32 !    NUM_TESTES $end
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+b1111101000 !
+$end
+#10006000

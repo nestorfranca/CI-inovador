@@ -74,7 +74,7 @@ connect_global_net $NET_ZERO -type tie_lo  -pin $NET_ZERO -inst *
 #-----------------------------------------------------------------------------
 # Specify floorplan: define the dimensions and layout of the floorplan
 #-----------------------------------------------------------------------------
-create_floorplan -site CoreSite -core_density_size 1 .75 3.0 3.0 3.0 3.0
+create_floorplan -site CoreSite -core_density_size 0.912 0.695 3.0 3.04 3.04 3.0
 
 
 #-----------------------------------------------------------------------------
@@ -97,7 +97,7 @@ set_db add_rings_skip_shared_inner_ring none
 set_db add_rings_avoid_short 1
 set_db add_rings_ignore_rows 0
 set_db add_rings_extend_over_row 0
-add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 1.25 -offset 0.5
+add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1 -spacing 0.2 -offset 0.5
 
 #-----------------------------------------------------------------------------
 # Add stripes (Power planning) 

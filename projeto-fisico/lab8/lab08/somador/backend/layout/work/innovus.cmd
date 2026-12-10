@@ -1,7 +1,7 @@
 #######################################################
 #                                                     
 #  Innovus Command Logging File                     
-#  Created on Tue Dec  8 16:44:48 2026                
+#  Created on Wed Dec  9 12:55:37 2026                
 #                                                     
 #######################################################
 
@@ -124,7 +124,7 @@ connect_global_net $NET_ONE -type tie_hi
 connect_global_net $NET_ZERO -type tie_lo
 connect_global_net $NET_ONE -type tie_hi -pin $NET_ONE -inst *
 connect_global_net $NET_ZERO -type tie_lo  -pin $NET_ZERO -inst *
-create_floorplan -site CoreSite -core_density_size 1 .75 3.0 3.0 3.0 3.0
+create_floorplan -site CoreSite -core_density_size 0.912 0.695 3.0 3.04 3.04 3.0
 edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -side Left -layer 1 -spread_type center -spacing 1.0 -pin $LEFT_CORE_PINS
 edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 1 -layer 1 -spread_type center -spacing 1.0 -pin $TOP_CORE_PINS
 edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 2 -layer 1 -spread_type center -spacing 1.0 -pin $RIGHT_CORE_PINS
@@ -133,76 +133,16 @@ set_db add_rings_skip_shared_inner_ring none
 set_db add_rings_avoid_short 1
 set_db add_rings_ignore_rows 0
 set_db add_rings_extend_over_row 0
-add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 1.25 -offset 0.5
+add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1 -spacing 0.2 -offset 0.5
 add_stripes -nets "$NET_ONE $NET_ZERO" -layer $STRIPE_LAYER -direction vertical -width 0.28 -spacing 0.8 -set_to_set_distance 5 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -pad_core_ring_top_layer_limit $METALTOP -pad_core_ring_bottom_layer_limit $METAL1 -block_ring_top_layer_limit $METAL1 -block_ring_bottom_layer_limit $METAL1 -use_wire_group 0 -snap_wire_center_to_grid none -start_offset 1 ;
 route_special -connect core_pin -layer_change_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -block_pin_target nearest_target -core_pin_target first_after_row_end -allow_jogging 1 -crossover_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -nets "$NET_ONE $NET_ZERO" -allow_layer_change 1 -target_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -stripe_layer_range "1 $TOP_ROUTING_LAYER"
 #@ End verbose source: /home/aluno/njr/CI-inovador/projeto-fisico/lab8/lab08/somador/backend/layout/scripts/layout.tcl
 gui_show
-gui_select -point {0.03750 0.03300}
-gui_pan -13.78950 -2.39700
-gui_select -rect {15.38700 17.48200 15.82650 17.98450}
-gui_select -rect {14.69600 17.35600 17.71100 15.72300}
-eval_legacy {::Win::updateGLWin selectiononly}
-gui_select -point {24.81000 18.14150}
-gui_select -rect {13.43950 17.41900 17.52250 14.40350}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-eval_legacy {::Win::updateGLWin selectiononly}
-gui_select -point {17.02000 16.79100}
-set_layer_preference violation -is_visible 0
+gui_select -point {0.01200 0.02550}
 set_layer_preference violation -is_visible 1
-set_layer_preference violation -is_visible 0
-set_layer_preference violation -is_visible 1
-set_layer_preference violation -is_selectable 0
-set_layer_preference violation -is_selectable 1
-set_layer_preference allLayers -is_visible 0
-set_layer_preference allLayers -is_selectable 0
-set_layer_preference allLayers -is_visible 1
-set_layer_preference allLayers -is_selectable 1
-gui_pan -8.46950 -12.43600
-gui_select -rect {16.57750 10.41000 17.97250 8.59250}
-gui_select -point {16.90150 8.29750}
-gui_pan -0.26400 -7.29150
-gui_select -point {16.93900 9.87950}
-set_layer_preference violation -is_visible 1
-gui_select -point {16.96450 16.45650}
-gui_select -point {16.88900 16.67900}
-gui_select -point {17.36550 16.33700}
-gui_select -rect {17.08300 16.71350 20.06750 13.78300}
-gui_select -point {19.70450 13.99800}
-gui_select -rect {19.63750 13.91750 18.52150 14.06500}
-gui_select -point {19.79900 13.95750}
-set_layer_preference M1Wire -is_visible 1
-set_layer_preference M1Track -is_visible 1
-set_layer_preference M1Pin -is_visible 1
-set_layer_preference M1RB -is_visible 1
-set_layer_preference M1Vio -is_visible 1
-set_layer_preference M1Patch -is_visible 1
-set_layer_preference M1EOL -is_visible 1
-set_layer_preference M1LineEnd -is_visible 1
-set_db edit_wire_type regular
-set_db edit_wire_layer_vertical Metal1
-set_db edit_wire_layer_vertical Metal2
-set_db edit_wire_layer_vertical Metal3
-set_db edit_wire_layer_vertical Metal2
-set_db edit_wire_layer_horizontal Metal3
-set_db edit_wire_layer_horizontal Metal1
-gui_pan 0.15350 8.06900
-gui_select -rect {13.63800 17.45950 17.40350 14.26350}
+gui_select -point {25.69300 8.68650}
+gui_pan -11.37050 -2.93450
+gui_select -rect {14.79350 19.83750 19.72500 16.13100}
 eval_legacy {::Win::updateGLWin selectiononly}
 eval_legacy {::Win::updateGLWin selectiononly}
 eval_legacy {::Win::updateGLWin selectiononly}
@@ -210,8 +150,38 @@ eval_legacy {::Win::updateGLWin selectiononly}
 eval_legacy {::Win::updateGLWin selectiononly}
 eval_legacy {::Win::updateGLWin selectiononly}
 eval_legacy {::Win::updateGLWin selectiononly}
-gui_pan -1.13800 5.20100
-gui_pan 4.57100 13.39250
-gui_pan 0.71800 13.85700
-gui_pan 9.01250 14.43500
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
+eval_legacy {::Win::updateGLWin selectiononly}
 exit

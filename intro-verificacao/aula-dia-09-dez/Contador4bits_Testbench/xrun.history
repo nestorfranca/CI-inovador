@@ -1,0 +1,8 @@
+#e1(09Dec2026:14:10:10): source ./xcelium.d/env.d/env.history.09Dec2026_14_10_10
+s1(09Dec2026:14:10:10):  xrun -64bit tb_counter4_random2.sv counter4.sv 
+#e2(09Dec2026:14:10:56): source ./xcelium.d/env.d/env.history.09Dec2026_14_10_56
+s2(09Dec2026:14:10:56):  xrun -64bit tb_counter4_random2.sv counter4.sv reference_model_counter4.sv 
+#e3(09Dec2026:14:11:40): source ./xcelium.d/env.d/env.history.09Dec2026_14_11_40
+s3(09Dec2026:14:11:40):  xrun -64bit tb_counter4_random2.sv counter4.sv reference_model_counter4.sv 
+#e4(09Dec2026:14:18:01): source ./xcelium.d/env.d/env.history.09Dec2026_14_18_01
+s4(09Dec2026:14:18:01):  xrun -64bit tb_counter4_random2.sv 

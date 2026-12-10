@@ -19,17 +19,17 @@ logic [7:0] data_memory;
 logic [7:0] address_memory;
 logic [7:0] q_memory;
 
-typedef enum logic [2:0] { INICIO, ESCREVER, LE, CAPTURA, FIM } estado;
+typedef enum logic [2:0] { INICIA, ESCREVE, LE, CAPTURA, FIM } estado;
 estado estado_atual, prox_estado;	// cada bit é uma operação
 
 always_ff @( posedge clk ) begin
 	if(reset) begin
-        estado_atual <= INICIO;
+        estado_atual <= INICIA;
         count <= 5'b0;
         dado <= 8'b0;
     end else begin
         estado_atual <= prox_estado;
-        if (estado_atual == ESCREVER) begin
+        if (estado_atual == ESCREVE) begin
             count <= count + 5'b1;
         end
         if (estado_atual == CAPTURA) begin
@@ -47,17 +47,17 @@ always_comb begin
 
     case(estado_atual)
 
-        INICIO: begin
-            prox_estado = ESCREVER;
+        INICIA: begin
+            prox_estado = ESCREVE;
         end
 
-        ESCREVER: begin
+        ESCREVE: begin
             web = 0; // habilita escrever na memoria
             address_memory = {3'b000, count};
             data_memory = 8'hE0 + {3'd0, count};
             if (count == 5'd19) begin
                 prox_estado = LE;
-            end
+            end 
         end
 
         LE: begin
@@ -75,7 +75,7 @@ always_comb begin
         end
 
         default: 
-            prox_estado = INICIO;
+            prox_estado = INICIA;
     endcase
 end
 

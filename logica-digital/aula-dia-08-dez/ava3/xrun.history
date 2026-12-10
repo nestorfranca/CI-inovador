@@ -6,3 +6,11 @@ s2(08Dec2026:13:57:59):  xrun -64bit tb.sv sram-ava3.sv
 s3(08Dec2026:13:58:17):  xrun -64bit tb.sv sram-ava3.sv 
 #e4(08Dec2026:13:59:03): source ./xcelium.d/env.d/env.history.08Dec2026_13_59_03
 s4(08Dec2026:13:59:03):  xrun -64bit tb.sv sram-ava3.sv SPRAM256X8.v 
+#e5(09Dec2026:21:45:11): source ./xcelium.d/env.d/env.history.09Dec2026_21_45_11
+s5(09Dec2026:21:45:11):  xrun tb.sv sram-ava3.sv SPRAM256X8.sv 
+#e6(09Dec2026:21:45:21): source ./xcelium.d/env.d/env.history.09Dec2026_21_45_21
+s6(09Dec2026:21:45:21):  xrun -64bit tb.sv sram-ava3.sv SPRAM256X8.sv 
+#e7(09Dec2026:21:45:27): source ./xcelium.d/env.d/env.history.09Dec2026_21_45_27
+s7(09Dec2026:21:45:27):  xrun -64bit tb.sv sram-ava3.sv SPRAM256X8.v 
+#e8(09Dec2026:21:45:47): source ./xcelium.d/env.d/env.history.09Dec2026_21_45_47
+s8(09Dec2026:21:45:47):  xrun -64bit tb.sv SPRAM256X8.v sram-ava3.sv 
