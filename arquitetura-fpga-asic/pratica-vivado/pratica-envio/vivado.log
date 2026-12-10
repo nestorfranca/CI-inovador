@@ -1,0 +1,84 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Nov 13 14:45:43 2026
+# Process ID         : 2027729
+# Current directory  : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio
+# Command line       : vivado
+# Log file           : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.log
+# Journal file       : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 2500.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 36051 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/Tools/vivado/2026.1/data/ip'.
+update_compile_order -fileset sources_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7a100tcsg324-1
+Top: ula
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2052407
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 11149.680 ; gain = 495.836 ; free physical = 1008 ; free virtual = 32705
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ula' [/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new/ula.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'ula' (0#1) [/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new/ula.sv:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 11243.852 ; gain = 590.008 ; free physical = 902 ; free virtual = 32600
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 11261.664 ; gain = 607.820 ; free physical = 900 ; free virtual = 32598
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 11261.664 ; gain = 607.820 ; free physical = 900 ; free virtual = 32598
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11261.672 ; gain = 0.000 ; free physical = 900 ; free virtual = 32598
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new/nexys_a7.xdc]
+Finished Parsing XDC File [/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new/nexys_a7.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11340.406 ; gain = 0.000 ; free physical = 1043 ; free virtual = 32741
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:06 . Memory (MB): peak = 11606.777 ; gain = 952.934 ; free physical = 890 ; free virtual = 32520
+9 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 11606.777 ; gain = 1024.629 ; free physical = 890 ; free virtual = 32520
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2359.303; main = 2359.303; forked = 0.000
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 11606.746; main = 11606.746; forked = 0.000
+write_schematic -format pdf -orientation portrait /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/schematic.pdf
+/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/schematic.pdf
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 13 15:25:12 2026...

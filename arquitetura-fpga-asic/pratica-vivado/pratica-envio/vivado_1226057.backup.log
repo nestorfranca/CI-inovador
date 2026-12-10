@@ -1,0 +1,73 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Nov 10 16:43:50 2026
+# Process ID         : 1226057
+# Current directory  : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio
+# Command line       : vivado
+# Log file           : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.log
+# Journal file       : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 3490.096 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 34294 MB
+#-----------------------------------------------------------
+start_gui
+create_project ula /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula -part xc7a100tcsg324-1
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/Tools/vivado/2026.1/data/ip'.
+file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new
+close [ open /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new/ula.sv w ]
+add_files /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/sources_1/new/ula.sv
+update_compile_order -fileset sources_1
+file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1
+file mkdir /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new
+close [ open /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new/nexys_a7.xdc w ]
+add_files -fileset constrs_1 /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.srcs/constrs_1/new/nexys_a7.xdc
+launch_runs impl_1 -to_step write_bitstream -jobs 10
+[Tue Nov 10 16:59:50 2026] Launched synth_1...
+Run output will be captured here: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.runs/synth_1/runme.log
+[Tue Nov 10 16:59:51 2026] Launched impl_1...
+Run output will be captured here: /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10821.016 ; gain = 0.000 ; free physical = 2025 ; free virtual = 31492
+INFO: [Netlist 29-17] Analyzing 14 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 10891.859 ; gain = 0.000 ; free physical = 1951 ; free virtual = 31385
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11469.996 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30878
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11469.996 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30877
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11469.996 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30877
+Read placeStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11489.074 ; gain = 19.078 ; free physical = 1444 ; free virtual = 30877
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11489.074 ; gain = 0.000 ; free physical = 1444 ; free virtual = 30877
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11489.074 ; gain = 0.000 ; free physical = 1443 ; free virtual = 30877
+Read Physdb Files: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11489.074 ; gain = 19.078 ; free physical = 1443 ; free virtual = 30877
+Restored from archive | CPU: 0.010000 secs | Memory: 0.118858 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11489.074 ; gain = 19.078 ; free physical = 1443 ; free virtual = 30877
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11489.074 ; gain = 0.000 ; free physical = 1443 ; free virtual = 30877
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 11857.164 ; gain = 1203.277 ; free physical = 1080 ; free virtual = 30510
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_1

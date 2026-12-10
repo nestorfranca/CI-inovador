@@ -1,6 +1,6 @@
 `timescale 1ns/10ps
  
-module design_multiplexa_sram
+module sram_ava3
 #(
     parameter logic [7:0] LEITURA = 8'h0A
 )(
@@ -20,7 +20,7 @@ logic [7:0] address_memory;
 logic [7:0] q_memory;
 
 typedef enum logic [2:0] { INICIA, ESCREVE, LE, CAPTURA, FIM } estado;
-estado estado_atual, prox_estado;	// cada bit é uma operação
+estado estado_atual, prox_estado;
 
 always_ff @( posedge clk ) begin
 	if(reset) begin

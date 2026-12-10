@@ -1,0 +1,66 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 01, 2026 at 16:24:27 -03
+xrun
+	-64bit
+	tb_ula32_cobert.sv
+	ula32.sv
+	-coverage all
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_ula32
+
+	Extracting FSMs for coverage:
+		worklib.ula32
+		worklib.tb_ula32
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.ula32:sv <0x31ddaa81>
+			streams:   1, words:  7762
+		worklib.tb_ula32:sv <0x408e4d7d>
+			streams:  10, words: 12736
+	Building instance specific data structures.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              14      14
+		Scalar wires:            8       -
+		Vectored wires:          5       -
+		Always blocks:           1       1
+		Initial blocks:          2       2
+		Pseudo assignments:      6       -
+		Covergroup Instances:    0       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_ula32:sv
+Loading snapshot worklib.tb_ula32:sv .................... Done
+SVSEED default: 1
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+Cobertura total = 100.00%
+Cobertura das operacoes = 100.00%
+Cobertura da flag Zero = 100.00%
+Cobertura da flag Negative = 100.00%
+Cobertura da flag Carry = 100.00%
+Cobertura da flag Overflow = 100.00%
+Simulation complete via $finish(1) at time 10 US + 0
+./tb_ula32_cobert.sv:86         $finish;
+xcelium> exit
+xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmsim: *W,CGPIZE: Instance coverage for covergroup instance "cov" will not be dumped to database as per_instance option value is set to 0:./tb_ula32_cobert.sv, 43.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_ula32(tb_ula32)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_4dd45135_07de336b.ucm
+  data               :  ./cov_work/scope/test/icc_4dd45135_07de336b.ucd
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 01, 2026 at 16:24:29 -03  (total: 00:00:02)

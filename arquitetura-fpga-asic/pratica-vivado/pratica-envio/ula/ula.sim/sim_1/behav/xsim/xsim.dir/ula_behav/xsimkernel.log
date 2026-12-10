@@ -1,0 +1,7 @@
+Running: xsim.dir/ula_behav/xsimk -simmode gui -wdb ula_behav.wdb -simrunnum 0 -socket 43697
+Design successfully loaded
+Design Loading Memory Usage: 455676 KB (Peak: 455740 KB)
+Design Loading CPU Usage: 720 ms
+Simulation completed
+Simulation Memory Usage: 602948 KB (Peak: 668484 KB)
+Simulation CPU Usage: 730 ms

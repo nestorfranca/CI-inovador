@@ -1,0 +1,1085 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 09, 2026 at 14:18:01 -03
+xrun
+	-64bit
+	tb_counter4_random2.sv
+file: tb_counter4_random2.sv
+`include "./reference_model_counter4.sv";
+                                       |
+xmvlog: *W,NOINUF (tb_counter4_random2.sv,3|39): `include directive not isolated on its own line [16.5(IEEE)].
+	module worklib.reference_model:sv
+		errors: 0, warnings: 0
+`include "./reference_model_counter4.sv";
+                                        |
+xmvlog: *W,UEXPSC (tb_counter4_random2.sv,3|40): Ignored unexpected semicolon following SystemVerilog description keyword (endmodule).
+`include "./counter4.sv";
+                       |
+xmvlog: *W,NOINUF (tb_counter4_random2.sv,4|23): `include directive not isolated on its own line [16.5(IEEE)].
+	module worklib.counter:sv
+		errors: 0, warnings: 0
+`include "./counter4.sv";
+                        |
+xmvlog: *W,UEXPSC (tb_counter4_random2.sv,4|24): Ignored unexpected semicolon following SystemVerilog description keyword (endmodule).
+	module worklib.tb_counter_random:sv
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 4
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		$unit_0x425a3efe
+		tb_counter_random
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.reference_model:sv <0x35cab21d>
+			streams:   1, words:   294
+		worklib.counter:sv <0x020cd600>
+			streams:   2, words:   386
+		worklib.tb_counter_random:sv <0x34fb0fe0>
+			streams:  12, words: 17368
+		worklib.\$unit_0x425a3efe :compilation_unit <0x55db0f99>
+			streams:   7, words:  2144
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                     3       3
+		Registers:                  19      20
+		Scalar wires:                4       -
+		Vectored wires:              4       -
+		Always blocks:               3       3
+		Initial blocks:              7       7
+		Pseudo assignments:          4       -
+		Compilation units:           1       1
+		SV Class declarations:       1       1
+		SV Class specializations:    1       1
+		Process Clocks:              2       1
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_counter_random:sv
+Loading snapshot worklib.tb_counter_random:sv .................... Done
+SVSEED default: 1
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb_counter4_random2.sv, line = 63, pos = 16
+           Scope: tb_counter_random
+            Time: 0 FS + 0
+
+PASS - CT0001 Tempo=16 ns rstn=1 out= 1 esperado= 1
+PASS - CT0002 Tempo=26 ns rstn=1 out= 2 esperado= 2
+PASS - CT0003 Tempo=36 ns rstn=1 out= 3 esperado= 3
+PASS - CT0004 Tempo=46 ns rstn=1 out= 4 esperado= 4
+PASS - CT0005 Tempo=56 ns rstn=1 out= 5 esperado= 5
+PASS - CT0006 Tempo=66 ns rstn=1 out= 6 esperado= 6
+PASS - CT0007 Tempo=76 ns rstn=1 out= 7 esperado= 7
+PASS - CT0008 Tempo=86 ns rstn=1 out= 8 esperado= 8
+PASS - CT0009 Tempo=96 ns rstn=0 out= 0 esperado= 0
+PASS - CT0010 Tempo=106 ns rstn=0 out= 0 esperado= 0
+PASS - CT0011 Tempo=116 ns rstn=1 out= 1 esperado= 1
+PASS - CT0012 Tempo=126 ns rstn=1 out= 2 esperado= 2
+PASS - CT0013 Tempo=136 ns rstn=1 out= 3 esperado= 3
+PASS - CT0014 Tempo=146 ns rstn=1 out= 4 esperado= 4
+PASS - CT0015 Tempo=156 ns rstn=0 out= 0 esperado= 0
+PASS - CT0016 Tempo=166 ns rstn=1 out= 1 esperado= 1
+PASS - CT0017 Tempo=176 ns rstn=1 out= 2 esperado= 2
+PASS - CT0018 Tempo=186 ns rstn=1 out= 3 esperado= 3
+PASS - CT0019 Tempo=196 ns rstn=1 out= 4 esperado= 4
+PASS - CT0020 Tempo=206 ns rstn=1 out= 5 esperado= 5
+PASS - CT0021 Tempo=216 ns rstn=1 out= 6 esperado= 6
+PASS - CT0022 Tempo=226 ns rstn=1 out= 7 esperado= 7
+PASS - CT0023 Tempo=236 ns rstn=1 out= 8 esperado= 8
+PASS - CT0024 Tempo=246 ns rstn=1 out= 9 esperado= 9
+PASS - CT0025 Tempo=256 ns rstn=1 out=10 esperado=10
+PASS - CT0026 Tempo=266 ns rstn=1 out=11 esperado=11
+PASS - CT0027 Tempo=276 ns rstn=1 out=12 esperado=12
+PASS - CT0028 Tempo=286 ns rstn=1 out=13 esperado=13
+PASS - CT0029 Tempo=296 ns rstn=1 out=14 esperado=14
+PASS - CT0030 Tempo=306 ns rstn=1 out=15 esperado=15
+PASS - CT0031 Tempo=316 ns rstn=1 out= 0 esperado= 0
+PASS - CT0032 Tempo=326 ns rstn=1 out= 1 esperado= 1
+PASS - CT0033 Tempo=336 ns rstn=1 out= 2 esperado= 2
+PASS - CT0034 Tempo=346 ns rstn=1 out= 3 esperado= 3
+PASS - CT0035 Tempo=356 ns rstn=1 out= 4 esperado= 4
+PASS - CT0036 Tempo=366 ns rstn=1 out= 5 esperado= 5
+PASS - CT0037 Tempo=376 ns rstn=1 out= 6 esperado= 6
+PASS - CT0038 Tempo=386 ns rstn=1 out= 7 esperado= 7
+PASS - CT0039 Tempo=396 ns rstn=1 out= 8 esperado= 8
+PASS - CT0040 Tempo=406 ns rstn=1 out= 9 esperado= 9
+PASS - CT0041 Tempo=416 ns rstn=1 out=10 esperado=10
+PASS - CT0042 Tempo=426 ns rstn=1 out=11 esperado=11
+PASS - CT0043 Tempo=436 ns rstn=1 out=12 esperado=12
+PASS - CT0044 Tempo=446 ns rstn=1 out=13 esperado=13
+PASS - CT0045 Tempo=456 ns rstn=1 out=14 esperado=14
+PASS - CT0046 Tempo=466 ns rstn=1 out=15 esperado=15
+PASS - CT0047 Tempo=476 ns rstn=1 out= 0 esperado= 0
+PASS - CT0048 Tempo=486 ns rstn=1 out= 1 esperado= 1
+PASS - CT0049 Tempo=496 ns rstn=1 out= 2 esperado= 2
+PASS - CT0050 Tempo=506 ns rstn=1 out= 3 esperado= 3
+PASS - CT0051 Tempo=516 ns rstn=1 out= 4 esperado= 4
+PASS - CT0052 Tempo=526 ns rstn=1 out= 5 esperado= 5
+PASS - CT0053 Tempo=536 ns rstn=1 out= 6 esperado= 6
+PASS - CT0054 Tempo=546 ns rstn=1 out= 7 esperado= 7
+PASS - CT0055 Tempo=556 ns rstn=1 out= 8 esperado= 8
+PASS - CT0056 Tempo=566 ns rstn=1 out= 9 esperado= 9
+PASS - CT0057 Tempo=576 ns rstn=1 out=10 esperado=10
+PASS - CT0058 Tempo=586 ns rstn=1 out=11 esperado=11
+PASS - CT0059 Tempo=596 ns rstn=1 out=12 esperado=12
+PASS - CT0060 Tempo=606 ns rstn=1 out=13 esperado=13
+PASS - CT0061 Tempo=616 ns rstn=1 out=14 esperado=14
+PASS - CT0062 Tempo=626 ns rstn=1 out=15 esperado=15
+PASS - CT0063 Tempo=636 ns rstn=1 out= 0 esperado= 0
+PASS - CT0064 Tempo=646 ns rstn=1 out= 1 esperado= 1
+PASS - CT0065 Tempo=656 ns rstn=1 out= 2 esperado= 2
+PASS - CT0066 Tempo=666 ns rstn=0 out= 0 esperado= 0
+PASS - CT0067 Tempo=676 ns rstn=1 out= 1 esperado= 1
+PASS - CT0068 Tempo=686 ns rstn=1 out= 2 esperado= 2
+PASS - CT0069 Tempo=696 ns rstn=1 out= 3 esperado= 3
+PASS - CT0070 Tempo=706 ns rstn=1 out= 4 esperado= 4
+PASS - CT0071 Tempo=716 ns rstn=1 out= 5 esperado= 5
+PASS - CT0072 Tempo=726 ns rstn=1 out= 6 esperado= 6
+PASS - CT0073 Tempo=736 ns rstn=1 out= 7 esperado= 7
+PASS - CT0074 Tempo=746 ns rstn=1 out= 8 esperado= 8
+PASS - CT0075 Tempo=756 ns rstn=1 out= 9 esperado= 9
+PASS - CT0076 Tempo=766 ns rstn=1 out=10 esperado=10
+PASS - CT0077 Tempo=776 ns rstn=1 out=11 esperado=11
+PASS - CT0078 Tempo=786 ns rstn=1 out=12 esperado=12
+PASS - CT0079 Tempo=796 ns rstn=1 out=13 esperado=13
+PASS - CT0080 Tempo=806 ns rstn=1 out=14 esperado=14
+PASS - CT0081 Tempo=816 ns rstn=1 out=15 esperado=15
+PASS - CT0082 Tempo=826 ns rstn=1 out= 0 esperado= 0
+PASS - CT0083 Tempo=836 ns rstn=1 out= 1 esperado= 1
+PASS - CT0084 Tempo=846 ns rstn=1 out= 2 esperado= 2
+PASS - CT0085 Tempo=856 ns rstn=1 out= 3 esperado= 3
+PASS - CT0086 Tempo=866 ns rstn=1 out= 4 esperado= 4
+PASS - CT0087 Tempo=876 ns rstn=1 out= 5 esperado= 5
+PASS - CT0088 Tempo=886 ns rstn=1 out= 6 esperado= 6
+PASS - CT0089 Tempo=896 ns rstn=1 out= 7 esperado= 7
+PASS - CT0090 Tempo=906 ns rstn=1 out= 8 esperado= 8
+PASS - CT0091 Tempo=916 ns rstn=1 out= 9 esperado= 9
+PASS - CT0092 Tempo=926 ns rstn=0 out= 0 esperado= 0
+PASS - CT0093 Tempo=936 ns rstn=1 out= 1 esperado= 1
+PASS - CT0094 Tempo=946 ns rstn=1 out= 2 esperado= 2
+PASS - CT0095 Tempo=956 ns rstn=1 out= 3 esperado= 3
+PASS - CT0096 Tempo=966 ns rstn=1 out= 4 esperado= 4
+PASS - CT0097 Tempo=976 ns rstn=1 out= 5 esperado= 5
+PASS - CT0098 Tempo=986 ns rstn=1 out= 6 esperado= 6
+PASS - CT0099 Tempo=996 ns rstn=1 out= 7 esperado= 7
+PASS - CT0100 Tempo=1006 ns rstn=1 out= 8 esperado= 8
+PASS - CT0101 Tempo=1016 ns rstn=1 out= 9 esperado= 9
+PASS - CT0102 Tempo=1026 ns rstn=1 out=10 esperado=10
+PASS - CT0103 Tempo=1036 ns rstn=1 out=11 esperado=11
+PASS - CT0104 Tempo=1046 ns rstn=1 out=12 esperado=12
+PASS - CT0105 Tempo=1056 ns rstn=1 out=13 esperado=13
+PASS - CT0106 Tempo=1066 ns rstn=1 out=14 esperado=14
+PASS - CT0107 Tempo=1076 ns rstn=1 out=15 esperado=15
+PASS - CT0108 Tempo=1086 ns rstn=1 out= 0 esperado= 0
+PASS - CT0109 Tempo=1096 ns rstn=1 out= 1 esperado= 1
+PASS - CT0110 Tempo=1106 ns rstn=1 out= 2 esperado= 2
+PASS - CT0111 Tempo=1116 ns rstn=1 out= 3 esperado= 3
+PASS - CT0112 Tempo=1126 ns rstn=1 out= 4 esperado= 4
+PASS - CT0113 Tempo=1136 ns rstn=1 out= 5 esperado= 5
+PASS - CT0114 Tempo=1146 ns rstn=1 out= 6 esperado= 6
+PASS - CT0115 Tempo=1156 ns rstn=1 out= 7 esperado= 7
+PASS - CT0116 Tempo=1166 ns rstn=1 out= 8 esperado= 8
+PASS - CT0117 Tempo=1176 ns rstn=1 out= 9 esperado= 9
+PASS - CT0118 Tempo=1186 ns rstn=1 out=10 esperado=10
+PASS - CT0119 Tempo=1196 ns rstn=1 out=11 esperado=11
+PASS - CT0120 Tempo=1206 ns rstn=1 out=12 esperado=12
+PASS - CT0121 Tempo=1216 ns rstn=1 out=13 esperado=13
+PASS - CT0122 Tempo=1226 ns rstn=1 out=14 esperado=14
+PASS - CT0123 Tempo=1236 ns rstn=1 out=15 esperado=15
+PASS - CT0124 Tempo=1246 ns rstn=1 out= 0 esperado= 0
+PASS - CT0125 Tempo=1256 ns rstn=0 out= 0 esperado= 0
+PASS - CT0126 Tempo=1266 ns rstn=1 out= 1 esperado= 1
+PASS - CT0127 Tempo=1276 ns rstn=1 out= 2 esperado= 2
+PASS - CT0128 Tempo=1286 ns rstn=1 out= 3 esperado= 3
+PASS - CT0129 Tempo=1296 ns rstn=1 out= 4 esperado= 4
+PASS - CT0130 Tempo=1306 ns rstn=1 out= 5 esperado= 5
+PASS - CT0131 Tempo=1316 ns rstn=1 out= 6 esperado= 6
+PASS - CT0132 Tempo=1326 ns rstn=1 out= 7 esperado= 7
+PASS - CT0133 Tempo=1336 ns rstn=1 out= 8 esperado= 8
+PASS - CT0134 Tempo=1346 ns rstn=1 out= 9 esperado= 9
+PASS - CT0135 Tempo=1356 ns rstn=1 out=10 esperado=10
+PASS - CT0136 Tempo=1366 ns rstn=1 out=11 esperado=11
+PASS - CT0137 Tempo=1376 ns rstn=1 out=12 esperado=12
+PASS - CT0138 Tempo=1386 ns rstn=1 out=13 esperado=13
+PASS - CT0139 Tempo=1396 ns rstn=1 out=14 esperado=14
+PASS - CT0140 Tempo=1406 ns rstn=1 out=15 esperado=15
+PASS - CT0141 Tempo=1416 ns rstn=1 out= 0 esperado= 0
+PASS - CT0142 Tempo=1426 ns rstn=1 out= 1 esperado= 1
+PASS - CT0143 Tempo=1436 ns rstn=1 out= 2 esperado= 2
+PASS - CT0144 Tempo=1446 ns rstn=1 out= 3 esperado= 3
+PASS - CT0145 Tempo=1456 ns rstn=1 out= 4 esperado= 4
+PASS - CT0146 Tempo=1466 ns rstn=1 out= 5 esperado= 5
+PASS - CT0147 Tempo=1476 ns rstn=0 out= 0 esperado= 0
+PASS - CT0148 Tempo=1486 ns rstn=1 out= 1 esperado= 1
+PASS - CT0149 Tempo=1496 ns rstn=1 out= 2 esperado= 2
+PASS - CT0150 Tempo=1506 ns rstn=1 out= 3 esperado= 3
+PASS - CT0151 Tempo=1516 ns rstn=1 out= 4 esperado= 4
+PASS - CT0152 Tempo=1526 ns rstn=1 out= 5 esperado= 5
+PASS - CT0153 Tempo=1536 ns rstn=1 out= 6 esperado= 6
+PASS - CT0154 Tempo=1546 ns rstn=1 out= 7 esperado= 7
+PASS - CT0155 Tempo=1556 ns rstn=1 out= 8 esperado= 8
+PASS - CT0156 Tempo=1566 ns rstn=1 out= 9 esperado= 9
+PASS - CT0157 Tempo=1576 ns rstn=1 out=10 esperado=10
+PASS - CT0158 Tempo=1586 ns rstn=1 out=11 esperado=11
+PASS - CT0159 Tempo=1596 ns rstn=1 out=12 esperado=12
+PASS - CT0160 Tempo=1606 ns rstn=1 out=13 esperado=13
+PASS - CT0161 Tempo=1616 ns rstn=0 out= 0 esperado= 0
+PASS - CT0162 Tempo=1626 ns rstn=1 out= 1 esperado= 1
+PASS - CT0163 Tempo=1636 ns rstn=1 out= 2 esperado= 2
+PASS - CT0164 Tempo=1646 ns rstn=1 out= 3 esperado= 3
+PASS - CT0165 Tempo=1656 ns rstn=1 out= 4 esperado= 4
+PASS - CT0166 Tempo=1666 ns rstn=1 out= 5 esperado= 5
+PASS - CT0167 Tempo=1676 ns rstn=1 out= 6 esperado= 6
+PASS - CT0168 Tempo=1686 ns rstn=0 out= 0 esperado= 0
+PASS - CT0169 Tempo=1696 ns rstn=1 out= 1 esperado= 1
+PASS - CT0170 Tempo=1706 ns rstn=1 out= 2 esperado= 2
+PASS - CT0171 Tempo=1716 ns rstn=1 out= 3 esperado= 3
+PASS - CT0172 Tempo=1726 ns rstn=1 out= 4 esperado= 4
+PASS - CT0173 Tempo=1736 ns rstn=1 out= 5 esperado= 5
+PASS - CT0174 Tempo=1746 ns rstn=1 out= 6 esperado= 6
+PASS - CT0175 Tempo=1756 ns rstn=1 out= 7 esperado= 7
+PASS - CT0176 Tempo=1766 ns rstn=1 out= 8 esperado= 8
+PASS - CT0177 Tempo=1776 ns rstn=1 out= 9 esperado= 9
+PASS - CT0178 Tempo=1786 ns rstn=1 out=10 esperado=10
+PASS - CT0179 Tempo=1796 ns rstn=1 out=11 esperado=11
+PASS - CT0180 Tempo=1806 ns rstn=1 out=12 esperado=12
+PASS - CT0181 Tempo=1816 ns rstn=1 out=13 esperado=13
+PASS - CT0182 Tempo=1826 ns rstn=0 out= 0 esperado= 0
+PASS - CT0183 Tempo=1836 ns rstn=1 out= 1 esperado= 1
+PASS - CT0184 Tempo=1846 ns rstn=0 out= 0 esperado= 0
+PASS - CT0185 Tempo=1856 ns rstn=1 out= 1 esperado= 1
+PASS - CT0186 Tempo=1866 ns rstn=1 out= 2 esperado= 2
+PASS - CT0187 Tempo=1876 ns rstn=1 out= 3 esperado= 3
+PASS - CT0188 Tempo=1886 ns rstn=1 out= 4 esperado= 4
+PASS - CT0189 Tempo=1896 ns rstn=1 out= 5 esperado= 5
+PASS - CT0190 Tempo=1906 ns rstn=1 out= 6 esperado= 6
+PASS - CT0191 Tempo=1916 ns rstn=1 out= 7 esperado= 7
+PASS - CT0192 Tempo=1926 ns rstn=1 out= 8 esperado= 8
+PASS - CT0193 Tempo=1936 ns rstn=1 out= 9 esperado= 9
+PASS - CT0194 Tempo=1946 ns rstn=1 out=10 esperado=10
+PASS - CT0195 Tempo=1956 ns rstn=1 out=11 esperado=11
+PASS - CT0196 Tempo=1966 ns rstn=1 out=12 esperado=12
+PASS - CT0197 Tempo=1976 ns rstn=1 out=13 esperado=13
+PASS - CT0198 Tempo=1986 ns rstn=1 out=14 esperado=14
+PASS - CT0199 Tempo=1996 ns rstn=1 out=15 esperado=15
+PASS - CT0200 Tempo=2006 ns rstn=1 out= 0 esperado= 0
+PASS - CT0201 Tempo=2016 ns rstn=1 out= 1 esperado= 1
+PASS - CT0202 Tempo=2026 ns rstn=1 out= 2 esperado= 2
+PASS - CT0203 Tempo=2036 ns rstn=1 out= 3 esperado= 3
+PASS - CT0204 Tempo=2046 ns rstn=1 out= 4 esperado= 4
+PASS - CT0205 Tempo=2056 ns rstn=0 out= 0 esperado= 0
+PASS - CT0206 Tempo=2066 ns rstn=1 out= 1 esperado= 1
+PASS - CT0207 Tempo=2076 ns rstn=1 out= 2 esperado= 2
+PASS - CT0208 Tempo=2086 ns rstn=0 out= 0 esperado= 0
+PASS - CT0209 Tempo=2096 ns rstn=1 out= 1 esperado= 1
+PASS - CT0210 Tempo=2106 ns rstn=0 out= 0 esperado= 0
+PASS - CT0211 Tempo=2116 ns rstn=1 out= 1 esperado= 1
+PASS - CT0212 Tempo=2126 ns rstn=1 out= 2 esperado= 2
+PASS - CT0213 Tempo=2136 ns rstn=1 out= 3 esperado= 3
+PASS - CT0214 Tempo=2146 ns rstn=1 out= 4 esperado= 4
+PASS - CT0215 Tempo=2156 ns rstn=1 out= 5 esperado= 5
+PASS - CT0216 Tempo=2166 ns rstn=1 out= 6 esperado= 6
+PASS - CT0217 Tempo=2176 ns rstn=1 out= 7 esperado= 7
+PASS - CT0218 Tempo=2186 ns rstn=1 out= 8 esperado= 8
+PASS - CT0219 Tempo=2196 ns rstn=1 out= 9 esperado= 9
+PASS - CT0220 Tempo=2206 ns rstn=1 out=10 esperado=10
+PASS - CT0221 Tempo=2216 ns rstn=1 out=11 esperado=11
+PASS - CT0222 Tempo=2226 ns rstn=1 out=12 esperado=12
+PASS - CT0223 Tempo=2236 ns rstn=1 out=13 esperado=13
+PASS - CT0224 Tempo=2246 ns rstn=1 out=14 esperado=14
+PASS - CT0225 Tempo=2256 ns rstn=1 out=15 esperado=15
+PASS - CT0226 Tempo=2266 ns rstn=1 out= 0 esperado= 0
+PASS - CT0227 Tempo=2276 ns rstn=1 out= 1 esperado= 1
+PASS - CT0228 Tempo=2286 ns rstn=0 out= 0 esperado= 0
+PASS - CT0229 Tempo=2296 ns rstn=1 out= 1 esperado= 1
+PASS - CT0230 Tempo=2306 ns rstn=1 out= 2 esperado= 2
+PASS - CT0231 Tempo=2316 ns rstn=1 out= 3 esperado= 3
+PASS - CT0232 Tempo=2326 ns rstn=1 out= 4 esperado= 4
+PASS - CT0233 Tempo=2336 ns rstn=1 out= 5 esperado= 5
+PASS - CT0234 Tempo=2346 ns rstn=1 out= 6 esperado= 6
+PASS - CT0235 Tempo=2356 ns rstn=1 out= 7 esperado= 7
+PASS - CT0236 Tempo=2366 ns rstn=1 out= 8 esperado= 8
+PASS - CT0237 Tempo=2376 ns rstn=1 out= 9 esperado= 9
+PASS - CT0238 Tempo=2386 ns rstn=1 out=10 esperado=10
+PASS - CT0239 Tempo=2396 ns rstn=1 out=11 esperado=11
+PASS - CT0240 Tempo=2406 ns rstn=1 out=12 esperado=12
+PASS - CT0241 Tempo=2416 ns rstn=1 out=13 esperado=13
+PASS - CT0242 Tempo=2426 ns rstn=1 out=14 esperado=14
+PASS - CT0243 Tempo=2436 ns rstn=1 out=15 esperado=15
+PASS - CT0244 Tempo=2446 ns rstn=1 out= 0 esperado= 0
+PASS - CT0245 Tempo=2456 ns rstn=1 out= 1 esperado= 1
+PASS - CT0246 Tempo=2466 ns rstn=1 out= 2 esperado= 2
+PASS - CT0247 Tempo=2476 ns rstn=1 out= 3 esperado= 3
+PASS - CT0248 Tempo=2486 ns rstn=1 out= 4 esperado= 4
+PASS - CT0249 Tempo=2496 ns rstn=1 out= 5 esperado= 5
+PASS - CT0250 Tempo=2506 ns rstn=1 out= 6 esperado= 6
+PASS - CT0251 Tempo=2516 ns rstn=0 out= 0 esperado= 0
+PASS - CT0252 Tempo=2526 ns rstn=1 out= 1 esperado= 1
+PASS - CT0253 Tempo=2536 ns rstn=1 out= 2 esperado= 2
+PASS - CT0254 Tempo=2546 ns rstn=1 out= 3 esperado= 3
+PASS - CT0255 Tempo=2556 ns rstn=1 out= 4 esperado= 4
+PASS - CT0256 Tempo=2566 ns rstn=1 out= 5 esperado= 5
+PASS - CT0257 Tempo=2576 ns rstn=1 out= 6 esperado= 6
+PASS - CT0258 Tempo=2586 ns rstn=1 out= 7 esperado= 7
+PASS - CT0259 Tempo=2596 ns rstn=1 out= 8 esperado= 8
+PASS - CT0260 Tempo=2606 ns rstn=1 out= 9 esperado= 9
+PASS - CT0261 Tempo=2616 ns rstn=1 out=10 esperado=10
+PASS - CT0262 Tempo=2626 ns rstn=1 out=11 esperado=11
+PASS - CT0263 Tempo=2636 ns rstn=1 out=12 esperado=12
+PASS - CT0264 Tempo=2646 ns rstn=1 out=13 esperado=13
+PASS - CT0265 Tempo=2656 ns rstn=1 out=14 esperado=14
+PASS - CT0266 Tempo=2666 ns rstn=1 out=15 esperado=15
+PASS - CT0267 Tempo=2676 ns rstn=1 out= 0 esperado= 0
+PASS - CT0268 Tempo=2686 ns rstn=1 out= 1 esperado= 1
+PASS - CT0269 Tempo=2696 ns rstn=1 out= 2 esperado= 2
+PASS - CT0270 Tempo=2706 ns rstn=1 out= 3 esperado= 3
+PASS - CT0271 Tempo=2716 ns rstn=1 out= 4 esperado= 4
+PASS - CT0272 Tempo=2726 ns rstn=0 out= 0 esperado= 0
+PASS - CT0273 Tempo=2736 ns rstn=1 out= 1 esperado= 1
+PASS - CT0274 Tempo=2746 ns rstn=1 out= 2 esperado= 2
+PASS - CT0275 Tempo=2756 ns rstn=1 out= 3 esperado= 3
+PASS - CT0276 Tempo=2766 ns rstn=1 out= 4 esperado= 4
+PASS - CT0277 Tempo=2776 ns rstn=1 out= 5 esperado= 5
+PASS - CT0278 Tempo=2786 ns rstn=1 out= 6 esperado= 6
+PASS - CT0279 Tempo=2796 ns rstn=1 out= 7 esperado= 7
+PASS - CT0280 Tempo=2806 ns rstn=1 out= 8 esperado= 8
+PASS - CT0281 Tempo=2816 ns rstn=1 out= 9 esperado= 9
+PASS - CT0282 Tempo=2826 ns rstn=1 out=10 esperado=10
+PASS - CT0283 Tempo=2836 ns rstn=1 out=11 esperado=11
+PASS - CT0284 Tempo=2846 ns rstn=1 out=12 esperado=12
+PASS - CT0285 Tempo=2856 ns rstn=1 out=13 esperado=13
+PASS - CT0286 Tempo=2866 ns rstn=1 out=14 esperado=14
+PASS - CT0287 Tempo=2876 ns rstn=0 out= 0 esperado= 0
+PASS - CT0288 Tempo=2886 ns rstn=1 out= 1 esperado= 1
+PASS - CT0289 Tempo=2896 ns rstn=1 out= 2 esperado= 2
+PASS - CT0290 Tempo=2906 ns rstn=1 out= 3 esperado= 3
+PASS - CT0291 Tempo=2916 ns rstn=1 out= 4 esperado= 4
+PASS - CT0292 Tempo=2926 ns rstn=1 out= 5 esperado= 5
+PASS - CT0293 Tempo=2936 ns rstn=1 out= 6 esperado= 6
+PASS - CT0294 Tempo=2946 ns rstn=1 out= 7 esperado= 7
+PASS - CT0295 Tempo=2956 ns rstn=1 out= 8 esperado= 8
+PASS - CT0296 Tempo=2966 ns rstn=1 out= 9 esperado= 9
+PASS - CT0297 Tempo=2976 ns rstn=1 out=10 esperado=10
+PASS - CT0298 Tempo=2986 ns rstn=1 out=11 esperado=11
+PASS - CT0299 Tempo=2996 ns rstn=1 out=12 esperado=12
+PASS - CT0300 Tempo=3006 ns rstn=1 out=13 esperado=13
+PASS - CT0301 Tempo=3016 ns rstn=1 out=14 esperado=14
+PASS - CT0302 Tempo=3026 ns rstn=1 out=15 esperado=15
+PASS - CT0303 Tempo=3036 ns rstn=1 out= 0 esperado= 0
+PASS - CT0304 Tempo=3046 ns rstn=1 out= 1 esperado= 1
+PASS - CT0305 Tempo=3056 ns rstn=1 out= 2 esperado= 2
+PASS - CT0306 Tempo=3066 ns rstn=1 out= 3 esperado= 3
+PASS - CT0307 Tempo=3076 ns rstn=1 out= 4 esperado= 4
+PASS - CT0308 Tempo=3086 ns rstn=1 out= 5 esperado= 5
+PASS - CT0309 Tempo=3096 ns rstn=1 out= 6 esperado= 6
+PASS - CT0310 Tempo=3106 ns rstn=0 out= 0 esperado= 0
+PASS - CT0311 Tempo=3116 ns rstn=1 out= 1 esperado= 1
+PASS - CT0312 Tempo=3126 ns rstn=1 out= 2 esperado= 2
+PASS - CT0313 Tempo=3136 ns rstn=1 out= 3 esperado= 3
+PASS - CT0314 Tempo=3146 ns rstn=1 out= 4 esperado= 4
+PASS - CT0315 Tempo=3156 ns rstn=0 out= 0 esperado= 0
+PASS - CT0316 Tempo=3166 ns rstn=1 out= 1 esperado= 1
+PASS - CT0317 Tempo=3176 ns rstn=1 out= 2 esperado= 2
+PASS - CT0318 Tempo=3186 ns rstn=1 out= 3 esperado= 3
+PASS - CT0319 Tempo=3196 ns rstn=1 out= 4 esperado= 4
+PASS - CT0320 Tempo=3206 ns rstn=1 out= 5 esperado= 5
+PASS - CT0321 Tempo=3216 ns rstn=1 out= 6 esperado= 6
+PASS - CT0322 Tempo=3226 ns rstn=0 out= 0 esperado= 0
+PASS - CT0323 Tempo=3236 ns rstn=1 out= 1 esperado= 1
+PASS - CT0324 Tempo=3246 ns rstn=1 out= 2 esperado= 2
+PASS - CT0325 Tempo=3256 ns rstn=1 out= 3 esperado= 3
+PASS - CT0326 Tempo=3266 ns rstn=0 out= 0 esperado= 0
+PASS - CT0327 Tempo=3276 ns rstn=1 out= 1 esperado= 1
+PASS - CT0328 Tempo=3286 ns rstn=1 out= 2 esperado= 2
+PASS - CT0329 Tempo=3296 ns rstn=1 out= 3 esperado= 3
+PASS - CT0330 Tempo=3306 ns rstn=1 out= 4 esperado= 4
+PASS - CT0331 Tempo=3316 ns rstn=1 out= 5 esperado= 5
+PASS - CT0332 Tempo=3326 ns rstn=1 out= 6 esperado= 6
+PASS - CT0333 Tempo=3336 ns rstn=1 out= 7 esperado= 7
+PASS - CT0334 Tempo=3346 ns rstn=1 out= 8 esperado= 8
+PASS - CT0335 Tempo=3356 ns rstn=1 out= 9 esperado= 9
+PASS - CT0336 Tempo=3366 ns rstn=1 out=10 esperado=10
+PASS - CT0337 Tempo=3376 ns rstn=1 out=11 esperado=11
+PASS - CT0338 Tempo=3386 ns rstn=0 out= 0 esperado= 0
+PASS - CT0339 Tempo=3396 ns rstn=1 out= 1 esperado= 1
+PASS - CT0340 Tempo=3406 ns rstn=1 out= 2 esperado= 2
+PASS - CT0341 Tempo=3416 ns rstn=1 out= 3 esperado= 3
+PASS - CT0342 Tempo=3426 ns rstn=1 out= 4 esperado= 4
+PASS - CT0343 Tempo=3436 ns rstn=1 out= 5 esperado= 5
+PASS - CT0344 Tempo=3446 ns rstn=1 out= 6 esperado= 6
+PASS - CT0345 Tempo=3456 ns rstn=1 out= 7 esperado= 7
+PASS - CT0346 Tempo=3466 ns rstn=1 out= 8 esperado= 8
+PASS - CT0347 Tempo=3476 ns rstn=0 out= 0 esperado= 0
+PASS - CT0348 Tempo=3486 ns rstn=1 out= 1 esperado= 1
+PASS - CT0349 Tempo=3496 ns rstn=1 out= 2 esperado= 2
+PASS - CT0350 Tempo=3506 ns rstn=1 out= 3 esperado= 3
+PASS - CT0351 Tempo=3516 ns rstn=1 out= 4 esperado= 4
+PASS - CT0352 Tempo=3526 ns rstn=1 out= 5 esperado= 5
+PASS - CT0353 Tempo=3536 ns rstn=1 out= 6 esperado= 6
+PASS - CT0354 Tempo=3546 ns rstn=1 out= 7 esperado= 7
+PASS - CT0355 Tempo=3556 ns rstn=1 out= 8 esperado= 8
+PASS - CT0356 Tempo=3566 ns rstn=1 out= 9 esperado= 9
+PASS - CT0357 Tempo=3576 ns rstn=0 out= 0 esperado= 0
+PASS - CT0358 Tempo=3586 ns rstn=1 out= 1 esperado= 1
+PASS - CT0359 Tempo=3596 ns rstn=1 out= 2 esperado= 2
+PASS - CT0360 Tempo=3606 ns rstn=1 out= 3 esperado= 3
+PASS - CT0361 Tempo=3616 ns rstn=1 out= 4 esperado= 4
+PASS - CT0362 Tempo=3626 ns rstn=1 out= 5 esperado= 5
+PASS - CT0363 Tempo=3636 ns rstn=1 out= 6 esperado= 6
+PASS - CT0364 Tempo=3646 ns rstn=1 out= 7 esperado= 7
+PASS - CT0365 Tempo=3656 ns rstn=0 out= 0 esperado= 0
+PASS - CT0366 Tempo=3666 ns rstn=1 out= 1 esperado= 1
+PASS - CT0367 Tempo=3676 ns rstn=1 out= 2 esperado= 2
+PASS - CT0368 Tempo=3686 ns rstn=1 out= 3 esperado= 3
+PASS - CT0369 Tempo=3696 ns rstn=1 out= 4 esperado= 4
+PASS - CT0370 Tempo=3706 ns rstn=1 out= 5 esperado= 5
+PASS - CT0371 Tempo=3716 ns rstn=1 out= 6 esperado= 6
+PASS - CT0372 Tempo=3726 ns rstn=1 out= 7 esperado= 7
+PASS - CT0373 Tempo=3736 ns rstn=1 out= 8 esperado= 8
+PASS - CT0374 Tempo=3746 ns rstn=1 out= 9 esperado= 9
+PASS - CT0375 Tempo=3756 ns rstn=0 out= 0 esperado= 0
+PASS - CT0376 Tempo=3766 ns rstn=0 out= 0 esperado= 0
+PASS - CT0377 Tempo=3776 ns rstn=1 out= 1 esperado= 1
+PASS - CT0378 Tempo=3786 ns rstn=1 out= 2 esperado= 2
+PASS - CT0379 Tempo=3796 ns rstn=1 out= 3 esperado= 3
+PASS - CT0380 Tempo=3806 ns rstn=1 out= 4 esperado= 4
+PASS - CT0381 Tempo=3816 ns rstn=1 out= 5 esperado= 5
+PASS - CT0382 Tempo=3826 ns rstn=1 out= 6 esperado= 6
+PASS - CT0383 Tempo=3836 ns rstn=1 out= 7 esperado= 7
+PASS - CT0384 Tempo=3846 ns rstn=1 out= 8 esperado= 8
+PASS - CT0385 Tempo=3856 ns rstn=1 out= 9 esperado= 9
+PASS - CT0386 Tempo=3866 ns rstn=1 out=10 esperado=10
+PASS - CT0387 Tempo=3876 ns rstn=1 out=11 esperado=11
+PASS - CT0388 Tempo=3886 ns rstn=1 out=12 esperado=12
+PASS - CT0389 Tempo=3896 ns rstn=1 out=13 esperado=13
+PASS - CT0390 Tempo=3906 ns rstn=1 out=14 esperado=14
+PASS - CT0391 Tempo=3916 ns rstn=1 out=15 esperado=15
+PASS - CT0392 Tempo=3926 ns rstn=1 out= 0 esperado= 0
+PASS - CT0393 Tempo=3936 ns rstn=1 out= 1 esperado= 1
+PASS - CT0394 Tempo=3946 ns rstn=1 out= 2 esperado= 2
+PASS - CT0395 Tempo=3956 ns rstn=1 out= 3 esperado= 3
+PASS - CT0396 Tempo=3966 ns rstn=1 out= 4 esperado= 4
+PASS - CT0397 Tempo=3976 ns rstn=1 out= 5 esperado= 5
+PASS - CT0398 Tempo=3986 ns rstn=1 out= 6 esperado= 6
+PASS - CT0399 Tempo=3996 ns rstn=1 out= 7 esperado= 7
+PASS - CT0400 Tempo=4006 ns rstn=1 out= 8 esperado= 8
+PASS - CT0401 Tempo=4016 ns rstn=0 out= 0 esperado= 0
+PASS - CT0402 Tempo=4026 ns rstn=1 out= 1 esperado= 1
+PASS - CT0403 Tempo=4036 ns rstn=0 out= 0 esperado= 0
+PASS - CT0404 Tempo=4046 ns rstn=1 out= 1 esperado= 1
+PASS - CT0405 Tempo=4056 ns rstn=1 out= 2 esperado= 2
+PASS - CT0406 Tempo=4066 ns rstn=1 out= 3 esperado= 3
+PASS - CT0407 Tempo=4076 ns rstn=1 out= 4 esperado= 4
+PASS - CT0408 Tempo=4086 ns rstn=1 out= 5 esperado= 5
+PASS - CT0409 Tempo=4096 ns rstn=1 out= 6 esperado= 6
+PASS - CT0410 Tempo=4106 ns rstn=1 out= 7 esperado= 7
+PASS - CT0411 Tempo=4116 ns rstn=0 out= 0 esperado= 0
+PASS - CT0412 Tempo=4126 ns rstn=1 out= 1 esperado= 1
+PASS - CT0413 Tempo=4136 ns rstn=0 out= 0 esperado= 0
+PASS - CT0414 Tempo=4146 ns rstn=1 out= 1 esperado= 1
+PASS - CT0415 Tempo=4156 ns rstn=1 out= 2 esperado= 2
+PASS - CT0416 Tempo=4166 ns rstn=1 out= 3 esperado= 3
+PASS - CT0417 Tempo=4176 ns rstn=1 out= 4 esperado= 4
+PASS - CT0418 Tempo=4186 ns rstn=1 out= 5 esperado= 5
+PASS - CT0419 Tempo=4196 ns rstn=1 out= 6 esperado= 6
+PASS - CT0420 Tempo=4206 ns rstn=1 out= 7 esperado= 7
+PASS - CT0421 Tempo=4216 ns rstn=1 out= 8 esperado= 8
+PASS - CT0422 Tempo=4226 ns rstn=1 out= 9 esperado= 9
+PASS - CT0423 Tempo=4236 ns rstn=1 out=10 esperado=10
+PASS - CT0424 Tempo=4246 ns rstn=1 out=11 esperado=11
+PASS - CT0425 Tempo=4256 ns rstn=1 out=12 esperado=12
+PASS - CT0426 Tempo=4266 ns rstn=0 out= 0 esperado= 0
+PASS - CT0427 Tempo=4276 ns rstn=1 out= 1 esperado= 1
+PASS - CT0428 Tempo=4286 ns rstn=1 out= 2 esperado= 2
+PASS - CT0429 Tempo=4296 ns rstn=0 out= 0 esperado= 0
+PASS - CT0430 Tempo=4306 ns rstn=0 out= 0 esperado= 0
+PASS - CT0431 Tempo=4316 ns rstn=0 out= 0 esperado= 0
+PASS - CT0432 Tempo=4326 ns rstn=1 out= 1 esperado= 1
+PASS - CT0433 Tempo=4336 ns rstn=1 out= 2 esperado= 2
+PASS - CT0434 Tempo=4346 ns rstn=1 out= 3 esperado= 3
+PASS - CT0435 Tempo=4356 ns rstn=1 out= 4 esperado= 4
+PASS - CT0436 Tempo=4366 ns rstn=0 out= 0 esperado= 0
+PASS - CT0437 Tempo=4376 ns rstn=1 out= 1 esperado= 1
+PASS - CT0438 Tempo=4386 ns rstn=1 out= 2 esperado= 2
+PASS - CT0439 Tempo=4396 ns rstn=0 out= 0 esperado= 0
+PASS - CT0440 Tempo=4406 ns rstn=1 out= 1 esperado= 1
+PASS - CT0441 Tempo=4416 ns rstn=1 out= 2 esperado= 2
+PASS - CT0442 Tempo=4426 ns rstn=1 out= 3 esperado= 3
+PASS - CT0443 Tempo=4436 ns rstn=1 out= 4 esperado= 4
+PASS - CT0444 Tempo=4446 ns rstn=0 out= 0 esperado= 0
+PASS - CT0445 Tempo=4456 ns rstn=1 out= 1 esperado= 1
+PASS - CT0446 Tempo=4466 ns rstn=1 out= 2 esperado= 2
+PASS - CT0447 Tempo=4476 ns rstn=1 out= 3 esperado= 3
+PASS - CT0448 Tempo=4486 ns rstn=1 out= 4 esperado= 4
+PASS - CT0449 Tempo=4496 ns rstn=1 out= 5 esperado= 5
+PASS - CT0450 Tempo=4506 ns rstn=1 out= 6 esperado= 6
+PASS - CT0451 Tempo=4516 ns rstn=1 out= 7 esperado= 7
+PASS - CT0452 Tempo=4526 ns rstn=1 out= 8 esperado= 8
+PASS - CT0453 Tempo=4536 ns rstn=0 out= 0 esperado= 0
+PASS - CT0454 Tempo=4546 ns rstn=0 out= 0 esperado= 0
+PASS - CT0455 Tempo=4556 ns rstn=1 out= 1 esperado= 1
+PASS - CT0456 Tempo=4566 ns rstn=0 out= 0 esperado= 0
+PASS - CT0457 Tempo=4576 ns rstn=1 out= 1 esperado= 1
+PASS - CT0458 Tempo=4586 ns rstn=1 out= 2 esperado= 2
+PASS - CT0459 Tempo=4596 ns rstn=1 out= 3 esperado= 3
+PASS - CT0460 Tempo=4606 ns rstn=1 out= 4 esperado= 4
+PASS - CT0461 Tempo=4616 ns rstn=1 out= 5 esperado= 5
+PASS - CT0462 Tempo=4626 ns rstn=1 out= 6 esperado= 6
+PASS - CT0463 Tempo=4636 ns rstn=1 out= 7 esperado= 7
+PASS - CT0464 Tempo=4646 ns rstn=0 out= 0 esperado= 0
+PASS - CT0465 Tempo=4656 ns rstn=1 out= 1 esperado= 1
+PASS - CT0466 Tempo=4666 ns rstn=1 out= 2 esperado= 2
+PASS - CT0467 Tempo=4676 ns rstn=1 out= 3 esperado= 3
+PASS - CT0468 Tempo=4686 ns rstn=1 out= 4 esperado= 4
+PASS - CT0469 Tempo=4696 ns rstn=1 out= 5 esperado= 5
+PASS - CT0470 Tempo=4706 ns rstn=1 out= 6 esperado= 6
+PASS - CT0471 Tempo=4716 ns rstn=1 out= 7 esperado= 7
+PASS - CT0472 Tempo=4726 ns rstn=1 out= 8 esperado= 8
+PASS - CT0473 Tempo=4736 ns rstn=1 out= 9 esperado= 9
+PASS - CT0474 Tempo=4746 ns rstn=1 out=10 esperado=10
+PASS - CT0475 Tempo=4756 ns rstn=1 out=11 esperado=11
+PASS - CT0476 Tempo=4766 ns rstn=1 out=12 esperado=12
+PASS - CT0477 Tempo=4776 ns rstn=1 out=13 esperado=13
+PASS - CT0478 Tempo=4786 ns rstn=1 out=14 esperado=14
+PASS - CT0479 Tempo=4796 ns rstn=1 out=15 esperado=15
+PASS - CT0480 Tempo=4806 ns rstn=1 out= 0 esperado= 0
+PASS - CT0481 Tempo=4816 ns rstn=1 out= 1 esperado= 1
+PASS - CT0482 Tempo=4826 ns rstn=1 out= 2 esperado= 2
+PASS - CT0483 Tempo=4836 ns rstn=1 out= 3 esperado= 3
+PASS - CT0484 Tempo=4846 ns rstn=1 out= 4 esperado= 4
+PASS - CT0485 Tempo=4856 ns rstn=1 out= 5 esperado= 5
+PASS - CT0486 Tempo=4866 ns rstn=1 out= 6 esperado= 6
+PASS - CT0487 Tempo=4876 ns rstn=1 out= 7 esperado= 7
+PASS - CT0488 Tempo=4886 ns rstn=1 out= 8 esperado= 8
+PASS - CT0489 Tempo=4896 ns rstn=1 out= 9 esperado= 9
+PASS - CT0490 Tempo=4906 ns rstn=1 out=10 esperado=10
+PASS - CT0491 Tempo=4916 ns rstn=1 out=11 esperado=11
+PASS - CT0492 Tempo=4926 ns rstn=0 out= 0 esperado= 0
+PASS - CT0493 Tempo=4936 ns rstn=1 out= 1 esperado= 1
+PASS - CT0494 Tempo=4946 ns rstn=1 out= 2 esperado= 2
+PASS - CT0495 Tempo=4956 ns rstn=0 out= 0 esperado= 0
+PASS - CT0496 Tempo=4966 ns rstn=1 out= 1 esperado= 1
+PASS - CT0497 Tempo=4976 ns rstn=1 out= 2 esperado= 2
+PASS - CT0498 Tempo=4986 ns rstn=1 out= 3 esperado= 3
+PASS - CT0499 Tempo=4996 ns rstn=1 out= 4 esperado= 4
+PASS - CT0500 Tempo=5006 ns rstn=1 out= 5 esperado= 5
+PASS - CT0501 Tempo=5016 ns rstn=1 out= 6 esperado= 6
+PASS - CT0502 Tempo=5026 ns rstn=1 out= 7 esperado= 7
+PASS - CT0503 Tempo=5036 ns rstn=1 out= 8 esperado= 8
+PASS - CT0504 Tempo=5046 ns rstn=0 out= 0 esperado= 0
+PASS - CT0505 Tempo=5056 ns rstn=1 out= 1 esperado= 1
+PASS - CT0506 Tempo=5066 ns rstn=0 out= 0 esperado= 0
+PASS - CT0507 Tempo=5076 ns rstn=1 out= 1 esperado= 1
+PASS - CT0508 Tempo=5086 ns rstn=1 out= 2 esperado= 2
+PASS - CT0509 Tempo=5096 ns rstn=1 out= 3 esperado= 3
+PASS - CT0510 Tempo=5106 ns rstn=1 out= 4 esperado= 4
+PASS - CT0511 Tempo=5116 ns rstn=1 out= 5 esperado= 5
+PASS - CT0512 Tempo=5126 ns rstn=1 out= 6 esperado= 6
+PASS - CT0513 Tempo=5136 ns rstn=1 out= 7 esperado= 7
+PASS - CT0514 Tempo=5146 ns rstn=1 out= 8 esperado= 8
+PASS - CT0515 Tempo=5156 ns rstn=1 out= 9 esperado= 9
+PASS - CT0516 Tempo=5166 ns rstn=1 out=10 esperado=10
+PASS - CT0517 Tempo=5176 ns rstn=1 out=11 esperado=11
+PASS - CT0518 Tempo=5186 ns rstn=0 out= 0 esperado= 0
+PASS - CT0519 Tempo=5196 ns rstn=0 out= 0 esperado= 0
+PASS - CT0520 Tempo=5206 ns rstn=1 out= 1 esperado= 1
+PASS - CT0521 Tempo=5216 ns rstn=1 out= 2 esperado= 2
+PASS - CT0522 Tempo=5226 ns rstn=0 out= 0 esperado= 0
+PASS - CT0523 Tempo=5236 ns rstn=1 out= 1 esperado= 1
+PASS - CT0524 Tempo=5246 ns rstn=1 out= 2 esperado= 2
+PASS - CT0525 Tempo=5256 ns rstn=1 out= 3 esperado= 3
+PASS - CT0526 Tempo=5266 ns rstn=1 out= 4 esperado= 4
+PASS - CT0527 Tempo=5276 ns rstn=1 out= 5 esperado= 5
+PASS - CT0528 Tempo=5286 ns rstn=1 out= 6 esperado= 6
+PASS - CT0529 Tempo=5296 ns rstn=1 out= 7 esperado= 7
+PASS - CT0530 Tempo=5306 ns rstn=1 out= 8 esperado= 8
+PASS - CT0531 Tempo=5316 ns rstn=1 out= 9 esperado= 9
+PASS - CT0532 Tempo=5326 ns rstn=1 out=10 esperado=10
+PASS - CT0533 Tempo=5336 ns rstn=1 out=11 esperado=11
+PASS - CT0534 Tempo=5346 ns rstn=1 out=12 esperado=12
+PASS - CT0535 Tempo=5356 ns rstn=1 out=13 esperado=13
+PASS - CT0536 Tempo=5366 ns rstn=1 out=14 esperado=14
+PASS - CT0537 Tempo=5376 ns rstn=1 out=15 esperado=15
+PASS - CT0538 Tempo=5386 ns rstn=1 out= 0 esperado= 0
+PASS - CT0539 Tempo=5396 ns rstn=0 out= 0 esperado= 0
+PASS - CT0540 Tempo=5406 ns rstn=1 out= 1 esperado= 1
+PASS - CT0541 Tempo=5416 ns rstn=1 out= 2 esperado= 2
+PASS - CT0542 Tempo=5426 ns rstn=1 out= 3 esperado= 3
+PASS - CT0543 Tempo=5436 ns rstn=1 out= 4 esperado= 4
+PASS - CT0544 Tempo=5446 ns rstn=1 out= 5 esperado= 5
+PASS - CT0545 Tempo=5456 ns rstn=1 out= 6 esperado= 6
+PASS - CT0546 Tempo=5466 ns rstn=1 out= 7 esperado= 7
+PASS - CT0547 Tempo=5476 ns rstn=1 out= 8 esperado= 8
+PASS - CT0548 Tempo=5486 ns rstn=1 out= 9 esperado= 9
+PASS - CT0549 Tempo=5496 ns rstn=1 out=10 esperado=10
+PASS - CT0550 Tempo=5506 ns rstn=0 out= 0 esperado= 0
+PASS - CT0551 Tempo=5516 ns rstn=1 out= 1 esperado= 1
+PASS - CT0552 Tempo=5526 ns rstn=1 out= 2 esperado= 2
+PASS - CT0553 Tempo=5536 ns rstn=1 out= 3 esperado= 3
+PASS - CT0554 Tempo=5546 ns rstn=0 out= 0 esperado= 0
+PASS - CT0555 Tempo=5556 ns rstn=1 out= 1 esperado= 1
+PASS - CT0556 Tempo=5566 ns rstn=1 out= 2 esperado= 2
+PASS - CT0557 Tempo=5576 ns rstn=1 out= 3 esperado= 3
+PASS - CT0558 Tempo=5586 ns rstn=0 out= 0 esperado= 0
+PASS - CT0559 Tempo=5596 ns rstn=1 out= 1 esperado= 1
+PASS - CT0560 Tempo=5606 ns rstn=1 out= 2 esperado= 2
+PASS - CT0561 Tempo=5616 ns rstn=1 out= 3 esperado= 3
+PASS - CT0562 Tempo=5626 ns rstn=1 out= 4 esperado= 4
+PASS - CT0563 Tempo=5636 ns rstn=1 out= 5 esperado= 5
+PASS - CT0564 Tempo=5646 ns rstn=1 out= 6 esperado= 6
+PASS - CT0565 Tempo=5656 ns rstn=1 out= 7 esperado= 7
+PASS - CT0566 Tempo=5666 ns rstn=1 out= 8 esperado= 8
+PASS - CT0567 Tempo=5676 ns rstn=1 out= 9 esperado= 9
+PASS - CT0568 Tempo=5686 ns rstn=1 out=10 esperado=10
+PASS - CT0569 Tempo=5696 ns rstn=1 out=11 esperado=11
+PASS - CT0570 Tempo=5706 ns rstn=0 out= 0 esperado= 0
+PASS - CT0571 Tempo=5716 ns rstn=1 out= 1 esperado= 1
+PASS - CT0572 Tempo=5726 ns rstn=1 out= 2 esperado= 2
+PASS - CT0573 Tempo=5736 ns rstn=1 out= 3 esperado= 3
+PASS - CT0574 Tempo=5746 ns rstn=0 out= 0 esperado= 0
+PASS - CT0575 Tempo=5756 ns rstn=1 out= 1 esperado= 1
+PASS - CT0576 Tempo=5766 ns rstn=1 out= 2 esperado= 2
+PASS - CT0577 Tempo=5776 ns rstn=1 out= 3 esperado= 3
+PASS - CT0578 Tempo=5786 ns rstn=1 out= 4 esperado= 4
+PASS - CT0579 Tempo=5796 ns rstn=0 out= 0 esperado= 0
+PASS - CT0580 Tempo=5806 ns rstn=1 out= 1 esperado= 1
+PASS - CT0581 Tempo=5816 ns rstn=1 out= 2 esperado= 2
+PASS - CT0582 Tempo=5826 ns rstn=1 out= 3 esperado= 3
+PASS - CT0583 Tempo=5836 ns rstn=1 out= 4 esperado= 4
+PASS - CT0584 Tempo=5846 ns rstn=1 out= 5 esperado= 5
+PASS - CT0585 Tempo=5856 ns rstn=1 out= 6 esperado= 6
+PASS - CT0586 Tempo=5866 ns rstn=1 out= 7 esperado= 7
+PASS - CT0587 Tempo=5876 ns rstn=1 out= 8 esperado= 8
+PASS - CT0588 Tempo=5886 ns rstn=1 out= 9 esperado= 9
+PASS - CT0589 Tempo=5896 ns rstn=1 out=10 esperado=10
+PASS - CT0590 Tempo=5906 ns rstn=1 out=11 esperado=11
+PASS - CT0591 Tempo=5916 ns rstn=1 out=12 esperado=12
+PASS - CT0592 Tempo=5926 ns rstn=1 out=13 esperado=13
+PASS - CT0593 Tempo=5936 ns rstn=1 out=14 esperado=14
+PASS - CT0594 Tempo=5946 ns rstn=1 out=15 esperado=15
+PASS - CT0595 Tempo=5956 ns rstn=1 out= 0 esperado= 0
+PASS - CT0596 Tempo=5966 ns rstn=1 out= 1 esperado= 1
+PASS - CT0597 Tempo=5976 ns rstn=1 out= 2 esperado= 2
+PASS - CT0598 Tempo=5986 ns rstn=0 out= 0 esperado= 0
+PASS - CT0599 Tempo=5996 ns rstn=1 out= 1 esperado= 1
+PASS - CT0600 Tempo=6006 ns rstn=1 out= 2 esperado= 2
+PASS - CT0601 Tempo=6016 ns rstn=1 out= 3 esperado= 3
+PASS - CT0602 Tempo=6026 ns rstn=1 out= 4 esperado= 4
+PASS - CT0603 Tempo=6036 ns rstn=1 out= 5 esperado= 5
+PASS - CT0604 Tempo=6046 ns rstn=1 out= 6 esperado= 6
+PASS - CT0605 Tempo=6056 ns rstn=1 out= 7 esperado= 7
+PASS - CT0606 Tempo=6066 ns rstn=1 out= 8 esperado= 8
+PASS - CT0607 Tempo=6076 ns rstn=1 out= 9 esperado= 9
+PASS - CT0608 Tempo=6086 ns rstn=1 out=10 esperado=10
+PASS - CT0609 Tempo=6096 ns rstn=1 out=11 esperado=11
+PASS - CT0610 Tempo=6106 ns rstn=1 out=12 esperado=12
+PASS - CT0611 Tempo=6116 ns rstn=1 out=13 esperado=13
+PASS - CT0612 Tempo=6126 ns rstn=1 out=14 esperado=14
+PASS - CT0613 Tempo=6136 ns rstn=1 out=15 esperado=15
+PASS - CT0614 Tempo=6146 ns rstn=1 out= 0 esperado= 0
+PASS - CT0615 Tempo=6156 ns rstn=1 out= 1 esperado= 1
+PASS - CT0616 Tempo=6166 ns rstn=0 out= 0 esperado= 0
+PASS - CT0617 Tempo=6176 ns rstn=0 out= 0 esperado= 0
+PASS - CT0618 Tempo=6186 ns rstn=1 out= 1 esperado= 1
+PASS - CT0619 Tempo=6196 ns rstn=1 out= 2 esperado= 2
+PASS - CT0620 Tempo=6206 ns rstn=1 out= 3 esperado= 3
+PASS - CT0621 Tempo=6216 ns rstn=1 out= 4 esperado= 4
+PASS - CT0622 Tempo=6226 ns rstn=1 out= 5 esperado= 5
+PASS - CT0623 Tempo=6236 ns rstn=1 out= 6 esperado= 6
+PASS - CT0624 Tempo=6246 ns rstn=1 out= 7 esperado= 7
+PASS - CT0625 Tempo=6256 ns rstn=1 out= 8 esperado= 8
+PASS - CT0626 Tempo=6266 ns rstn=1 out= 9 esperado= 9
+PASS - CT0627 Tempo=6276 ns rstn=1 out=10 esperado=10
+PASS - CT0628 Tempo=6286 ns rstn=1 out=11 esperado=11
+PASS - CT0629 Tempo=6296 ns rstn=1 out=12 esperado=12
+PASS - CT0630 Tempo=6306 ns rstn=1 out=13 esperado=13
+PASS - CT0631 Tempo=6316 ns rstn=1 out=14 esperado=14
+PASS - CT0632 Tempo=6326 ns rstn=1 out=15 esperado=15
+PASS - CT0633 Tempo=6336 ns rstn=1 out= 0 esperado= 0
+PASS - CT0634 Tempo=6346 ns rstn=1 out= 1 esperado= 1
+PASS - CT0635 Tempo=6356 ns rstn=1 out= 2 esperado= 2
+PASS - CT0636 Tempo=6366 ns rstn=1 out= 3 esperado= 3
+PASS - CT0637 Tempo=6376 ns rstn=1 out= 4 esperado= 4
+PASS - CT0638 Tempo=6386 ns rstn=1 out= 5 esperado= 5
+PASS - CT0639 Tempo=6396 ns rstn=1 out= 6 esperado= 6
+PASS - CT0640 Tempo=6406 ns rstn=1 out= 7 esperado= 7
+PASS - CT0641 Tempo=6416 ns rstn=1 out= 8 esperado= 8
+PASS - CT0642 Tempo=6426 ns rstn=1 out= 9 esperado= 9
+PASS - CT0643 Tempo=6436 ns rstn=1 out=10 esperado=10
+PASS - CT0644 Tempo=6446 ns rstn=0 out= 0 esperado= 0
+PASS - CT0645 Tempo=6456 ns rstn=1 out= 1 esperado= 1
+PASS - CT0646 Tempo=6466 ns rstn=0 out= 0 esperado= 0
+PASS - CT0647 Tempo=6476 ns rstn=1 out= 1 esperado= 1
+PASS - CT0648 Tempo=6486 ns rstn=1 out= 2 esperado= 2
+PASS - CT0649 Tempo=6496 ns rstn=1 out= 3 esperado= 3
+PASS - CT0650 Tempo=6506 ns rstn=1 out= 4 esperado= 4
+PASS - CT0651 Tempo=6516 ns rstn=1 out= 5 esperado= 5
+PASS - CT0652 Tempo=6526 ns rstn=1 out= 6 esperado= 6
+PASS - CT0653 Tempo=6536 ns rstn=1 out= 7 esperado= 7
+PASS - CT0654 Tempo=6546 ns rstn=1 out= 8 esperado= 8
+PASS - CT0655 Tempo=6556 ns rstn=1 out= 9 esperado= 9
+PASS - CT0656 Tempo=6566 ns rstn=0 out= 0 esperado= 0
+PASS - CT0657 Tempo=6576 ns rstn=1 out= 1 esperado= 1
+PASS - CT0658 Tempo=6586 ns rstn=1 out= 2 esperado= 2
+PASS - CT0659 Tempo=6596 ns rstn=1 out= 3 esperado= 3
+PASS - CT0660 Tempo=6606 ns rstn=1 out= 4 esperado= 4
+PASS - CT0661 Tempo=6616 ns rstn=1 out= 5 esperado= 5
+PASS - CT0662 Tempo=6626 ns rstn=0 out= 0 esperado= 0
+PASS - CT0663 Tempo=6636 ns rstn=1 out= 1 esperado= 1
+PASS - CT0664 Tempo=6646 ns rstn=1 out= 2 esperado= 2
+PASS - CT0665 Tempo=6656 ns rstn=1 out= 3 esperado= 3
+PASS - CT0666 Tempo=6666 ns rstn=1 out= 4 esperado= 4
+PASS - CT0667 Tempo=6676 ns rstn=1 out= 5 esperado= 5
+PASS - CT0668 Tempo=6686 ns rstn=1 out= 6 esperado= 6
+PASS - CT0669 Tempo=6696 ns rstn=1 out= 7 esperado= 7
+PASS - CT0670 Tempo=6706 ns rstn=1 out= 8 esperado= 8
+PASS - CT0671 Tempo=6716 ns rstn=1 out= 9 esperado= 9
+PASS - CT0672 Tempo=6726 ns rstn=1 out=10 esperado=10
+PASS - CT0673 Tempo=6736 ns rstn=1 out=11 esperado=11
+PASS - CT0674 Tempo=6746 ns rstn=1 out=12 esperado=12
+PASS - CT0675 Tempo=6756 ns rstn=1 out=13 esperado=13
+PASS - CT0676 Tempo=6766 ns rstn=1 out=14 esperado=14
+PASS - CT0677 Tempo=6776 ns rstn=1 out=15 esperado=15
+PASS - CT0678 Tempo=6786 ns rstn=1 out= 0 esperado= 0
+PASS - CT0679 Tempo=6796 ns rstn=0 out= 0 esperado= 0
+PASS - CT0680 Tempo=6806 ns rstn=1 out= 1 esperado= 1
+PASS - CT0681 Tempo=6816 ns rstn=1 out= 2 esperado= 2
+PASS - CT0682 Tempo=6826 ns rstn=1 out= 3 esperado= 3
+PASS - CT0683 Tempo=6836 ns rstn=1 out= 4 esperado= 4
+PASS - CT0684 Tempo=6846 ns rstn=1 out= 5 esperado= 5
+PASS - CT0685 Tempo=6856 ns rstn=1 out= 6 esperado= 6
+PASS - CT0686 Tempo=6866 ns rstn=1 out= 7 esperado= 7
+PASS - CT0687 Tempo=6876 ns rstn=1 out= 8 esperado= 8
+PASS - CT0688 Tempo=6886 ns rstn=1 out= 9 esperado= 9
+PASS - CT0689 Tempo=6896 ns rstn=1 out=10 esperado=10
+PASS - CT0690 Tempo=6906 ns rstn=1 out=11 esperado=11
+PASS - CT0691 Tempo=6916 ns rstn=1 out=12 esperado=12
+PASS - CT0692 Tempo=6926 ns rstn=1 out=13 esperado=13
+PASS - CT0693 Tempo=6936 ns rstn=1 out=14 esperado=14
+PASS - CT0694 Tempo=6946 ns rstn=0 out= 0 esperado= 0
+PASS - CT0695 Tempo=6956 ns rstn=1 out= 1 esperado= 1
+PASS - CT0696 Tempo=6966 ns rstn=1 out= 2 esperado= 2
+PASS - CT0697 Tempo=6976 ns rstn=1 out= 3 esperado= 3
+PASS - CT0698 Tempo=6986 ns rstn=0 out= 0 esperado= 0
+PASS - CT0699 Tempo=6996 ns rstn=1 out= 1 esperado= 1
+PASS - CT0700 Tempo=7006 ns rstn=1 out= 2 esperado= 2
+PASS - CT0701 Tempo=7016 ns rstn=1 out= 3 esperado= 3
+PASS - CT0702 Tempo=7026 ns rstn=1 out= 4 esperado= 4
+PASS - CT0703 Tempo=7036 ns rstn=1 out= 5 esperado= 5
+PASS - CT0704 Tempo=7046 ns rstn=1 out= 6 esperado= 6
+PASS - CT0705 Tempo=7056 ns rstn=0 out= 0 esperado= 0
+PASS - CT0706 Tempo=7066 ns rstn=1 out= 1 esperado= 1
+PASS - CT0707 Tempo=7076 ns rstn=0 out= 0 esperado= 0
+PASS - CT0708 Tempo=7086 ns rstn=0 out= 0 esperado= 0
+PASS - CT0709 Tempo=7096 ns rstn=1 out= 1 esperado= 1
+PASS - CT0710 Tempo=7106 ns rstn=1 out= 2 esperado= 2
+PASS - CT0711 Tempo=7116 ns rstn=1 out= 3 esperado= 3
+PASS - CT0712 Tempo=7126 ns rstn=1 out= 4 esperado= 4
+PASS - CT0713 Tempo=7136 ns rstn=1 out= 5 esperado= 5
+PASS - CT0714 Tempo=7146 ns rstn=1 out= 6 esperado= 6
+PASS - CT0715 Tempo=7156 ns rstn=0 out= 0 esperado= 0
+PASS - CT0716 Tempo=7166 ns rstn=1 out= 1 esperado= 1
+PASS - CT0717 Tempo=7176 ns rstn=1 out= 2 esperado= 2
+PASS - CT0718 Tempo=7186 ns rstn=1 out= 3 esperado= 3
+PASS - CT0719 Tempo=7196 ns rstn=1 out= 4 esperado= 4
+PASS - CT0720 Tempo=7206 ns rstn=1 out= 5 esperado= 5
+PASS - CT0721 Tempo=7216 ns rstn=1 out= 6 esperado= 6
+PASS - CT0722 Tempo=7226 ns rstn=1 out= 7 esperado= 7
+PASS - CT0723 Tempo=7236 ns rstn=1 out= 8 esperado= 8
+PASS - CT0724 Tempo=7246 ns rstn=1 out= 9 esperado= 9
+PASS - CT0725 Tempo=7256 ns rstn=1 out=10 esperado=10
+PASS - CT0726 Tempo=7266 ns rstn=1 out=11 esperado=11
+PASS - CT0727 Tempo=7276 ns rstn=1 out=12 esperado=12
+PASS - CT0728 Tempo=7286 ns rstn=1 out=13 esperado=13
+PASS - CT0729 Tempo=7296 ns rstn=1 out=14 esperado=14
+PASS - CT0730 Tempo=7306 ns rstn=1 out=15 esperado=15
+PASS - CT0731 Tempo=7316 ns rstn=0 out= 0 esperado= 0
+PASS - CT0732 Tempo=7326 ns rstn=1 out= 1 esperado= 1
+PASS - CT0733 Tempo=7336 ns rstn=1 out= 2 esperado= 2
+PASS - CT0734 Tempo=7346 ns rstn=1 out= 3 esperado= 3
+PASS - CT0735 Tempo=7356 ns rstn=1 out= 4 esperado= 4
+PASS - CT0736 Tempo=7366 ns rstn=1 out= 5 esperado= 5
+PASS - CT0737 Tempo=7376 ns rstn=1 out= 6 esperado= 6
+PASS - CT0738 Tempo=7386 ns rstn=0 out= 0 esperado= 0
+PASS - CT0739 Tempo=7396 ns rstn=1 out= 1 esperado= 1
+PASS - CT0740 Tempo=7406 ns rstn=0 out= 0 esperado= 0
+PASS - CT0741 Tempo=7416 ns rstn=1 out= 1 esperado= 1
+PASS - CT0742 Tempo=7426 ns rstn=1 out= 2 esperado= 2
+PASS - CT0743 Tempo=7436 ns rstn=1 out= 3 esperado= 3
+PASS - CT0744 Tempo=7446 ns rstn=1 out= 4 esperado= 4
+PASS - CT0745 Tempo=7456 ns rstn=1 out= 5 esperado= 5
+PASS - CT0746 Tempo=7466 ns rstn=1 out= 6 esperado= 6
+PASS - CT0747 Tempo=7476 ns rstn=1 out= 7 esperado= 7
+PASS - CT0748 Tempo=7486 ns rstn=1 out= 8 esperado= 8
+PASS - CT0749 Tempo=7496 ns rstn=1 out= 9 esperado= 9
+PASS - CT0750 Tempo=7506 ns rstn=0 out= 0 esperado= 0
+PASS - CT0751 Tempo=7516 ns rstn=1 out= 1 esperado= 1
+PASS - CT0752 Tempo=7526 ns rstn=1 out= 2 esperado= 2
+PASS - CT0753 Tempo=7536 ns rstn=1 out= 3 esperado= 3
+PASS - CT0754 Tempo=7546 ns rstn=1 out= 4 esperado= 4
+PASS - CT0755 Tempo=7556 ns rstn=1 out= 5 esperado= 5
+PASS - CT0756 Tempo=7566 ns rstn=1 out= 6 esperado= 6
+PASS - CT0757 Tempo=7576 ns rstn=1 out= 7 esperado= 7
+PASS - CT0758 Tempo=7586 ns rstn=1 out= 8 esperado= 8
+PASS - CT0759 Tempo=7596 ns rstn=1 out= 9 esperado= 9
+PASS - CT0760 Tempo=7606 ns rstn=1 out=10 esperado=10
+PASS - CT0761 Tempo=7616 ns rstn=1 out=11 esperado=11
+PASS - CT0762 Tempo=7626 ns rstn=0 out= 0 esperado= 0
+PASS - CT0763 Tempo=7636 ns rstn=1 out= 1 esperado= 1
+PASS - CT0764 Tempo=7646 ns rstn=1 out= 2 esperado= 2
+PASS - CT0765 Tempo=7656 ns rstn=1 out= 3 esperado= 3
+PASS - CT0766 Tempo=7666 ns rstn=0 out= 0 esperado= 0
+PASS - CT0767 Tempo=7676 ns rstn=1 out= 1 esperado= 1
+PASS - CT0768 Tempo=7686 ns rstn=1 out= 2 esperado= 2
+PASS - CT0769 Tempo=7696 ns rstn=1 out= 3 esperado= 3
+PASS - CT0770 Tempo=7706 ns rstn=1 out= 4 esperado= 4
+PASS - CT0771 Tempo=7716 ns rstn=1 out= 5 esperado= 5
+PASS - CT0772 Tempo=7726 ns rstn=1 out= 6 esperado= 6
+PASS - CT0773 Tempo=7736 ns rstn=0 out= 0 esperado= 0
+PASS - CT0774 Tempo=7746 ns rstn=1 out= 1 esperado= 1
+PASS - CT0775 Tempo=7756 ns rstn=1 out= 2 esperado= 2
+PASS - CT0776 Tempo=7766 ns rstn=1 out= 3 esperado= 3
+PASS - CT0777 Tempo=7776 ns rstn=1 out= 4 esperado= 4
+PASS - CT0778 Tempo=7786 ns rstn=1 out= 5 esperado= 5
+PASS - CT0779 Tempo=7796 ns rstn=1 out= 6 esperado= 6
+PASS - CT0780 Tempo=7806 ns rstn=1 out= 7 esperado= 7
+PASS - CT0781 Tempo=7816 ns rstn=1 out= 8 esperado= 8
+PASS - CT0782 Tempo=7826 ns rstn=1 out= 9 esperado= 9
+PASS - CT0783 Tempo=7836 ns rstn=1 out=10 esperado=10
+PASS - CT0784 Tempo=7846 ns rstn=1 out=11 esperado=11
+PASS - CT0785 Tempo=7856 ns rstn=1 out=12 esperado=12
+PASS - CT0786 Tempo=7866 ns rstn=1 out=13 esperado=13
+PASS - CT0787 Tempo=7876 ns rstn=1 out=14 esperado=14
+PASS - CT0788 Tempo=7886 ns rstn=1 out=15 esperado=15
+PASS - CT0789 Tempo=7896 ns rstn=1 out= 0 esperado= 0
+PASS - CT0790 Tempo=7906 ns rstn=1 out= 1 esperado= 1
+PASS - CT0791 Tempo=7916 ns rstn=0 out= 0 esperado= 0
+PASS - CT0792 Tempo=7926 ns rstn=1 out= 1 esperado= 1
+PASS - CT0793 Tempo=7936 ns rstn=1 out= 2 esperado= 2
+PASS - CT0794 Tempo=7946 ns rstn=1 out= 3 esperado= 3
+PASS - CT0795 Tempo=7956 ns rstn=1 out= 4 esperado= 4
+PASS - CT0796 Tempo=7966 ns rstn=1 out= 5 esperado= 5
+PASS - CT0797 Tempo=7976 ns rstn=1 out= 6 esperado= 6
+PASS - CT0798 Tempo=7986 ns rstn=1 out= 7 esperado= 7
+PASS - CT0799 Tempo=7996 ns rstn=1 out= 8 esperado= 8
+PASS - CT0800 Tempo=8006 ns rstn=1 out= 9 esperado= 9
+PASS - CT0801 Tempo=8016 ns rstn=1 out=10 esperado=10
+PASS - CT0802 Tempo=8026 ns rstn=0 out= 0 esperado= 0
+PASS - CT0803 Tempo=8036 ns rstn=1 out= 1 esperado= 1
+PASS - CT0804 Tempo=8046 ns rstn=1 out= 2 esperado= 2
+PASS - CT0805 Tempo=8056 ns rstn=1 out= 3 esperado= 3
+PASS - CT0806 Tempo=8066 ns rstn=1 out= 4 esperado= 4
+PASS - CT0807 Tempo=8076 ns rstn=1 out= 5 esperado= 5
+PASS - CT0808 Tempo=8086 ns rstn=1 out= 6 esperado= 6
+PASS - CT0809 Tempo=8096 ns rstn=1 out= 7 esperado= 7
+PASS - CT0810 Tempo=8106 ns rstn=1 out= 8 esperado= 8
+PASS - CT0811 Tempo=8116 ns rstn=1 out= 9 esperado= 9
+PASS - CT0812 Tempo=8126 ns rstn=1 out=10 esperado=10
+PASS - CT0813 Tempo=8136 ns rstn=1 out=11 esperado=11
+PASS - CT0814 Tempo=8146 ns rstn=1 out=12 esperado=12
+PASS - CT0815 Tempo=8156 ns rstn=1 out=13 esperado=13
+PASS - CT0816 Tempo=8166 ns rstn=1 out=14 esperado=14
+PASS - CT0817 Tempo=8176 ns rstn=1 out=15 esperado=15
+PASS - CT0818 Tempo=8186 ns rstn=1 out= 0 esperado= 0
+PASS - CT0819 Tempo=8196 ns rstn=1 out= 1 esperado= 1
+PASS - CT0820 Tempo=8206 ns rstn=1 out= 2 esperado= 2
+PASS - CT0821 Tempo=8216 ns rstn=1 out= 3 esperado= 3
+PASS - CT0822 Tempo=8226 ns rstn=1 out= 4 esperado= 4
+PASS - CT0823 Tempo=8236 ns rstn=1 out= 5 esperado= 5
+PASS - CT0824 Tempo=8246 ns rstn=1 out= 6 esperado= 6
+PASS - CT0825 Tempo=8256 ns rstn=1 out= 7 esperado= 7
+PASS - CT0826 Tempo=8266 ns rstn=1 out= 8 esperado= 8
+PASS - CT0827 Tempo=8276 ns rstn=1 out= 9 esperado= 9
+PASS - CT0828 Tempo=8286 ns rstn=1 out=10 esperado=10
+PASS - CT0829 Tempo=8296 ns rstn=1 out=11 esperado=11
+PASS - CT0830 Tempo=8306 ns rstn=1 out=12 esperado=12
+PASS - CT0831 Tempo=8316 ns rstn=1 out=13 esperado=13
+PASS - CT0832 Tempo=8326 ns rstn=1 out=14 esperado=14
+PASS - CT0833 Tempo=8336 ns rstn=1 out=15 esperado=15
+PASS - CT0834 Tempo=8346 ns rstn=1 out= 0 esperado= 0
+PASS - CT0835 Tempo=8356 ns rstn=1 out= 1 esperado= 1
+PASS - CT0836 Tempo=8366 ns rstn=1 out= 2 esperado= 2
+PASS - CT0837 Tempo=8376 ns rstn=1 out= 3 esperado= 3
+PASS - CT0838 Tempo=8386 ns rstn=0 out= 0 esperado= 0
+PASS - CT0839 Tempo=8396 ns rstn=1 out= 1 esperado= 1
+PASS - CT0840 Tempo=8406 ns rstn=1 out= 2 esperado= 2
+PASS - CT0841 Tempo=8416 ns rstn=1 out= 3 esperado= 3
+PASS - CT0842 Tempo=8426 ns rstn=0 out= 0 esperado= 0
+PASS - CT0843 Tempo=8436 ns rstn=1 out= 1 esperado= 1
+PASS - CT0844 Tempo=8446 ns rstn=1 out= 2 esperado= 2
+PASS - CT0845 Tempo=8456 ns rstn=1 out= 3 esperado= 3
+PASS - CT0846 Tempo=8466 ns rstn=1 out= 4 esperado= 4
+PASS - CT0847 Tempo=8476 ns rstn=1 out= 5 esperado= 5
+PASS - CT0848 Tempo=8486 ns rstn=1 out= 6 esperado= 6
+PASS - CT0849 Tempo=8496 ns rstn=1 out= 7 esperado= 7
+PASS - CT0850 Tempo=8506 ns rstn=0 out= 0 esperado= 0
+PASS - CT0851 Tempo=8516 ns rstn=0 out= 0 esperado= 0
+PASS - CT0852 Tempo=8526 ns rstn=1 out= 1 esperado= 1
+PASS - CT0853 Tempo=8536 ns rstn=1 out= 2 esperado= 2
+PASS - CT0854 Tempo=8546 ns rstn=0 out= 0 esperado= 0
+PASS - CT0855 Tempo=8556 ns rstn=0 out= 0 esperado= 0
+PASS - CT0856 Tempo=8566 ns rstn=1 out= 1 esperado= 1
+PASS - CT0857 Tempo=8576 ns rstn=1 out= 2 esperado= 2
+PASS - CT0858 Tempo=8586 ns rstn=1 out= 3 esperado= 3
+PASS - CT0859 Tempo=8596 ns rstn=1 out= 4 esperado= 4
+PASS - CT0860 Tempo=8606 ns rstn=1 out= 5 esperado= 5
+PASS - CT0861 Tempo=8616 ns rstn=1 out= 6 esperado= 6
+PASS - CT0862 Tempo=8626 ns rstn=1 out= 7 esperado= 7
+PASS - CT0863 Tempo=8636 ns rstn=1 out= 8 esperado= 8
+PASS - CT0864 Tempo=8646 ns rstn=1 out= 9 esperado= 9
+PASS - CT0865 Tempo=8656 ns rstn=1 out=10 esperado=10
+PASS - CT0866 Tempo=8666 ns rstn=1 out=11 esperado=11
+PASS - CT0867 Tempo=8676 ns rstn=1 out=12 esperado=12
+PASS - CT0868 Tempo=8686 ns rstn=1 out=13 esperado=13
+PASS - CT0869 Tempo=8696 ns rstn=1 out=14 esperado=14
+PASS - CT0870 Tempo=8706 ns rstn=1 out=15 esperado=15
+PASS - CT0871 Tempo=8716 ns rstn=1 out= 0 esperado= 0
+PASS - CT0872 Tempo=8726 ns rstn=1 out= 1 esperado= 1
+PASS - CT0873 Tempo=8736 ns rstn=1 out= 2 esperado= 2
+PASS - CT0874 Tempo=8746 ns rstn=1 out= 3 esperado= 3
+PASS - CT0875 Tempo=8756 ns rstn=1 out= 4 esperado= 4
+PASS - CT0876 Tempo=8766 ns rstn=1 out= 5 esperado= 5
+PASS - CT0877 Tempo=8776 ns rstn=1 out= 6 esperado= 6
+PASS - CT0878 Tempo=8786 ns rstn=1 out= 7 esperado= 7
+PASS - CT0879 Tempo=8796 ns rstn=1 out= 8 esperado= 8
+PASS - CT0880 Tempo=8806 ns rstn=1 out= 9 esperado= 9
+PASS - CT0881 Tempo=8816 ns rstn=1 out=10 esperado=10
+PASS - CT0882 Tempo=8826 ns rstn=1 out=11 esperado=11
+PASS - CT0883 Tempo=8836 ns rstn=1 out=12 esperado=12
+PASS - CT0884 Tempo=8846 ns rstn=1 out=13 esperado=13
+PASS - CT0885 Tempo=8856 ns rstn=1 out=14 esperado=14
+PASS - CT0886 Tempo=8866 ns rstn=0 out= 0 esperado= 0
+PASS - CT0887 Tempo=8876 ns rstn=1 out= 1 esperado= 1
+PASS - CT0888 Tempo=8886 ns rstn=1 out= 2 esperado= 2
+PASS - CT0889 Tempo=8896 ns rstn=1 out= 3 esperado= 3
+PASS - CT0890 Tempo=8906 ns rstn=1 out= 4 esperado= 4
+PASS - CT0891 Tempo=8916 ns rstn=1 out= 5 esperado= 5
+PASS - CT0892 Tempo=8926 ns rstn=1 out= 6 esperado= 6
+PASS - CT0893 Tempo=8936 ns rstn=1 out= 7 esperado= 7
+PASS - CT0894 Tempo=8946 ns rstn=1 out= 8 esperado= 8
+PASS - CT0895 Tempo=8956 ns rstn=1 out= 9 esperado= 9
+PASS - CT0896 Tempo=8966 ns rstn=1 out=10 esperado=10
+PASS - CT0897 Tempo=8976 ns rstn=1 out=11 esperado=11
+PASS - CT0898 Tempo=8986 ns rstn=1 out=12 esperado=12
+PASS - CT0899 Tempo=8996 ns rstn=0 out= 0 esperado= 0
+PASS - CT0900 Tempo=9006 ns rstn=1 out= 1 esperado= 1
+PASS - CT0901 Tempo=9016 ns rstn=1 out= 2 esperado= 2
+PASS - CT0902 Tempo=9026 ns rstn=1 out= 3 esperado= 3
+PASS - CT0903 Tempo=9036 ns rstn=1 out= 4 esperado= 4
+PASS - CT0904 Tempo=9046 ns rstn=1 out= 5 esperado= 5
+PASS - CT0905 Tempo=9056 ns rstn=0 out= 0 esperado= 0
+PASS - CT0906 Tempo=9066 ns rstn=1 out= 1 esperado= 1
+PASS - CT0907 Tempo=9076 ns rstn=1 out= 2 esperado= 2
+PASS - CT0908 Tempo=9086 ns rstn=1 out= 3 esperado= 3
+PASS - CT0909 Tempo=9096 ns rstn=1 out= 4 esperado= 4
+PASS - CT0910 Tempo=9106 ns rstn=1 out= 5 esperado= 5
+PASS - CT0911 Tempo=9116 ns rstn=1 out= 6 esperado= 6
+PASS - CT0912 Tempo=9126 ns rstn=1 out= 7 esperado= 7
+PASS - CT0913 Tempo=9136 ns rstn=1 out= 8 esperado= 8
+PASS - CT0914 Tempo=9146 ns rstn=1 out= 9 esperado= 9
+PASS - CT0915 Tempo=9156 ns rstn=1 out=10 esperado=10
+PASS - CT0916 Tempo=9166 ns rstn=1 out=11 esperado=11
+PASS - CT0917 Tempo=9176 ns rstn=1 out=12 esperado=12
+PASS - CT0918 Tempo=9186 ns rstn=1 out=13 esperado=13
+PASS - CT0919 Tempo=9196 ns rstn=1 out=14 esperado=14
+PASS - CT0920 Tempo=9206 ns rstn=1 out=15 esperado=15
+PASS - CT0921 Tempo=9216 ns rstn=1 out= 0 esperado= 0
+PASS - CT0922 Tempo=9226 ns rstn=1 out= 1 esperado= 1
+PASS - CT0923 Tempo=9236 ns rstn=1 out= 2 esperado= 2
+PASS - CT0924 Tempo=9246 ns rstn=1 out= 3 esperado= 3
+PASS - CT0925 Tempo=9256 ns rstn=1 out= 4 esperado= 4
+PASS - CT0926 Tempo=9266 ns rstn=1 out= 5 esperado= 5
+PASS - CT0927 Tempo=9276 ns rstn=1 out= 6 esperado= 6
+PASS - CT0928 Tempo=9286 ns rstn=1 out= 7 esperado= 7
+PASS - CT0929 Tempo=9296 ns rstn=1 out= 8 esperado= 8
+PASS - CT0930 Tempo=9306 ns rstn=1 out= 9 esperado= 9
+PASS - CT0931 Tempo=9316 ns rstn=1 out=10 esperado=10
+PASS - CT0932 Tempo=9326 ns rstn=1 out=11 esperado=11
+PASS - CT0933 Tempo=9336 ns rstn=0 out= 0 esperado= 0
+PASS - CT0934 Tempo=9346 ns rstn=1 out= 1 esperado= 1
+PASS - CT0935 Tempo=9356 ns rstn=1 out= 2 esperado= 2
+PASS - CT0936 Tempo=9366 ns rstn=1 out= 3 esperado= 3
+PASS - CT0937 Tempo=9376 ns rstn=1 out= 4 esperado= 4
+PASS - CT0938 Tempo=9386 ns rstn=0 out= 0 esperado= 0
+PASS - CT0939 Tempo=9396 ns rstn=1 out= 1 esperado= 1
+PASS - CT0940 Tempo=9406 ns rstn=1 out= 2 esperado= 2
+PASS - CT0941 Tempo=9416 ns rstn=0 out= 0 esperado= 0
+PASS - CT0942 Tempo=9426 ns rstn=1 out= 1 esperado= 1
+PASS - CT0943 Tempo=9436 ns rstn=1 out= 2 esperado= 2
+PASS - CT0944 Tempo=9446 ns rstn=1 out= 3 esperado= 3
+PASS - CT0945 Tempo=9456 ns rstn=1 out= 4 esperado= 4
+PASS - CT0946 Tempo=9466 ns rstn=1 out= 5 esperado= 5
+PASS - CT0947 Tempo=9476 ns rstn=1 out= 6 esperado= 6
+PASS - CT0948 Tempo=9486 ns rstn=1 out= 7 esperado= 7
+PASS - CT0949 Tempo=9496 ns rstn=1 out= 8 esperado= 8
+PASS - CT0950 Tempo=9506 ns rstn=1 out= 9 esperado= 9
+PASS - CT0951 Tempo=9516 ns rstn=0 out= 0 esperado= 0
+PASS - CT0952 Tempo=9526 ns rstn=0 out= 0 esperado= 0
+PASS - CT0953 Tempo=9536 ns rstn=1 out= 1 esperado= 1
+PASS - CT0954 Tempo=9546 ns rstn=1 out= 2 esperado= 2
+PASS - CT0955 Tempo=9556 ns rstn=1 out= 3 esperado= 3
+PASS - CT0956 Tempo=9566 ns rstn=1 out= 4 esperado= 4
+PASS - CT0957 Tempo=9576 ns rstn=1 out= 5 esperado= 5
+PASS - CT0958 Tempo=9586 ns rstn=1 out= 6 esperado= 6
+PASS - CT0959 Tempo=9596 ns rstn=1 out= 7 esperado= 7
+PASS - CT0960 Tempo=9606 ns rstn=1 out= 8 esperado= 8
+PASS - CT0961 Tempo=9616 ns rstn=1 out= 9 esperado= 9
+PASS - CT0962 Tempo=9626 ns rstn=1 out=10 esperado=10
+PASS - CT0963 Tempo=9636 ns rstn=1 out=11 esperado=11
+PASS - CT0964 Tempo=9646 ns rstn=0 out= 0 esperado= 0
+PASS - CT0965 Tempo=9656 ns rstn=1 out= 1 esperado= 1
+PASS - CT0966 Tempo=9666 ns rstn=1 out= 2 esperado= 2
+PASS - CT0967 Tempo=9676 ns rstn=1 out= 3 esperado= 3
+PASS - CT0968 Tempo=9686 ns rstn=1 out= 4 esperado= 4
+PASS - CT0969 Tempo=9696 ns rstn=1 out= 5 esperado= 5
+PASS - CT0970 Tempo=9706 ns rstn=0 out= 0 esperado= 0
+PASS - CT0971 Tempo=9716 ns rstn=1 out= 1 esperado= 1
+PASS - CT0972 Tempo=9726 ns rstn=0 out= 0 esperado= 0
+PASS - CT0973 Tempo=9736 ns rstn=1 out= 1 esperado= 1
+PASS - CT0974 Tempo=9746 ns rstn=0 out= 0 esperado= 0
+PASS - CT0975 Tempo=9756 ns rstn=0 out= 0 esperado= 0
+PASS - CT0976 Tempo=9766 ns rstn=1 out= 1 esperado= 1
+PASS - CT0977 Tempo=9776 ns rstn=1 out= 2 esperado= 2
+PASS - CT0978 Tempo=9786 ns rstn=0 out= 0 esperado= 0
+PASS - CT0979 Tempo=9796 ns rstn=1 out= 1 esperado= 1
+PASS - CT0980 Tempo=9806 ns rstn=1 out= 2 esperado= 2
+PASS - CT0981 Tempo=9816 ns rstn=1 out= 3 esperado= 3
+PASS - CT0982 Tempo=9826 ns rstn=1 out= 4 esperado= 4
+PASS - CT0983 Tempo=9836 ns rstn=1 out= 5 esperado= 5
+PASS - CT0984 Tempo=9846 ns rstn=1 out= 6 esperado= 6
+PASS - CT0985 Tempo=9856 ns rstn=1 out= 7 esperado= 7
+PASS - CT0986 Tempo=9866 ns rstn=1 out= 8 esperado= 8
+PASS - CT0987 Tempo=9876 ns rstn=1 out= 9 esperado= 9
+PASS - CT0988 Tempo=9886 ns rstn=1 out=10 esperado=10
+PASS - CT0989 Tempo=9896 ns rstn=1 out=11 esperado=11
+PASS - CT0990 Tempo=9906 ns rstn=1 out=12 esperado=12
+PASS - CT0991 Tempo=9916 ns rstn=1 out=13 esperado=13
+PASS - CT0992 Tempo=9926 ns rstn=1 out=14 esperado=14
+PASS - CT0993 Tempo=9936 ns rstn=1 out=15 esperado=15
+PASS - CT0994 Tempo=9946 ns rstn=1 out= 0 esperado= 0
+PASS - CT0995 Tempo=9956 ns rstn=1 out= 1 esperado= 1
+PASS - CT0996 Tempo=9966 ns rstn=1 out= 2 esperado= 2
+PASS - CT0997 Tempo=9976 ns rstn=1 out= 3 esperado= 3
+PASS - CT0998 Tempo=9986 ns rstn=1 out= 4 esperado= 4
+PASS - CT0999 Tempo=9996 ns rstn=1 out= 5 esperado= 5
+PASS - CT1000 Tempo=10006 ns rstn=1 out= 6 esperado= 6
+==================================
+RELATORIO FINAL - RANDOM TESTBENCH
+==================================
+Total de testes: 1000
+Total de acertos: 1000
+Total de erros: 0
+Ocorrencias de reset: 100
+Ocorrencias de contagem: 900
+Transicoes 15 -> 0: 25
+Percentual de reset: 10.00%
+Percentual de contagem: 90.00%
+Percentual de acertos: 100.00%
+VERIFICACAO APROVADA
+==================================
+Simulation complete via $finish(1) at time 10006 NS + 0
+./tb_counter4_random2.sv:168         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 09, 2026 at 14:18:02 -03  (total: 00:00:01)

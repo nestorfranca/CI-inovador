@@ -1,0 +1,66 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 27, 2026 at 13:55:45 -03
+xrun
+	-clean
+	-64bit
+	-v200x
+	-v93
+	RegisterNbits.vhd
+	ControlPath.vhd
+	DataPath.vhd
+	multiplierFSM.vhd
+	multiplierFSM_tb.vhd
+	-top multiplierFSM_tb
+	-access +rwc
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+RegisterNbits.vhd:
+	errors: 0, warnings: 0
+ControlPath.vhd:
+	errors: 0, warnings: 0
+DataPath.vhd:
+	errors: 0, warnings: 0
+multiplierFSM.vhd:
+	errors: 0, warnings: 0
+multiplierFSM_tb.vhd:
+	errors: 0, warnings: 0
+WORKLIB.REGISTERNBITS (entity):
+	streams: 10, words: 1919
+WORKLIB.REGISTERNBITS:BEHAVIORAL (architecture):
+	streams: 1, words: 195
+WORKLIB.CONTROLPATH (entity):
+	streams: 11, words: 143
+WORKLIB.CONTROLPATH:MOORE (architecture):
+	streams: 1, words: 195
+WORKLIB.DATAPATH (entity):
+	streams: 16, words: 2860
+WORKLIB.DATAPATH:ARCH1 (architecture):
+	streams: 3, words: 7444
+WORKLIB.MULTIPLIERFSM (entity):
+	streams: 12, words: 2780
+WORKLIB.MULTIPLIERFSM:STRUCTURAL (architecture):
+	streams: 3, words: 3416
+WORKLIB.MULTIPLIERFSM_TB (entity):
+	streams: 1, words: 63
+WORKLIB.MULTIPLIERFSM_TB:SYNC (architecture):
+	streams: 2, words: 3131
+xmelab: *W,ARCMRA: Elaborating the WORKLIB.MULTIPLIERFSM_TB:SYNC, MRA (most recently analyzed) architecture.
+	Elaborating the design hierarchy:
+	Top level design units:
+		:multiplierfsm_tb(sync):
+	Building instance specific data structures.
+	Design hierarchy summary:
+		      Instances  Unique
+		Components:   7       5
+		Processes:   21      20
+		Signals:     22      22
+	Writing initial simulation snapshot: WORKLIB.MULTIPLIERFSM_TB:SYNC
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> ^C
+xcelium> exit
+xmsim: *W,NORUNCMD: No 'run' command issued.
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 27, 2026 at 13:56:11 -03  (total: 00:00:26)

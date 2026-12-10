@@ -1,0 +1,2 @@
+#e1(10Dec2026:08:57:04): source ./xcelium.d/env.d/env.history.10Dec2026_08_57_04
+s1(10Dec2026:08:57:04):  xrun -gui -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv 

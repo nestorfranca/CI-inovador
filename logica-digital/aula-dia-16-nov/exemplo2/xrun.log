@@ -1,0 +1,47 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 23, 2026 at 09:41:59 -03
+xrun
+	-64bit
+	tb.sv
+	semaforo_pedestre.sv
+	-access rw
+	-gui
+Recompiling... reason: file './semaforo_pedestre.sv' is newer than expected.
+	expected: Mon Nov 23 08:58:50 2026
+	actual:   Mon Nov 23 09:40:54 2026
+file: tb.sv
+	module worklib.tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.semaforo_pedestre:sv <0x25805ad5>
+			streams:   7, words:  5598
+		worklib.tb:sv <0x04a24801>
+			streams:   6, words:  3033
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              12      12
+		Scalar wires:            8       -
+		Always blocks:           5       5
+		Initial blocks:          2       2
+		Pseudo assignments:      3       -
+		Process Clocks:          2       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> ^C
+xcelium> exit
+xmsim: *W,NORUNCMD: No 'run' command issued.
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 23, 2026 at 09:57:29 -03  (total: 00:15:30)

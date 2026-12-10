@@ -1,0 +1,3005 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 04, 2026 at 13:21:23 -03
+xrun
+	-clean
+	-timescale 1ns/10ps
+	-mess
+	-64bit
+	-v200x
+	-v93
+	-iocondsort
+	/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/verilog/slow_vdd1v0_basicCells.v
+	/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045_lvt/verilog/slow_vdd1v0_basicCells_lvt.v
+	/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045_hvt/verilog/slow_vdd1v0_basicCells_hvt.v
+	/home//aluno/njr/CI-inovador/projeto-fisico/lab6/andim/lab06_teste2/somador/backend/synthesis/deliverables/somador.v
+	Util_package.vhd
+	somador_tb.vhd
+	-top somador_tb
+	-access +rwc
+	-sdf_cmd_file /home//aluno/njr/CI-inovador/projeto-fisico/lab6/andim/lab06_teste2/somador/frontend/sdf_cmd_file.cmd
+	-clean
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/verilog/slow_vdd1v0_basicCells.v
+	module worklib.ACHCONX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX4:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHXL:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX4:v
+		errors: 0, warnings: 0
+	module worklib.ADDFXL:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX4:v
+		errors: 0, warnings: 0
+	module worklib.ADDHXL:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2:v
+		errors: 0, warnings: 0
+	module worklib.AND2X4:v
+		errors: 0, warnings: 0
+	module worklib.AND2X6:v
+		errors: 0, warnings: 0
+	module worklib.AND2X8:v
+		errors: 0, warnings: 0
+	module worklib.AND2XL:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2:v
+		errors: 0, warnings: 0
+	module worklib.AND3X4:v
+		errors: 0, warnings: 0
+	module worklib.AND3X6:v
+		errors: 0, warnings: 0
+	module worklib.AND3X8:v
+		errors: 0, warnings: 0
+	module worklib.AND3XL:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2:v
+		errors: 0, warnings: 0
+	module worklib.AND4X4:v
+		errors: 0, warnings: 0
+	module worklib.AND4X6:v
+		errors: 0, warnings: 0
+	module worklib.AND4X8:v
+		errors: 0, warnings: 0
+	module worklib.AND4XL:v
+		errors: 0, warnings: 0
+	module worklib.ANTENNA:v
+		errors: 0, warnings: 0
+	module worklib.AO21X1:v
+		errors: 0, warnings: 0
+	module worklib.AO21X2:v
+		errors: 0, warnings: 0
+	module worklib.AO21X4:v
+		errors: 0, warnings: 0
+	module worklib.AO21XL:v
+		errors: 0, warnings: 0
+	module worklib.AO22X1:v
+		errors: 0, warnings: 0
+	module worklib.AO22X2:v
+		errors: 0, warnings: 0
+	module worklib.AO22X4:v
+		errors: 0, warnings: 0
+	module worklib.AO22XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI211XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI21XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI221XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI222XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI22XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI31XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI32XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI33XL:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX2:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX12:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX20:v
+		errors: 0, warnings: 0
+	module worklib.BUFX3:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX6:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X12:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X3:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X6:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X8:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX12:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX16:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX20:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX3:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX6:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX12:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX16:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX20:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX3:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX6:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X12:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X3:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X4:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X6:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X8:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X8:v
+		errors: 0, warnings: 0
+	module worklib.DECAP10:v
+		errors: 0, warnings: 0
+	module worklib.DECAP2:v
+		errors: 0, warnings: 0
+	module worklib.DECAP3:v
+		errors: 0, warnings: 0
+	module worklib.DECAP4:v
+		errors: 0, warnings: 0
+	module worklib.DECAP5:v
+		errors: 0, warnings: 0
+	module worklib.DECAP6:v
+		errors: 0, warnings: 0
+	module worklib.DECAP7:v
+		errors: 0, warnings: 0
+	module worklib.DECAP8:v
+		errors: 0, warnings: 0
+	module worklib.DECAP9:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFQXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFXL:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX2:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFXL:v
+		errors: 0, warnings: 0
+	module worklib.HOLDX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX12:v
+		errors: 0, warnings: 0
+	module worklib.INVX16:v
+		errors: 0, warnings: 0
+	module worklib.INVX2:v
+		errors: 0, warnings: 0
+	module worklib.INVX20:v
+		errors: 0, warnings: 0
+	module worklib.INVX3:v
+		errors: 0, warnings: 0
+	module worklib.INVX4:v
+		errors: 0, warnings: 0
+	module worklib.INVX6:v
+		errors: 0, warnings: 0
+	module worklib.INVX8:v
+		errors: 0, warnings: 0
+	module worklib.INVXL:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1:v
+		errors: 0, warnings: 0
+	module worklib.MX2X2:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4:v
+		errors: 0, warnings: 0
+	module worklib.MX2X6:v
+		errors: 0, warnings: 0
+	module worklib.MX2X8:v
+		errors: 0, warnings: 0
+	module worklib.MX2XL:v
+		errors: 0, warnings: 0
+	module worklib.MX3X1:v
+		errors: 0, warnings: 0
+	module worklib.MX3X2:v
+		errors: 0, warnings: 0
+	module worklib.MX3X4:v
+		errors: 0, warnings: 0
+	module worklib.MX3XL:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1:v
+		errors: 0, warnings: 0
+	module worklib.MX4X2:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4:v
+		errors: 0, warnings: 0
+	module worklib.MX4XL:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X1:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X2:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X4:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X6:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X8:v
+		errors: 0, warnings: 0
+	module worklib.MXI2XL:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X1:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X2:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X4:v
+		errors: 0, warnings: 0
+	module worklib.MXI3XL:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X1:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X2:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X4:v
+		errors: 0, warnings: 0
+	module worklib.MXI4XL:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X6:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X8:v
+		errors: 0, warnings: 0
+	module worklib.NAND2XL:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X6:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X8:v
+		errors: 0, warnings: 0
+	module worklib.NAND3XL:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X6:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X8:v
+		errors: 0, warnings: 0
+	module worklib.NAND4XL:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X6:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X8:v
+		errors: 0, warnings: 0
+	module worklib.NOR2XL:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X6:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X8:v
+		errors: 0, warnings: 0
+	module worklib.NOR3XL:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X6:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X8:v
+		errors: 0, warnings: 0
+	module worklib.NOR4XL:v
+		errors: 0, warnings: 0
+	module worklib.OA21X1:v
+		errors: 0, warnings: 0
+	module worklib.OA21X2:v
+		errors: 0, warnings: 0
+	module worklib.OA21X4:v
+		errors: 0, warnings: 0
+	module worklib.OA21XL:v
+		errors: 0, warnings: 0
+	module worklib.OA22X1:v
+		errors: 0, warnings: 0
+	module worklib.OA22X2:v
+		errors: 0, warnings: 0
+	module worklib.OA22X4:v
+		errors: 0, warnings: 0
+	module worklib.OA22XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI211XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI21XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI221XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI222XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI22XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI31XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI32XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI33XL:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2:v
+		errors: 0, warnings: 0
+	module worklib.OR2X4:v
+		errors: 0, warnings: 0
+	module worklib.OR2X6:v
+		errors: 0, warnings: 0
+	module worklib.OR2X8:v
+		errors: 0, warnings: 0
+	module worklib.OR2XL:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2:v
+		errors: 0, warnings: 0
+	module worklib.OR3X4:v
+		errors: 0, warnings: 0
+	module worklib.OR3X6:v
+		errors: 0, warnings: 0
+	module worklib.OR3X8:v
+		errors: 0, warnings: 0
+	module worklib.OR3XL:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2:v
+		errors: 0, warnings: 0
+	module worklib.OR4X4:v
+		errors: 0, warnings: 0
+	module worklib.OR4X6:v
+		errors: 0, warnings: 0
+	module worklib.OR4X8:v
+		errors: 0, warnings: 0
+	module worklib.OR4XL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFXL:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX2:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFXL:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX12:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX16:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX20:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX3:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX6:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.TBUFXL:v
+		errors: 0, warnings: 0
+	module worklib.TIEHI:v
+		errors: 0, warnings: 0
+	module worklib.TIELO:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX12:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX16:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX20:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX3:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX6:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX8:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRXL:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX12:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX16:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX20:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX3:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX6:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX8:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNXL:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRXL:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATXL:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2XL:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3XL:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XOR2XL:v
+		errors: 0, warnings: 0
+	module worklib.XOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR3XL:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_1:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_1:v
+		errors: 0, warnings: 0
+file: /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045_lvt/verilog/slow_vdd1v0_basicCells_lvt.v
+	module worklib.ACHCONX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.ANTENNALVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X12LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X3LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X12LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X3LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.HOLDX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.INVXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X6LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X8LVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.TIEHILVT:v
+		errors: 0, warnings: 0
+	module worklib.TIELOLVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX12LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX16LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX20LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX3LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX6LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX8LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATX2LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATX4LVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATXLLVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2LVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4LVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2XLLVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR3X1LVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR3XLLVT:v
+		errors: 0, warnings: 0
+file: /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045_hvt/verilog/slow_vdd1v0_basicCells_hvt.v
+	module worklib.ACHCONX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDFXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.ADDHXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.AND4XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.ANTENNAHVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AO21XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AO22XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI211XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI21XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI221XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI222XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI22XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI31XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI32XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.AOI33XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X12HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X3HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X12HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X3HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFQXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFSXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DFFXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.EDFFXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.HOLDX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.INVXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MX4XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.MXI4XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.NAND4XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.NOR4XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OA21XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OA22XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI211XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI21XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI221XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI222XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI22XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI31XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI32XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OAI33XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X6HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4X8HVT:v
+		errors: 0, warnings: 0
+	module worklib.OR4XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SDFFXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.TBUFXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.TIEHIHVT:v
+		errors: 0, warnings: 0
+	module worklib.TIELOHVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX12HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX16HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX20HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX3HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX6HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX8HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATNXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATX2HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATX4HVT:v
+		errors: 0, warnings: 0
+	module worklib.TLATXLHVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2HVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4HVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR2XLHVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR3X1HVT:v
+		errors: 0, warnings: 0
+	module worklib.XOR3XLHVT:v
+		errors: 0, warnings: 0
+file: /home//aluno/njr/CI-inovador/projeto-fisico/lab6/andim/lab06_teste2/somador/backend/synthesis/deliverables/somador.v
+	module worklib.somador:v
+		errors: 0, warnings: 0
+Util_package.vhd:
+	errors: 0, warnings: 0
+somador_tb.vhd:
+	errors: 0, warnings: 0
+WORKLIB.UTIL_PACKAGE (package):
+	streams: 3, words: 966
+WORKLIB.UTIL_PACKAGE:BODY (package body):
+	streams: 3, words: 3735
+WORKLIB.SOMADOR_TB (entity):
+	streams: 1, words: 63
+WORKLIB.SOMADOR_TB:VERIFICATION (architecture):
+	streams: 1, words: 1864
+xmelab: *W,FILDNE: File pathname '/home//aluno/njr/CI-inovador/projeto-fisico/lab6/andim/lab06_teste2/somador/frontend/sdf_cmd_file.cmd' does not exist.
+xmelab: *W,ARCMRA: Elaborating the WORKLIB.SOMADOR_TB:VERIFICATION, MRA (most recently analyzed) architecture.
+	Elaborating the design hierarchy:
+	Top level design units:
+		:somador_tb(verification):
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.DFFRHQX1HVT:v <0x3721bc1a>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                    Instances  Unique
+	VHDL Design hierarchy:
+		Components:                 2       1
+		Default bindings:           2       -
+		Processes:                  3       3
+		Signals:                    7       7
+	Verilog Design hierarchy:
+		Modules:                   18       3
+		UDPs:                      18       2
+		Primitives:                58       5
+		Timing outputs:            25       5
+		Registers:                  9       3
+		Scalar wires:              43       -
+		Timing checks:             81       -
+		Delayed tcheck signals:    18      10
+		Simulation timescale:    10ps
+	Writing initial simulation snapshot: WORKLIB.SOMADOR_TB:VERIFICATION
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> ^C
+xcelium> exit
+xmsim: *W,NORUNCMD: No 'run' command issued.
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 04, 2026 at 13:21:39 -03  (total: 00:00:16)

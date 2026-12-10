@@ -1,0 +1,76 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 24, 2026 at 16:27:55 -03
+xrun
+	-64bit
+	tb_cdma_align.sv
+	cdma_align.sv
+	-access rw
+	-gui
+Recompiling... reason: file './cdma_align.sv' is newer than expected.
+	expected: Tue Nov 24 16:25:41 2026
+	actual:   Tue Nov 24 16:27:40 2026
+file: cdma_align.sv
+	module worklib.cdma_align:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_cdma_align
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.cdma_align:sv <0x7ae83c28>
+			streams:  10, words:  3714
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              20      20
+		Scalar wires:            5       -
+		Vectored wires:          2       -
+		Always blocks:           4       4
+		Initial blocks:          4       4
+		Cont. assignments:       1       1
+		Pseudo assignments:      4       -
+		Process Clocks:          2       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_cdma_align:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_cdma_align.atraso tb_cdma_align.captured_atraso tb_cdma_align.clk tb_cdma_align.di tb_cdma_align.encontrado tb_cdma_align.error_count tb_cdma_align.padrao tb_cdma_align.pulse_count tb_cdma_align.reset tb_cdma_align.dut.sample_en tb_cdma_align.dut.addr_ff
+Created probe 1
+xcelium> run
+
+--- CASO 1: Padrao exato (8/8) ---
+ERRO no Caso 1: pulse=0,captured_atraso=0
+
+--- CASO 2: Padrao apos 5 bits de captured_atraso ---
+ERRO no Caso 2: pulse=0, captured_atraso=0
+
+--- CASO 3: Padrao com 1 bit invertido (7/8) ---
+ERRO no Caso 3: pulse=0, captured_atraso=0
+
+--- CASO 4: Rejeicao de padrao com 2 bits de ruido (6/8) ---
+ERRO no Caso 4: falso positivo com 6/8 bits!
+
+--- CASO 5: Overflow do contador atraso (> 1023 bits) ---
+ERRO no Caso 5: pulse=0, captured_atraso=0
+
+--- CASO 6: Reset e troca de padrao ---
+ERRO no Caso 6: pulse=0, captured_atraso=0
+
+==========================================
+Simulacao concluida: 0 deteccoes | 6 erros
+==========================================
+
+Simulation complete via $finish(1) at time 864450 NS + 0
+./tb_cdma_align.sv:170         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 24, 2026 at 16:29:45 -03  (total: 00:01:50)

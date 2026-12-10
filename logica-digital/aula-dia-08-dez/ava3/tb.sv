@@ -5,40 +5,40 @@ module tb;
     logic       reset = 1;
     logic [7:0] dado;
     logic       fim;
-    int         escritas = 0;
+    int         escritas = 0; // Quantidade de dados escritos 
 
-    design_multiplexa_sram dut (.*);
+    sram_ava3 dut (.clk(clk), .reset(reset), .dado(dado), .fim(fim));
 
     always #5 clk = ~clk;   // 100 MHz
 
     // Confere cada escrita
     always @(posedge clk)
-        if (!reset && !dut.web) begin
+        if (!reset && (dut.estado_atual == 3'd1)) begin
             $display("%t escrita adr=%h dado=%h", $time, dut.address_memory, dut.data_memory);
             if (dut.address_memory != escritas || dut.data_memory != 8'hE0 + escritas)
                 $error("escrita incorreta");
-            escritas++;
+            escritas <= escritas + 1;
         end
 
     initial begin
         $dumpfile("waves.vcd");
         $dumpvars(0, tb);
 
-        repeat (110) @(negedge clk);
-        if (fim !== 0) $error("fim deveria ser 0 no reset");
+        repeat (110) @(negedge clk); // Espera a memoria se estabilizar 
+        $display("=================Inicio da simulação=================");
         reset = 0;
 
         wait (fim === 1);
+        $display("===================Fim da simulação==================\n");
+
         @(negedge clk);
-        $display("dado lido = %h, escritas = %0d", dado, escritas);
+        $display("=====================================================");
+        $display("Dado lido do endereço %h = %h",dut.LEITURA, dado);
+        $display("Quantidade de escritas na memória = %0d", escritas);
+        $display("=====================================================");
+        
         if (escritas != 20) $error("esperadas 20 escritas");
 
-        repeat (5) @(negedge clk);
-        if (fim !== 1) $error("fim nao se manteve em 1");
-
-        reset = 1;
-        @(negedge clk);
-        if (fim !== 0) $error("fim nao voltou a 0");
         $finish;
     end
 

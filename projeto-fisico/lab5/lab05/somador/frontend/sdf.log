@@ -1,0 +1,22 @@
+======================================================================
+
+Annotating SDF timing data:
+  Compiled SDF file:     ../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf.X
+  Log file:              sdf.log
+  Backannotation scope:  :DUV
+  Configuration file:    
+  MTM control:           MAXIMUM
+  Scale factors:         1:1:1
+  Scale type:            FROM_MTM
+
+Time units: 1ps
+
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 27>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 48>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 95>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 133>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 180>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 227>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 274>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 321>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-54.3) (81.6)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <../backend/synthesis/deliverables/500MHz/somador_worst_SPLIT.sdf, line 368>.

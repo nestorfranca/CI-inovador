@@ -1,0 +1,962 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+Options:	-stylus -overwrite -file /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl 
+Date:		Wed Dec  9 09:34:27 2026
+Host:		lad-09 (x86_64 w/Linux 4.18.0-553.183.1.el8_10.x86_64) (14cores*20cpus*13th Gen Intel(R) Core(TM) i5-13500 24576KB)
+OS:		Rocky Linux release 8.10 (Green Obsidian)
+
+License:
+		[09:34:35.461249] Configured Lic search path (21.01-s002): 5280@melicense.embedded.ufcg.edu.br
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_2553712_lad-09_aluno_tgPege.
+
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[INFO] Loading PVS 23.11 fill procedures
+
+**INFO:  MMMC transition support version v31-84 
+
+#@ Processing -files option
+@innovus 1> source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl
+#@ Begin verbose source (pre): source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl
+@file 1:
+@file 2: # Last update: 2026/03/08
+@file 3:
+@file 4: # LAB 07 (down)
+@file 5:
+@file 6: #-----------------------------------------------------------------------------
+@file 7: # Load vriables set in run_first.tcl
+@file 8: #-----------------------------------------------------------------------------
+@file 9: source ../../synthesis/scripts/common/variables.tcl
+#@ Begin verbose source ../../synthesis/scripts/common/variables.tcl (pre)
+@file 1: #-----------------------------------------------------------------------------
+@file 2: # MAIN Custom Variables to be used by GENUS and INNOVUS (set in run_first.tcl)
+@file 3: #-----------------------------------------------------------------------------
+@file 4: set PROJECT_DIR $env(PROJECT_DIR)
+@file 5: set TECH_DIR $env(TECH_DIR)
+@file 6: set LEF_DIR $env(LEF_DIR)
+@file 7: set DESIGNS $env(DESIGNS)
+@file 8: set DESIGNS $env(DESIGNS)
+@file 9: set HDL_NAME $env(HDL_NAME)
+@file 10: set RTL_FILES $env(RTL_FILES)
+@file 11: set INTERCONNECT_MODE ple
+@file 12: # SDC related variables
+@file 13: set MAIN_CLOCK_NAME $env(MAIN_CLOCK_NAME)
+@file 14: set MAIN_RST_NAME $env(MAIN_RST_NAME)
+@file 15: set BEST_LIB_OPERATING_CONDITION $env(BEST_LIB_OPERATING_CONDITION)
+@file 16: set WORST_LIB_OPERATING_CONDITION $env(WORST_LIB_OPERATING_CONDITION)
+@file 17: set period_clk $env(period_clk)
+@file 18: set clk_uncertainty $env(clk_uncertainty)
+@file 19: set clk_latency $env(clk_latency)
+@file 20: set in_delay $env(in_delay)
+@file 21: set out_delay $env(out_delay)
+@file 22: set out_load $env(out_load)
+@file 23: set slew $env(slew)
+@file 24: set slew_min_rise $env(slew_min_rise)
+@file 25: set slew_min_fall $env(slew_min_fall)
+@file 26: set slew_max_rise $env(slew_max_rise)
+@file 27: set slew_max_fall $env(slew_max_fall)
+@file 28: # tech related variables
+@file 29: set WORST_LIST $env(WORST_LIST)
+@file 30: set BEST_LIST $env(BEST_LIST)
+@file 31: set LEF_LIST $env(LEF_LIST)
+@file 32: set WORST_CAP_LIST $env(WORST_CAP_LIST)
+@file 33: set QRC_LIST $env(QRC_LIST)
+@file 34: set CAP_MAX $env(CAP_MAX)
+@file 35: set CAP_MIN $env(CAP_MIN)
+@file 36: # power nets
+@file 37: set NET_ZERO $env(NET_ZERO)
+@file 38: set NET_ONE $env(NET_ONE)
+@file 39: # cts cells
+@file 40: set BUFFERS_CTS $env(BUFFERS_CTS)
+@file 41: set INVERTERS_CTS $env(INVERTERS_CTS)
+@file 42: # placing core design pins
+@file 43: set LEFT_CORE_PINS $env(LEFT_CORE_PINS)
+@file 44: set TOP_CORE_PINS $env(TOP_CORE_PINS)
+@file 45: set RIGHT_CORE_PINS $env(RIGHT_CORE_PINS)
+@file 46: set BOTTOM_CORE_PINS $env(BOTTOM_CORE_PINS)
+@file 47:
+#@ End verbose source ../../synthesis/scripts/common/variables.tcl
+@file 10:
+@file 11: #-----------------------------------------------------------------------------
+@file 12: # Load Path File
+@file 13: #-----------------------------------------------------------------------------
+@file 14: source ${PROJECT_DIR}/backend/synthesis/scripts/common/path.tcl
+#@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/synthesis/scripts/common/path.tcl (pre)
+@file 1:
+@file 2: #-----------------------------------------------------------------------------
+@file 3: # Common path variables (directory structure dependent)
+@file 4: #-----------------------------------------------------------------------------
+@file 5: set BACKEND_DIR ${PROJECT_DIR}/backend
+@file 6: set SYNT_DIR ${BACKEND_DIR}/synthesis
+@file 7: set SCRIPT_DIR ${SYNT_DIR}/scripts
+@file 8: set RPT_DIR ${SYNT_DIR}/reports
+@file 9: set DEV_DIR ${SYNT_DIR}/deliverables
+@file 10: set LAYOUT_DIR ${BACKEND_DIR}/layout
+@file 11:
+@file 12: #-----------------------------------------------------------------------------
+@file 13: # Setting rtl search directories
+@file 14: #-----------------------------------------------------------------------------
+@file 15: set FRONTEND_DIR ${PROJECT_DIR}/frontend
+@file 16: set OTHERS ""
+@file 17: lappend FRONTEND_DIR $OTHERS
+@file 18:
+@file 19: #-----------------------------------------------------------------------------
+@file 20: # Setting technology directories
+@file 21: #-----------------------------------------------------------------------------
+@file 22: #set LIB_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/timing
+@file 23: lappend LIB_DIR ${TECH_DIR}/io
+@file 24:
+@file 25: #set LEF_DIR ${TECH_DIR}/gsclib045_svt_v4.4/gsclib045/lef
+@file 26: lappend LEF_DIR ${TECH_DIR}/giolib045_v3.3/lef
+@file 27:
+@file 28:
+@file 29:
+#@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/synthesis/scripts/common/path.tcl
+@file 15:
+@file 16: #-----------------------------------------------------------------------------
+@file 17: # set tech files to be used in ".view"
+@file 18: #-----------------------------------------------------------------------------
+@file 19: # run_first.tcl
+@file 20:
+@file 21: #-----------------------------------------------------------------------------
+@file 22: # Initiates the design files (netlist, LEFs, timing libraries)
+@file 23: #-----------------------------------------------------------------------------
+@@file 24: set_db init_power_nets $NET_ONE
+@@file 25: set_db init_ground_nets $NET_ZERO
+@@file 26: read_mmmc ${LAYOUT_DIR}/scripts/${DESIGNS}.view
+#@ Begin verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/somador.view (pre)
+@file 1:
+@file 2:
+@file 3: # timing libraries
+@@file 4: create_library_set -name fast -timing $BEST_LIST
+@@file 5: create_library_set -name slow -timing $WORST_LIST
+@file 6:
+@file 7: # capacitance files
+@@file 8: create_rc_corner -name rc_best -cap_table $CAP_MIN -temperature 0
+@@file 9: create_rc_corner -name rc_worst -cap_table $CAP_MAX -temperature 125
+@file 10:
+@file 11: # operating conditions
+@@file 12: create_opcond -name oc_slow -process {1.0} -voltage {0.90} -temperature {125} 
+@@file 13: create_opcond -name oc_fast -process {1.0} -voltage {1.32} -temperature {0} 
+@file 14:
+@file 15: # timing conditions
+@@file 16: create_timing_condition -name slow_timing -library_sets [list slow] -opcond oc_slow
+@@file 17: create_timing_condition -name fast_timing -library_sets [list fast] -opcond oc_fast
+@file 18:
+@file 19: # creating delay corners
+@@file 20: create_delay_corner -name slow_max -timing_condition slow_timing -rc_corner rc_worst
+@@file 21: create_delay_corner -name fast_min -timing_condition fast_timing -rc_corner rc_best
+@file 22:
+@file 23: # adding constraints
+@@file 24: create_constraint_mode -name normal_genus_slow_max -sdc_files ${PROJECT_DIR}/backend/synthesis/constraints/$DESIGNS.sdc
+@file 25:
+@file 26: # creating analysis views
+@@file 27: create_analysis_view -name analysis_normal_slow_max -constraint_mode {normal_genus_slow_max} -delay_corner slow_max
+@@file 28: create_analysis_view -name analysis_normal_fast_min -constraint_mode {normal_genus_slow_max} -delay_corner fast_min
+@file 29:
+@file 30: # defining which views to use in hold and setup analysis
+@@file 31: set_analysis_view -setup [list analysis_normal_slow_max] -hold [list analysis_normal_fast_min]
+@file 32:
+#@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/somador.view
+Reading slow timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+Reading fast timing library '/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/timing/fast_vdd1v2_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v2' 
+@@file 27: read_physical -lef $LEF_LIST
+
+Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_tech.lef ...
+
+Loading LEF file /pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/lef/gsclib045_macro.lef ...
+Set DBUPerIGU to M2 pitch 400.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+@@file 28: read_netlist ../../synthesis/deliverables/${DESIGNS}.v
+#% Begin Load netlist data ... (date=12/09 09:34:48, mem=1064.5M)
+*** Begin netlist parsing (mem=1237.2M) ***
+Created 489 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '../../synthesis/deliverables/somador.v'
+
+*** Memory Usage v#1 (Current mem = 1238.152M, initial mem = 491.887M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1238.2M) ***
+#% End Load netlist data ... (date=12/09 09:34:48, total cpu=0:00:00.0, real=0:00:00.0, peak res=1078.8M, current mem=1078.8M)
+Top level cell is somador.
+Hooked 978 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell somador ...
+*** Netlist is unique.
+** info: there are 1073 modules.
+** info: there are 17 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1302.566M, initial mem = 491.887M) ***
+@@file 29: init_design
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Extraction setup Started 
+Initializing multi-corner RC extraction with 2 active RC Corners ...
+Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
+Cap table was created using Encounter 09.11-s082_1.
+Process name: gpdk045.
+**WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+Reading Capacitance Table File /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl ...
+Cap table was created using Encounter 09.11-s082_1.
+Process name: gpdk045.
+**WARN: (IMPEXT-2662):	Cap table /pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+Summary of Active RC-Corners : 
+ 
+ Analysis View: analysis_normal_slow_max
+    RC-Corner Name        : rc_worst
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+ 
+ Analysis View: analysis_normal_fast_min
+    RC-Corner Name        : rc_best
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : '/pdks/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/synthesis/constraints/somador.sdc' ...
+Current (total cpu=0:00:12.4, real=0:00:22.0, peak res=1378.2M, current mem=1378.2M)
+somador
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1474.0M, current mem=1474.0M)
+Current (total cpu=0:00:12.5, real=0:00:22.0, peak res=1474.0M, current mem=1474.0M)
+Total number of combinational cells: 327
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+@file 30:
+@file 31:
+@file 32:
+@file 33:
+@file 34:
+@file 35:
+@file 36:
+@file 37:
+@file 38:
+@file 39: # LAB 08 (down)
+@file 40:
+@file 41:
+@file 42:
+@file 43:
+@file 44:
+@file 45:
+@file 46: #-----------------------------------------------------------------------------
+@file 47: # General settings
+@file 48: #-----------------------------------------------------------------------------
+@file 49: set NODEPROCESS 45 ;
+@file 49: # used in physical synthesis
+@file 50: set METAL_LAYERS "Metal1 Metal2 Metal3 Metal4 Metal5 Metal6 Metal7 Metal8 Metal9 Metal10 Metal11"
+@file 51: set RING_DISTRIBUTION "bottom Metal11 top Metal11 right Metal10 left Metal10" ;
+@file 51: # add_rings
+@file 52: set RING_BOTTOM_TOP "Metal11" ;
+@file 52: # add_rings
+@file 53: set RING_LEFT_RIGHT "Metal10" ;
+@file 53: # add_rings
+@file 54: set STRIPE_LAYER "Metal6" ;
+@file 54: # add_stripes: Metal6 avoids maxviastack violation later on DRC check
+@file 55: set TOP_ROUTING_LAYER 11 ;
+@file 55: # used in physical synthesis, affects the CTS
+@file 56: set METAL1 Metal1 ;
+@file 56: # used in routing commands
+@file 57: set METAL2 Metal2 ;
+@file 57: # used in routing commands
+@file 58: set METAL3 Metal3 ;
+@file 58: # used in routing commands
+@file 59: set METAL4 Metal4 ;
+@file 59: # used in routing commands
+@file 60: set METAL5 Metal5 ;
+@file 60: # used in routing commands
+@file 61: set METAL6 Metal6 ;
+@file 61: # used in routing commands
+@file 62: set METAL7 Metal7 ;
+@file 62: # used in routing commands
+@file 63: set METAL8 Metal8 ;
+@file 63: # used in routing commands
+@file 64: set METAL9 Metal9 ;
+@file 64: # used in routing commands
+@file 65: set METAL10 Metal10 ;
+@file 65: # used in routing commands
+@file 66: set METAL11 Metal11 ;
+@file 66: # used in routing commands
+@file 67: set METALTOP Metal11 ;
+@file 67: # used in routing commands
+@file 68:
+@file 69:
+@@file 70: set_db design_power_effort high ;
+@file 70: # none low high
+@@file 71: set_db design_flow_effort extreme ;
+**INFO: setDesignMode -flowEffort extreme -> setting 'setOptMode -expExtremeHighEffOpt true'
+@file 71: # standard extreme
+@@file 72: set_db design_process_node $NODEPROCESS ;
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'high'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+@file 72: # integer
+@@file 73: set_db extract_rc_effort_level high ;
+@file 73: # low - medium and high require additional QRC files to be set
+@file 74:
+@file 75: #-----------------------------------------------------------------------------
+@file 76: # Net connections
+@file 77: #-----------------------------------------------------------------------------
+@@file 78: get_db design_top_routing_layer
+@@file 79: set_db design_top_routing_layer $TOP_ROUTING_LAYER ;
+@file 79: # top layer for the current PDK. Affects the CTS.
+@@file 80: delete_global_net_connections
+@@file 81: connect_global_net $NET_ONE -type pg_pin -pin_base_name $NET_ONE -inst_base_name *
+@@file 82: connect_global_net $NET_ZERO -type pg_pin -pin_base_name $NET_ZERO -inst_base_name *
+@@file 83: connect_global_net $NET_ONE -type tie_hi
+@@file 84: connect_global_net $NET_ZERO -type tie_lo
+@@file 85: connect_global_net $NET_ONE -type tie_hi -pin $NET_ONE -inst *
+@@file 86: connect_global_net $NET_ZERO -type tie_lo  -pin $NET_ZERO -inst *
+@file 87:
+@file 88: #-----------------------------------------------------------------------------
+@file 89: # Specify floorplan: define the dimensions and layout of the floorplan
+@file 90: #-----------------------------------------------------------------------------
+@@file 91: create_floorplan -site CoreSite -core_density_size 1 .75 5.0 5.0 5.0 5.0
+Adjusting coreMargin bottom  to finFet grid (PlacementGrid) : after adjusting :5.13
+Adjusting coreMargin top     to finFet grid (PlacementGrid) : after adjusting :5.13
+Adjusting core size to PlacementGrid : width :14 height : 13.68
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current create_floorplan objects are automatically derived based on specified new create_floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+@file 92:
+@file 93: #-----------------------------------------------------------------------------
+@file 94: # Placing core design pins (graphical or command)
+@file 95: #-----------------------------------------------------------------------------
+@file 96: # "a_i" operand
+@@file 97: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -side Left -layer 1 -spread_type center -spacing 1.0 -pin $LEFT_CORE_PINS
+To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+Successfully spread [8] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1707.0M).
+@file 98: # "b_i" operand
+@@file 99: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 1 -layer 1 -spread_type center -spacing 1.0 -pin $TOP_CORE_PINS
+To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+Successfully spread [8] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1708.0M).
+@file 100: # "sum_o" result
+@@file 101: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 2 -layer 1 -spread_type center -spacing 1.0 -pin $RIGHT_CORE_PINS
+To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+Successfully spread [8] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1708.0M).
+@file 102: # other signals
+@@file 103: edit_pin -fixed_pin 1 -unit micron -spread_direction clockwise -edge 3 -layer 1 -spread_type center -spacing 1.0 -pin $BOTTOM_CORE_PINS
+To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+Successfully spread [4] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1708.0M).
+@file 104:
+@file 105:
+@file 106: #-----------------------------------------------------------------------------
+@file 107: # Add ring (Power planning) 
+@file 108: #-----------------------------------------------------------------------------
+@@file 109: set_db add_rings_skip_shared_inner_ring none
+@@file 110: set_db add_rings_avoid_short 1
+add_rings command will avoid shorts while creating rings.
+@@file 111: set_db add_rings_ignore_rows 0
+add_rings command will consider rows while creating rings.
+@@file 112: set_db add_rings_extend_over_row 0
+add_rings command will disallow rings to go over rows.
+@file 113: # creating with DRC metal spacing error
+@file 114: #add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 0.2 -offset 0.5 ;# -layer {bottom Metal11 top Metal11 right Metal10 left Metal10}
+@file 115: # creating with DRC clean
+@@file 116: add_rings -type core_rings -jog_distance 2.5 -threshold 1 -nets "$NET_ONE $NET_ZERO" -follow core -layer $RING_DISTRIBUTION -width 1.0 -spacing 1.25 -offset 0.5 ;
+#% Begin add_rings (date=12/09 09:34:49, mem=1513.1M)
+
+
+viaInitial starts at Wed Dec  9 09:34:49 2026
+viaInitial ends at Wed Dec  9 09:34:49 2026
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+Ring generation is complete.
+vias are now being generated.
+add_rings created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal10|        4       |       NA       |
+|  Via10 |        8       |        0       |
+| Metal11|        4       |       NA       |
++--------+----------------+----------------+
+#% End add_rings (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1516.9M, current mem=1516.9M)
+@file 116: # -layer {bottom Metal11 top Metal11 right Metal10 left Metal10}
+@file 117:
+@file 118:
+@file 119:
+@file 120: #-----------------------------------------------------------------------------
+@file 121: # Add stripes (Power planning) 
+@file 122: #-----------------------------------------------------------------------------
+@file 123: # 45 nm: Metal6 avoids maxviastack violation later on DRC check
+@@file 124: add_stripes -nets "$NET_ONE $NET_ZERO" -layer $STRIPE_LAYER -direction vertical -width 0.28 -spacing 0.22 -set_to_set_distance 5 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -pad_core_ring_top_layer_limit $METALTOP -pad_core_ring_bottom_layer_limit $METAL1 -block_ring_top_layer_limit $METAL1 -block_ring_bottom_layer_limit $METAL1 -use_wire_group 0 -snap_wire_center_to_grid none -start_offset 1 ;
+#% Begin add_stripes (date=12/09 09:34:49, mem=1516.9M)
+
+Initialize fgc environment(mem: 1708.0M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1708.0M)
+**WARN: (IMPPP-193):	The currently specified  spacing 0.220000 in -spacing option might create min enclosed area violation. The required min enclosed area for layer Metal6 is 0.055000. If violation happens, increase the spacing to around 0.284521. The recommended spacing is the square root of min enclosure area.
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Stripe generation is complete.
+vias are now being generated.
+add_stripes created 6 wires.
+ViaGen created 60 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal6 |        6       |       NA       |
+|  Via6  |       12       |        0       |
+|  Via7  |       12       |        0       |
+|  Via8  |       12       |        0       |
+|  Via9  |       12       |        0       |
+|  Via10 |       12       |        0       |
++--------+----------------+----------------+
+#% End add_stripes (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1518.1M, current mem=1518.1M)
+@file 124: # (!) stripe layer maybe adjusted to a lower layer in order to avoid maxviastack violation later on DRC check
+@file 125:
+@file 126: #-----------------------------------------------------------------------------
+@file 127: # Sroute
+@file 128: #-----------------------------------------------------------------------------
+@@file 129: route_special -connect core_pin -layer_change_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -block_pin_target nearest_target -core_pin_target first_after_row_end -allow_jogging 1 -crossover_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -nets "$NET_ONE $NET_ZERO" -allow_layer_change 1 -target_via_layer_range "${METAL1}(1) ${METALTOP}($TOP_ROUTING_LAYER)" -stripe_layer_range "1 $TOP_ROUTING_LAYER"
+#% Begin route_special (date=12/09 09:34:49, mem=1518.1M)
+**WARN: (IMPSR-4058):	Route_special option: blockPinTarget should be used in conjunction with option: -connect blockPin. 
+*** Begin SPECIAL ROUTE on Wed Dec  9 09:34:49 2026 ***
+SPECIAL ROUTE ran on directory: /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/work
+SPECIAL ROUTE ran on machine: lad-09 (Linux 4.18.0-553.183.1.el8_10.x86_64 x86_64 2.50Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBottomLayerLimit set to 1
+srouteBottomTargetLayerLimit set to 1
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCrossoverViaBottomLayer set to 1
+srouteCrossoverViaTopLayer set to 11
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteJogControl set to "preferWithChanges differentLayer"
+srouteMaxStripeLayer set to 11
+srouteMinStripeLayer set to 1
+sroutePadPinAllPorts set to true
+sroutePreserveExistingRoutes set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+srouteTopLayerLimit set to 11
+srouteTopTargetLayerLimit set to 11
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 3230.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+Read in 24 layers, 11 routing layers, 1 overlap layer
+Read in 2 nondefault rules, 0 used
+Read in 583 macros, 2 used
+Read in 2 components
+  2 core components: 2 unplaced, 0 placed, 0 fixed
+Read in 28 physical pins
+  28 physical pins: 0 unplaced, 0 placed, 28 fixed
+Read in 28 nets
+Read in 2 special nets, 2 routed
+Read in 32 terminals
+2 nets selected.
+
+Begin power routing ...
+CPU time for VDD FollowPin 0 seconds
+CPU time for VSS FollowPin 0 seconds
+  Number of Core ports routed: 18
+  Number of Followpin connections: 9
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 3233.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 28 io pins ...
+ Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+route_special created 27 wires.
+ViaGen created 297 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal1 |       27       |       NA       |
+|  Via1  |       45       |        0       |
+|  Via2  |       45       |        0       |
+|  Via3  |       45       |        0       |
+|  Via4  |       45       |        0       |
+|  Via5  |       45       |        0       |
+|  Via6  |       18       |        0       |
+|  Via7  |       18       |        0       |
+|  Via8  |       18       |        0       |
+|  Via9  |       18       |        0       |
++--------+----------------+----------------+
+#% End route_special (date=12/09 09:34:49, total cpu=0:00:00.2, real=0:00:00.0, peak res=1543.0M, current mem=1529.2M)
+@file 130:
+@file 131:
+@file 132:
+@file 133:
+@file 134:
+@file 135:
+@file 136: # LAB 09 (down)
+@file 137:
+@file 138:
+@file 139: #-----------------------------------------------------------------------------
+@file 140: # Save Design: 01_power.enc
+@file 141: #-----------------------------------------------------------------------------
+@@file 142: write_db 01_power.enc
+slow_timing fast_timing
+#% Begin save design ... (date=12/09 09:34:49, mem=1530.1M)
+% Begin Save ccopt configuration ... (date=12/09 09:34:49, mem=1530.1M)
+% End Save ccopt configuration ... (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1531.5M, current mem=1531.5M)
+% Begin Save netlist data ... (date=12/09 09:34:49, mem=1531.5M)
+Writing Binary DB to 01_power.enc.tmp/somador.v.bin in single-threaded mode...
+% End Save netlist data ... (date=12/09 09:34:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1532.1M, current mem=1532.1M)
+Saving symbol-table file ...
+Saving congestion map file 01_power.enc.tmp/somador.route.congmap.gz ...
+% Begin Save AAE data ... (date=12/09 09:34:50, mem=1532.1M)
+Saving AAE Data ...
+% End Save AAE data ... (date=12/09 09:34:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1532.1M, current mem=1532.1M)
+Saving preference file 01_power.enc.tmp/gui.pref.tcl ...
+Saving mode setting ...
+Saving root attributes to be loaded post write_db ...
+Saving global file ...
+Saving root attributes to be loaded previous write_db ...
+% Begin Save floorplan data ... (date=12/09 09:34:50, mem=1535.7M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:01.0, peak res=1535.8M, current mem=1535.8M)
+Saving PG file 01_power.enc.tmp/somador.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Wed Dec  9 09:34:51 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1712.9M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=12/09 09:34:51, mem=1535.8M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1536.5M, current mem=1536.5M)
+% Begin Save routing data ... (date=12/09 09:34:51, mem=1536.5M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1712.9M) ***
+% End Save routing data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1536.6M, current mem=1536.6M)
+Saving property file 01_power.enc.tmp/somador.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1715.9M) ***
+% Begin Save power constraints data ... (date=12/09 09:34:51, mem=1538.0M)
+% End Save power constraints data ... (date=12/09 09:34:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1538.0M, current mem=1538.0M)
+rc_best rc_worst
+Generated self-contained design 01_power.enc.tmp
+#% End save design ... (date=12/09 09:34:51, total cpu=0:00:00.7, real=0:00:02.0, peak res=1566.4M, current mem=1539.9M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+@file 143:
+@file 144: #-----------------------------------------------------------------------------
+@file 145: # Placement
+@file 146: #-----------------------------------------------------------------------------
+@@file 147: set_db place_global_cong_effort high
+@@file 148: place_design -no_pre_place_opt
+*** placeDesign #1 [begin] : totSession cpu/real = 0:00:13.5/0:00:15.4 (0.9), mem = 1747.2M
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+*** Starting place_design default flow ***
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+Set Default Input Pin Transition as 1 ps.
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.2553712 path_group
+AAE_INFO: opIsDesignInPostRouteState() is 0
+AAE DB initialization (MEM=1806.02 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: somador
+# Design Mode: 45nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1817.54)
+Total number of fetched objects 44
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=1943.08 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1943.08 CPU=0:00:00.1 REAL=0:00:00.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Input Pin Transition as 0.1 ps.
+Set Default Net Load as 0.5 pF. 
+Deleted 0 physical inst  (cell - / prefix -).
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+*** Starting "NanoPlace(TM) placement v#6 (mem=1925.6M)" ...
+*** Build Buffered Sizing Timing Model
+(cpu=0:00:00.4 mem=1933.6M) ***
+*** Build Virtual Sizing Timing Model
+(cpu=0:00:00.5 mem=1933.6M) ***
+No user-set net weight.
+Net fanout histogram:
+2		: 42 (95.5%) nets
+3		: 0 (0.0%) nets
+4     -	14	: 2 (4.5%) nets
+15    -	39	: 0 (0.0%) nets
+40    -	79	: 0 (0.0%) nets
+80    -	159	: 0 (0.0%) nets
+160   -	319	: 0 (0.0%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 0 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 0 (0.0%) nets
+Options: timingDriven clkGateAware ignoreScan pinGuide congEffort=high gpeffort=medium 
+Scan chains were not defined.
+#std cell=17 (0 fixed + 17 movable) #buf cell=0 #inv cell=0 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=44 #term=104 #term/net=2.36, #fixedIo=0, #floatIo=0, #fixedPin=28, #floatPin=0
+stdCell: 17 single + 0 double + 0 multi
+Total standard cell length = 0.0834 (mm), area = 0.0001 (mm^2)
+Estimated cell power/ground rail width = 0.160 um
+Average module density = 0.745.
+Density for the design = 0.745.
+       = stdcell_area 417 sites (143 um^2) / alloc_area 560 sites (192 um^2).
+Pin Density = 0.1857.
+            = total # of pins 104 / total area 560.
+=== lastAutoLevel = 4 
+Clock gating cells determined by native netlist tracing.
+Iteration  1: Total net bbox = 4.484e+02 (2.41e+02 2.07e+02)
+              Est.  stn bbox = 4.582e+02 (2.44e+02 2.15e+02)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1946.7M
+Iteration  2: Total net bbox = 4.484e+02 (2.41e+02 2.07e+02)
+              Est.  stn bbox = 4.582e+02 (2.44e+02 2.15e+02)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1946.7M
+Iteration  3: Total net bbox = 4.001e+02 (2.18e+02 1.82e+02)
+              Est.  stn bbox = 4.105e+02 (2.20e+02 1.91e+02)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1948.1M
+Active setup views:
+    analysis_normal_slow_max
+Iteration  4: Total net bbox = 4.570e+02 (2.47e+02 2.10e+02)
+              Est.  stn bbox = 4.734e+02 (2.53e+02 2.21e+02)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1948.1M
+Iteration  5: Total net bbox = 4.813e+02 (2.62e+02 2.19e+02)
+              Est.  stn bbox = 4.988e+02 (2.67e+02 2.31e+02)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1948.1M
+Iteration  6: Total net bbox = 5.227e+02 (2.96e+02 2.27e+02)
+              Est.  stn bbox = 5.403e+02 (3.01e+02 2.40e+02)
+              cpu = 0:00:00.1 real = 0:00:01.0 mem = 1948.1M
+*** cost = 5.227e+02 (2.96e+02 2.27e+02) (cpu for global=0:00:00.1) real=0:00:01.0***
+Info: 0 clock gating cells identified, 0 (on average) moved 0/1
+Solver runtime cpu: 0:00:00.0 real: 0:00:00.0
+Core Placement runtime cpu: 0:00:00.0 real: 0:00:01.0
+**WARN: (IMPSP-9025):	No scan chain specified/traced.
+Type 'man IMPSP-9025' for more detail.
+*** Starting place_detail (0:00:14.9 mem=1948.1M) ***
+Total net bbox length = 5.227e+02 (2.955e+02 2.271e+02) (ext = 3.606e+02)
+Move report: Detail placement moves 17 insts, mean move: 1.75 um, max move: 7.79 um 
+	Max move on inst (sum_temp_reg[6]): (12.37, 7.67) --> (5.40, 6.84)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 1973.1MB
+Summary Report:
+Instances move: 17 (out of 17 movable)
+Instances flipped: 0
+Mean displacement: 1.75 um
+Max displacement: 7.79 um (Instance: sum_temp_reg[6]) (12.366, 7.665) -> (5.4, 6.84)
+	Length: 33 sites, height: 1 rows, site name: CoreSite, cell type: DFFRHQX8
+Total net bbox length = 5.247e+02 (2.977e+02 2.270e+02) (ext = 3.624e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 1973.1MB
+*** Finished place_detail (0:00:14.9 mem=1973.1M) ***
+*** End of Placement (cpu=0:00:00.7, real=0:00:01.0, mem=1973.1M) ***
+default core: bins with density > 0.750 =  0.00 % ( 0 / 1 )
+Density distribution unevenness ratio = 0.000%
+*** Free Virtual Timing Model ...(mem=1973.1M)
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   final
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   global_place
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.2553712 path_group
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: somador
+# Design Mode: 45nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1974.1)
+Total number of fetched objects 44
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=1997.8 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1997.8 CPU=0:00:00.0 REAL=0:00:00.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Info: Disable timing driven in postCTS congRepair.
+
+Starting congRepair ...
+[NR-eGR] Track table information for default rule: 
+[NR-eGR] Metal1 has single uniform track structure
+[NR-eGR] Metal2 has single uniform track structure
+[NR-eGR] Metal3 has single uniform track structure
+[NR-eGR] Metal4 has single uniform track structure
+[NR-eGR] Metal5 has single uniform track structure
+[NR-eGR] Metal6 has single uniform track structure
+[NR-eGR] Metal7 has single uniform track structure
+[NR-eGR] Metal8 has single uniform track structure
+[NR-eGR] Metal9 has single uniform track structure
+[NR-eGR] Metal10 has single uniform track structure
+[NR-eGR] Metal11 has single uniform track structure
+[NR-eGR] Read 699 PG shapes
+[NR-eGR] Read 0 clock shapes
+[NR-eGR] Read 0 other shapes
+[NR-eGR] #Routing Blockages  : 0
+[NR-eGR] #Instance Blockages : 0
+[NR-eGR] #PG Blockages       : 699
+[NR-eGR] #Halo Blockages     : 0
+[NR-eGR] #Boundary Blockages : 0
+[NR-eGR] #Clock Blockages    : 0
+[NR-eGR] #Other Blockages    : 0
+[NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[NR-eGR] Read 44 nets ( ignored 0 )
+[NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[NR-eGR] ============ Routing rule table ============
+[NR-eGR] Rule id: 0  Nets: 44
+[NR-eGR] ========================================
+[NR-eGR] 
+[NR-eGR] Layer group 1: route 44 net(s) in layer range [2, 11]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 5.027400e+02um
+[NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[NR-eGR]                        OverCon            
+[NR-eGR]                         #Gcell     %Gcell
+[NR-eGR]        Layer             (1-0)    OverCon
+[NR-eGR] ----------------------------------------------
+[NR-eGR]  Metal1 ( 1)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal2 ( 2)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal3 ( 3)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal4 ( 4)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal5 ( 5)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal6 ( 6)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal7 ( 7)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal8 ( 8)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal9 ( 9)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] Metal10 (10)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] Metal11 (11)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] ----------------------------------------------
+[NR-eGR]        Total         0( 0.00%)   ( 0.00%) 
+[NR-eGR] 
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+Early Global Route congestion estimation runtime: 0.07 seconds, mem = 1996.3M
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+Skipped repairing congestion.
+[NR-eGR]                  Length (um)  Vias 
+[NR-eGR] -----------------------------------
+[NR-eGR]  Metal1   (1H)             0   104 
+[NR-eGR]  Metal2   (2V)           221   148 
+[NR-eGR]  Metal3   (3H)           305     4 
+[NR-eGR]  Metal4   (4V)            28     0 
+[NR-eGR]  Metal5   (5H)             0     0 
+[NR-eGR]  Metal6   (6V)             0     0 
+[NR-eGR]  Metal7   (7H)             0     0 
+[NR-eGR]  Metal8   (8V)             0     0 
+[NR-eGR]  Metal9   (9H)             0     0 
+[NR-eGR]  Metal10  (10V)            0     0 
+[NR-eGR]  Metal11  (11H)            0     0 
+[NR-eGR] -----------------------------------
+[NR-eGR]           Total          554   256 
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total half perimeter of net bounding box: 525um
+[NR-eGR] Total length: 554um, number of vias: 256
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total eGR-routed clock nets wire length: 33um, number of vias: 25
+[NR-eGR] --------------------------------------------------------------------------
+Early Global Route wiring runtime: 0.00 seconds, mem = 1996.3M
+Tdgp not successfully inited but do clear! skip clearing
+End of congRepair (cpu=0:00:00.0, real=0:00:00.0)
+*** Finishing place_design default flow ***
+***** Total cpu  0:0:2
+***** Total real time  0:0:3
+**place_design ... cpu = 0: 0: 2, real = 0: 0: 3, mem = 1929.3M **
+Tdgp not successfully inited but do clear! skip clearing
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPDC-1629           2  The default delay limit was set to %d. T...
+WARNING   IMPSP-9025           1  No scan chain specified/traced.          
+*** Message Summary: 3 warning(s), 0 error(s)
+
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   final
+UM: Running design category ...
+------------------------------------------------------------
+	Current design flip-flop statistics
+
+Single-Bit FF Count          :            9
+Multi-Bit FF Count           :            0
+Total Bit Count              :            9
+Total FF Count               :            9
+Bits Per Flop                :        1.000
+Total Clock Pin Cap(FF)      :        1.872
+Multibit Conversion Ratio(%) :         0.00
+------------------------------------------------------------
+------------------------------------------------------------
+            Multi-bit cell usage statistics
+
+------------------------------------------------------------
+============================================================
+Sequential Multibit cells usage statistics
+------------------------------------------------------------
+            Not Merged-bits         Merged-bits     Multibit Conversion %     Bits Per Flop
+------------------------------------------------------------
+-FlipFlops                9                    0        0.00                    1.00
+------------------------------------------------------------
+
+------------------------------------------------------------
+Seq_Mbit libcell              Bitwidth        Count
+------------------------------------------------------------
+Total 0
+============================================================
+------------------------------------------------------------
+Category            Num of Insts Rejected     Reasons
+------------------------------------------------------------
+------------------------------------------------------------
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:          15.18             27                                      place_design
+*** placeDesign #1 [finish] : cpu/real = 0:00:01.7/0:00:02.8 (0.6), totSession cpu/real = 0:00:15.2/0:00:18.2 (0.8), mem = 1933.3M
+@@file 149: get_db extract_rc_engine
+@@file 150: set_db opt_enable_podv2_clock_opt_flow false
+**ERROR: (IMPDBTCL-247):	'opt_enable_podv2_clock_opt_flow' is not a recognized object or root attribute. Run 'help root:' to get a list of all root attributes, or 'man get_db' for more information about accessing objects and attributes.
+**ERROR: (IMPSE-110):	File '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl' line 150: errors out.
+#@ End verbose source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl
+**ERROR: (IMPSYT-6692):	Invalid return code while executing '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl' was returned and script processing was stopped. Review the following error in '/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl' then restart.
+Error info: /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl: 
+    while executing
+"set_db opt_enable_podv2_clock_opt_flow false"
+    (file "/home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl" line 150)
+    invoked from within
+"::se_source_orig /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel [concat ::se_source_orig $args]"
+    invoked from within
+"if {[::SE::source_verbose_file_state $file_name] == 1} {
+              ::SE::source_verbose_start $file_name
+              set st [uplevel [concat ::s..."
+    invoked from within
+"if {$useTclVerbose} {
+          # use tcl internal method
+          set st ""
+          if {[::SE::source_verbose_file_state $file_name] == 1} {
+     ..."
+    invoked from within
+"if {$largeFile == 1} {
+    if {$enableVerbose == 0 && [::SE::isEchoFile] == 1} {
+      $putCmd "Sourcing $file_name"
+    }
+    set st [uplevel [concat..."
+    (procedure "source" line 157)
+    invoked from within
+"source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl"
+    invoked from within
+"::se::run_command_from_console "source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl""
+    invoked from within
+"eval_novus {::se::run_command_from_console "source /home/aluno/njr/CI-inovador/projeto-fisico/lab9/lab09/somador/backend/layout/scripts/layout.tcl"}"
+    (in namespace inscope "::" script line 1)
+    invoked from within
+"namespace inscope :: eval_novus "::se::run_command_from_console \"source $fileName\""".
+@innovus 2> 

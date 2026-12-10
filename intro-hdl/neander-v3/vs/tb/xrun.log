@@ -1,0 +1,33 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 20, 2026 at 10:05:45 -03
+xrun
+	-64bit
+	tb.sv
+	../scr/top_level.sv
+file: ../scr/top_level.sv
+`include "time_reg.sv"
+                     |
+xmvlog: *E,COFILX (../scr/top_level.sv,1|21): cannot open include file 'time_reg.sv'.
+`include "RDM.sv"
+                |
+xmvlog: *E,COFILX (../scr/top_level.sv,2|16): cannot open include file 'RDM.sv'.
+`include "REM.sv"
+                |
+xmvlog: *E,COFILX (../scr/top_level.sv,3|16): cannot open include file 'REM.sv'.
+`include "AC.sv"
+               |
+xmvlog: *E,COFILX (../scr/top_level.sv,4|15): cannot open include file 'AC.sv'.
+`include "pc.sv"
+               |
+xmvlog: *E,COFILX (../scr/top_level.sv,5|15): cannot open include file 'pc.sv'.
+`include "./memory.sv"
+                     |
+xmvlog: *E,COFILX (../scr/top_level.sv,6|21): cannot open include file './memory.sv'.
+`include "ula.sv"
+                |
+xmvlog: *E,COFILX (../scr/top_level.sv,7|16): cannot open include file 'ula.sv'.
+`include "controler.sv"
+                      |
+xmvlog: *E,COFILX (../scr/top_level.sv,8|22): cannot open include file 'controler.sv'.
+xrun: *E,VLGERR: An error occurred during parsing.  Review the log file for errors with the code *E and fix those identified problems to proceed.  Exiting with code (status 1).
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 20, 2026 at 10:05:45 -03  (total: 00:00:00)

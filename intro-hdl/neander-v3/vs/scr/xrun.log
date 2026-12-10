@@ -1,0 +1,97 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 20, 2026 at 10:30:44 -03
+xrun
+	-64bit
+	../tb/tb.sv
+	top_level.sv
+Recompiling... reason: file './memory.sv' is newer than expected.
+	expected: Wed Nov 18 08:29:09 2026
+	actual:   Fri Nov 20 10:30:43 2026
+file: top_level.sv
+	module worklib.memory:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb:sv <0x651d7ed2>
+			streams:  11, words: 11260
+		worklib.memory:sv <0x581816ce>
+			streams:   4, words:  2064
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                10      10
+		Registers:              73      73
+		Scalar wires:           71       -
+		Vectored wires:         36       -
+		Always blocks:          12      12
+		Initial blocks:          4       4
+		Cont. assignments:      26      40
+		Pseudo assignments:     40       -
+		Process Clocks:          8       2
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb:sv
+Loading snapshot worklib.tb:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ../tb/tb.sv, line = 30, pos = 12
+           Scope: tb
+            Time: 0 FS + 0
+
+mem[0] = 20  mem[80] = 06
+   20 ns | PC=00 AC=00 N=0 Z=0
+  100 ns | PC=02 AC=06 N=0 Z=0
+  180 ns | PC=04 AC=05 N=0 Z=0
+  260 ns | PC=06 AC=05 N=0 Z=0
+  340 ns | PC=08 AC=08 N=0 Z=0
+  420 ns | PC=0a AC=06 N=0 Z=0
+  500 ns | PC=0c AC=06 N=0 Z=0
+  580 ns | PC=0e AC=07 N=0 Z=0
+  660 ns | PC=10 AC=04 N=0 Z=0
+  740 ns | PC=12 AC=04 N=0 Z=0
+  820 ns | PC=14 AC=03 N=0 Z=0
+  900 ns | PC=16 AC=00 N=0 Z=1
+  980 ns | PC=18 AC=00 N=0 Z=1
+ 1060 ns | PC=1a AC=07 N=0 Z=0
+ 1140 ns | PC=1c AC=05 N=0 Z=0
+ 1220 ns | PC=1e AC=05 N=0 Z=0
+ 1300 ns | PC=20 AC=09 N=0 Z=0
+ 1380 ns | PC=22 AC=08 N=0 Z=0
+ 1460 ns | PC=24 AC=08 N=0 Z=0
+ 1540 ns | PC=26 AC=01 N=0 Z=0
+ 1620 ns | PC=28 AC=ff N=1 Z=0
+ 1700 ns | PC=2a AC=ff N=1 Z=0
+ 1780 ns | PC=2c AC=04 N=0 Z=0
+ 1860 ns | PC=2e AC=03 N=0 Z=0
+ 1940 ns | PC=30 AC=03 N=0 Z=0
+ 2020 ns | PC=32 AC=08 N=0 Z=0
+ 2100 ns | PC=34 AC=05 N=0 Z=0
+ 2180 ns | PC=36 AC=05 N=0 Z=0
+
+===== MEMORIA (hex) =====
+     00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+00000000:  20 80 70 89 10 80 20 81 70 8a 10 81 20 82 70 8b 
+00000010:  10 82 20 83 70 8c 10 83 20 84 70 8d 10 84 20 85 
+00000020:  70 8e 10 85 20 86 70 8f 10 86 20 87 70 90 10 87 
+00000030:  20 88 70 91 10 88 f0 xx xx xx xx xx xx xx xx xx 
+00000040:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+00000050:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+00000060:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+00000070:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+00000080:  05 06 04 00 05 08 ff 03 05 01 02 03 03 02 01 02 
+00000090:  01 03 xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+000000a0:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+000000b0:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+000000c0:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+000000d0:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+000000e0:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+000000f0:  xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx xx 
+Simulation complete via $finish(1) at time 2380 NS + 0
+../tb/tb.sv:52     $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 20, 2026 at 10:30:45 -03  (total: 00:00:01)

@@ -1,0 +1,1 @@
+xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv

@@ -1,0 +1,61 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 24, 2026 at 13:57:33 -03
+xrun
+	-64bit
+	tb_dec_i2c.sv
+	dec_i2c3.sv
+	-access rw
+	-gui
+file: tb_dec_i2c.sv
+	module worklib.tb_dec_i2c:sv
+		errors: 0, warnings: 0
+file: dec_i2c3.sv
+	module worklib.dec_i2c:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_dec_i2c
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.dec_i2c:sv <0x5b6921de>
+			streams:  14, words:  6642
+		worklib.tb_dec_i2c:sv <0x1d57c91b>
+			streams:  24, words: 21860
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              36      36
+		Scalar wires:           11       -
+		Vectored wires:          4       -
+		Always blocks:           9       9
+		Initial blocks:          8       8
+		Cont. assignments:       1       1
+		Pseudo assignments:     10       -
+		Process Clocks:          3       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_dec_i2c:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_dec_i2c.clk tb_dec_i2c.reset tb_dec_i2c.scl tb_dec_i2c.sda tb_dec_i2c.escrita tb_dec_i2c.endereco_local tb_dec_i2c.endereco_recebido tb_dec_i2c.erros tb_dec_i2c.escrita_cnt tb_dec_i2c.operacao tb_dec_i2c.pronto tb_dec_i2c.stop tb_dec_i2c.stop_cnt
+Created probe 1
+xcelium> run
+[OK?] escrita no endereco local: addr=1100100 op=0 escritas=1
+[OK?] leitura no endereco local: addr=1100100 op=1 escritas=0
+[OK?] escrita em outro endereco: addr=1010101 op=0 escritas=0
+[OK?] escrita no endereco local (2): addr=1100100 op=0 escritas=1
+[OK] pronto=0 ignorou a transacao
+=== TESTE CONCLUIDO SEM ERROS ===
+Simulation complete via $finish(1) at time 12350 NS + 0
+./tb_dec_i2c.sv:128         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 24, 2026 at 16:29:49 -03  (total: 02:32:16)

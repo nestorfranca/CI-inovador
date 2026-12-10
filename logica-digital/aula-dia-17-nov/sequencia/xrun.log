@@ -1,0 +1,101 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 19, 2026 at 16:47:36 -03
+xrun
+	-64bit
+	tb.sv
+	seq_a_b.sv
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_moduleName
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.moduleName:sv <0x30980521>
+			streams:   4, words:  2693
+		worklib.tb_moduleName:sv <0x2eb5f219>
+			streams:  21, words: 19293
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              20      20
+		Scalar wires:           10       -
+		Always blocks:           5       5
+		Initial blocks:          8       8
+		Cont. assignments:       1       2
+		Pseudo assignments:      6       -
+		Process Clocks:          1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_moduleName:sv
+Loading snapshot worklib.tb_moduleName:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb.sv, line = 48, pos = 16
+           Scope: tb_moduleName
+            Time: 0 FS + 0
+
+[360000] seq_b
+[370000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[370000] seq_b
+[380000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[380000] seq_b
+[390000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[390000] seq_b
+[400000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[400000] seq_b
+[410000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[410000] seq_b
+[420000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[420000] seq_b
+[430000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[430000] seq_b
+[440000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[440000] seq_b
+[450000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[450000] seq_b
+[460000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[460000] seq_b
+[470000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[470000] seq_b
+[480000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[480000] seq_b
+[490000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[490000] seq_b
+[500000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[500000] seq_b
+[510000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[510000] seq_b
+[520000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[520000] seq_b
+[730000] seq_a
+[740000] ERRO: seq_a=1 seq_b=0 (esp 0 0)
+[740000] seq_a
+[750000] ERRO: seq_a=1 seq_b=0 (esp 0 0)
+[750000] seq_a
+[1600000] seq_b
+[1610000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1610000] seq_b
+[1620000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1620000] seq_b
+[1630000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1630000] seq_b
+[1640000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1640000] seq_b
+[1650000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1650000] seq_b
+[1660000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1660000] seq_b
+[1670000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1670000] seq_b
+[1680000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1680000] seq_b
+[1690000] ERRO: seq_a=0 seq_b=1 (esp 0 0)
+[1690000] seq_b
+seq_a: 3 pulso(s) (esp 1) | seq_b: 27 pulso(s) (esp 2)
+FALHOU: 27 erro(s)
+Simulation complete via $finish(1) at time 1690 NS + 0
+./tb.sv:79         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 19, 2026 at 16:47:44 -03  (total: 00:00:08)

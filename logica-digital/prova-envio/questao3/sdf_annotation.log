@@ -1,0 +1,29 @@
+======================================================================
+
+Annotating SDF timing data:
+  Compiled SDF file:     decodificador_uart_gates.sdf.X
+  Log file:              sdf_annotation.log
+  Backannotation scope:  tb_decodificador_uart.dec_inst
+  Configuration file:    
+  MTM control:           MAXIMUM
+  Scale factors:         
+  Scale type:            
+
+Time units: 1ps
+
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 26>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 68>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 88>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 122>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 146>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 170>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 194>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 248>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 270>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 290>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 314>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 336>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 388>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 468>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 594>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 638>.

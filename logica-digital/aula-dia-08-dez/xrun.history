@@ -1,2 +1,22 @@
 #e1(08Dec2026:09:13:43): source ./xcelium.d/env.d/env.history.08Dec2026_09_13_43
 s1(08Dec2026:09:13:43):  xrun -gui -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv 
+#e2(10Dec2026:08:47:00): source ./xcelium.d/env.d/env.history.10Dec2026_08_47_00
+s2(10Dec2026:08:47:00):  xrun -gui -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv 
+#e3(10Dec2026:08:47:42): source ./xcelium.d/env.d/env.history.10Dec2026_08_47_42
+s3(10Dec2026:08:47:42):  xrun -gui -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv 
+#e4(10Dec2026:08:49:57): source ./xcelium.d/env.d/env.history.10Dec2026_08_49_57
+s4(10Dec2026:08:49:57):  xrun -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv -top tbtb_design_multiplexa_sram 
+#e5(10Dec2026:08:50:08): source ./xcelium.d/env.d/env.history.10Dec2026_08_50_08
+s5(10Dec2026:08:50:08):  xrun -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv -top tb_design_multiplexa_sram 
+#e6(10Dec2026:08:51:12): source ./xcelium.d/env.d/env.history.10Dec2026_08_51_12
+s6(10Dec2026:08:51:12):  xrun -64bit tb_design_multiplexa_sram.sv SPRAM256X8.v design_multiplexa_sram.sv 
+#e7(10Dec2026:08:53:05): source ./xcelium.d/env.d/env.history.10Dec2026_08_53_05
+s7(10Dec2026:08:53:05):  xrun -64bit tb_design_multiplexa_sram.sv SPRAM256X8.v design_multiplexa_sram.sv -notimingchecks 
+#e8(10Dec2026:08:54:56): source ./xcelium.d/env.d/env.history.10Dec2026_08_54_56
+s8(10Dec2026:08:54:56):  xrun -timescale 1ns/10ps -access +rw SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv -l prof.log 
+#e9(10Dec2026:08:55:23): source ./xcelium.d/env.d/env.history.10Dec2026_08_55_23
+s9(10Dec2026:08:55:23):  xrun -gui -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv 
+#e10(10Dec2026:09:04:10): source ./xcelium.d/env.d/env.history.10Dec2026_09_04_10
+s10(10Dec2026:09:04:10):  xrun -64bit SPRAM256X8.v tb.sv sram-ava3.sv -access rw -gui 
+#e11(10Dec2026:09:06:42): source ./xcelium.d/env.d/env.history.10Dec2026_09_06_42
+s11(10Dec2026:09:06:42):  xrun -timescale 1ns/10ps -linedebug -access +rw -input restore.tcl SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv -tcl -nolog -nocopyright -neverwarn 

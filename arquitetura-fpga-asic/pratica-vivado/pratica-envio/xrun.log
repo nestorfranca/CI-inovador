@@ -1,0 +1,82 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 10, 2026 at 16:43:23 -03
+xrun
+	-64bit
+	tb.sv
+	ula.sv
+file: tb.sv
+	module worklib.testbench:sv
+		errors: 0, warnings: 0
+file: ula.sv
+	module worklib.lab_final:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		testbench
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.lab_final:sv <0x660194d6>
+			streams:   2, words:  2819
+		worklib.testbench:sv <0x7e459492>
+			streams:   2, words:  9524
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              21      21
+		Scalar wires:            2       -
+		Vectored wires:          4       -
+		Always blocks:           1       1
+		Initial blocks:          1       1
+		Cont. assignments:       1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.testbench:sv
+Loading snapshot worklib.testbench:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb.sv, line = 59, pos = 12
+           Scope: testbench
+            Time: 0 FS + 0
+
+op  | A  | B  | resultado                  | conferencia
+----+----+----+----------------------------+------------
+ 000 | 0f | 01 | res=10 c=0 z=0 | PASSOU
+ 000 | 01 | 0f | res=10 c=0 z=0 | PASSOU
+ 000 | ff | 01 | res=00 c=1 z=1 | PASSOU
+ 000 | 05 | 05 | res=0a c=0 z=0 | PASSOU
+ 001 | 0f | 01 | res=0e c=0 z=0 | PASSOU
+ 001 | 01 | 0f | res=f2 c=1 z=0 | PASSOU
+ 001 | ff | 01 | res=fe c=0 z=0 | PASSOU
+ 001 | 05 | 05 | res=00 c=0 z=1 | PASSOU
+ 010 | 0f | 01 | res=01 c=0 z=0 | PASSOU
+ 010 | 01 | 0f | res=01 c=0 z=0 | PASSOU
+ 010 | ff | 01 | res=01 c=0 z=0 | PASSOU
+ 010 | 05 | 05 | res=05 c=0 z=0 | PASSOU
+ 011 | 0f | 01 | res=0f c=0 z=0 | PASSOU
+ 011 | 01 | 0f | res=0f c=0 z=0 | PASSOU
+ 011 | ff | 01 | res=ff c=0 z=0 | PASSOU
+ 011 | 05 | 05 | res=05 c=0 z=0 | PASSOU
+ 100 | 0f | 01 | res=0e c=0 z=0 | PASSOU
+ 100 | 01 | 0f | res=0e c=0 z=0 | PASSOU
+ 100 | ff | 01 | res=fe c=0 z=0 | PASSOU
+ 100 | 05 | 05 | res=00 c=0 z=1 | PASSOU
+ 101 | 0f | 01 | res=f0 c=0 z=0 | PASSOU
+ 101 | 01 | 0f | res=fe c=0 z=0 | PASSOU
+ 101 | ff | 01 | res=00 c=0 z=1 | PASSOU
+ 101 | 05 | 05 | res=fa c=0 z=0 | PASSOU
+ 110 | 0f | 01 | res=1e c=0 z=0 | PASSOU
+ 110 | 01 | 0f | res=02 c=0 z=0 | PASSOU
+ 110 | ff | 01 | res=fe c=1 z=0 | PASSOU
+ 110 | 05 | 05 | res=0a c=0 z=0 | PASSOU
+ 111 | 0f | 01 | res=0f c=0 z=0 | PASSOU
+ 111 | 01 | 0f | res=01 c=0 z=0 | PASSOU
+ 111 | ff | 01 | res=ff c=0 z=0 | PASSOU
+ 111 | 05 | 05 | res=05 c=0 z=0 | PASSOU
+Todos os testes PASSARAM (dirigidos + varredura completa)
+Simulation complete via $finish(1) at time 524320 NS + 0
+./tb.sv:88     $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 10, 2026 at 16:43:25 -03  (total: 00:00:02)

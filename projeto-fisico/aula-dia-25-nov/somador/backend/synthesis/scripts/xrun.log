@@ -1,0 +1,21 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 02, 2026 at 14:47:17 -03
+xrun
+	-clean
+	-timescale 1ns/10ps
+	-mess
+	-64bit
+	-v200x
+	-v93
+	-iocondsort
+	/pdks/gpdk045_v_6_0/gsclib045_all_v4_4/gsclib045/verilog/slow_vdd1v0_basicCells.v
+	/home/aluno/njr/CI-inovador/projeto-fisico-aula-dia-25-nov/somador/backend/synthesis/deliverables/somador.v
+	Util_package.vhd
+	somador_tb.vhd
+	-top somador_tb
+	-access +rwc
+	+gui
+xrun: *E,FILEMIS: Cannot find the provided file /home/aluno/njr/CI-inovador/projeto-fisico-aula-dia-25-nov/somador/backend/synthesis/deliverables/somador.v.
+xrun: *E,FILEMIS: Cannot find the provided file Util_package.vhd.
+xrun: *E,FILEMIS: Cannot find the provided file somador_tb.vhd.
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 02, 2026 at 14:47:18 -03  (total: 00:00:01)

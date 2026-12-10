@@ -28,3 +28,5 @@ s13(09Dec2026:20:01:36):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/
 s14(09Dec2026:20:01:44):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
 #e15(09Dec2026:20:02:27): source ./xcelium.d/env.d/env.history.09Dec2026_20_02_27
 s15(09Dec2026:20:02:27):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e16(10Dec2026:08:34:22): source ./xcelium.d/env.d/env.history.10Dec2026_08_34_22
+s16(10Dec2026:08:34:22):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 

@@ -24,8 +24,6 @@ reg [7:0] prox_q_b;
 
 reg [3:0] estado_atual, prox_estado;	// cada bit é uma operação
 
-
-
 always_comb
 	if(reset)
 		begin

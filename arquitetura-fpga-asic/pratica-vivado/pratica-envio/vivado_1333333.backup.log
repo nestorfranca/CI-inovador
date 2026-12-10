@@ -1,0 +1,36 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Nov 11 10:33:55 2026
+# Process ID         : 1333333
+# Current directory  : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio
+# Command line       : vivado
+# Log file           : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.log
+# Journal file       : /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 2500.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 40781 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/aluno/njr/CI-inovador/arquitetura-fpga-asic/pratica-vivado/pratica-envio/ula/ula.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/Tools/vivado/2026.1/data/ip'.
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 11 13:54:31 2026...

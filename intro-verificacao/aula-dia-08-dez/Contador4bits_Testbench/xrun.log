@@ -1,0 +1,101 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 08, 2026 at 15:29:50 -03
+xrun
+	-64bit
+	tb_counter4_assertions.sv
+	counter4.sv
+file: tb_counter4_assertions.sv
+	module worklib.tb_counter_assertions:sv
+		errors: 0, warnings: 0
+file: counter4.sv
+	module worklib.counter:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_counter_assertions
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.counter:sv <0x69477114>
+			streams:   2, words:   420
+		worklib.tb_counter_assertions:sv <0x4b0fa70c>
+			streams:  30, words: 26357
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              33      33
+		Scalar wires:            2       -
+		Vectored wires:          2       -
+		Named events:            7       7
+		Always blocks:          23      23
+		Initial blocks:         10      10
+		Pseudo assignments:      3       -
+		Assertions:              7       7
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_counter_assertions:sv
+Loading snapshot worklib.tb_counter_assertions:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb_counter4_assertions.sv, line = 71, pos = 16
+           Scope: tb_counter_assertions
+            Time: 0 FS + 0
+
+Tempo=0 ns clk=0 rstn=0 out= x
+Tempo=5 ns clk=1 rstn=0 out= 0
+Tempo=10 ns clk=0 rstn=0 out= 0
+Tempo=15 ns clk=1 rstn=0 out= 0
+Tempo=20 ns clk=0 rstn=1 out= 0
+Tempo=25 ns clk=1 rstn=1 out= 1
+Tempo=30 ns clk=0 rstn=1 out= 1
+Tempo=35 ns clk=1 rstn=1 out= 2
+Tempo=40 ns clk=0 rstn=1 out= 2
+Tempo=45 ns clk=1 rstn=1 out= 3
+Tempo=50 ns clk=0 rstn=1 out= 3
+Tempo=55 ns clk=1 rstn=1 out= 4
+Tempo=60 ns clk=0 rstn=1 out= 4
+Tempo=65 ns clk=1 rstn=1 out= 5
+Tempo=70 ns clk=0 rstn=1 out= 5
+Tempo=75 ns clk=1 rstn=1 out= 6
+Tempo=80 ns clk=0 rstn=1 out= 6
+Tempo=85 ns clk=1 rstn=1 out= 7
+Tempo=90 ns clk=0 rstn=1 out= 7
+Tempo=95 ns clk=1 rstn=1 out= 8
+Tempo=100 ns clk=0 rstn=1 out= 8
+Tempo=105 ns clk=1 rstn=1 out= 9
+Tempo=110 ns clk=0 rstn=1 out= 9
+Tempo=115 ns clk=1 rstn=1 out=10
+Tempo=120 ns clk=0 rstn=1 out=10
+Tempo=125 ns clk=1 rstn=1 out=11
+Tempo=130 ns clk=0 rstn=1 out=11
+Tempo=135 ns clk=1 rstn=1 out=12
+Tempo=140 ns clk=0 rstn=1 out=12
+Tempo=145 ns clk=1 rstn=1 out=13
+Tempo=150 ns clk=0 rstn=1 out=13
+Tempo=155 ns clk=1 rstn=1 out=14
+Tempo=160 ns clk=0 rstn=1 out=14
+Tempo=165 ns clk=1 rstn=1 out=15
+Tempo=170 ns clk=0 rstn=1 out=15
+Tempo=175 ns clk=1 rstn=1 out= 0
+Tempo=180 ns clk=0 rstn=1 out= 0
+Tempo=185 ns clk=1 rstn=1 out= 1
+Tempo=190 ns clk=0 rstn=1 out= 1
+Tempo=195 ns clk=1 rstn=1 out= 2
+Tempo=200 ns clk=0 rstn=0 out= 2
+Tempo=205 ns clk=1 rstn=0 out= 0
+Tempo=210 ns clk=0 rstn=0 out= 0
+Tempo=215 ns clk=1 rstn=0 out= 0
+Tempo=220 ns clk=0 rstn=1 out= 0
+Tempo=225 ns clk=1 rstn=1 out= 1
+Tempo=230 ns clk=0 rstn=1 out= 1
+Tempo=235 ns clk=1 rstn=1 out= 2
+Tempo=240 ns clk=0 rstn=1 out= 2
+Tempo=245 ns clk=1 rstn=1 out= 3
+Tempo=250 ns clk=0 rstn=1 out= 3
+Tempo=255 ns clk=1 rstn=1 out= 4
+Simulation complete via $finish(1) at time 256 NS + 0
+./tb_counter4_assertions.sv:90         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 08, 2026 at 15:29:52 -03  (total: 00:00:02)

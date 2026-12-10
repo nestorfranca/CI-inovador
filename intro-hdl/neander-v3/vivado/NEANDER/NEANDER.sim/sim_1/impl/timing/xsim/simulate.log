@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+    6 ns | led = 0
+  386 ns | led = 1
+fim: led = 1
+$finish called at time : 504 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 24

@@ -1,0 +1,21 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 09, 2026 at 16:37:09 -03
+xrun
+	-64bit
+	tb.sv
+	somador.sv
+Recompiling... reason: file './tb.sv' is newer than expected.
+	expected: Mon Nov  9 16:29:39 2026
+	actual:   Mon Nov  9 16:37:08 2026
+file: tb.sv
+	module worklib.tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb
+        $dumpvars(0, somador_test);
+                                |
+xmelab: *E,CUVUNF (./tb.sv,14|32): Hierarchical name component lookup failed for 'somador_test' at 'tb'.
+xrun: *E,ELBERR: Error (*E) or soft error (*SE) occurred during elaboration (status 1), exiting.
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 09, 2026 at 16:37:10 -03  (total: 00:00:01)

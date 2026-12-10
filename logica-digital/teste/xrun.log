@@ -1,0 +1,170 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 10, 2026 at 08:57:04 -03
+xrun
+	-gui
+	-timescale 1ns/10ps
+	-linedebug
+	-access +rw
+	-input restore.tcl
+	SPRAM256X8.v
+	design_multiplexa_sram.sv
+	tb_design_multiplexa_sram.sv
+xrun: *W,BADPRF: The -linedebug option may have an adverse performance impact.
+file: SPRAM256X8.v
+	module worklib.SPRAM256X8_tmax:v
+		errors: 0, warnings: 0
+	primitive worklib.SPRAM256X8_DFF:v
+		errors: 0, warnings: 0
+	module worklib.SPRAM256X8:v
+		errors: 0, warnings: 0
+file: design_multiplexa_sram.sv
+	module worklib.design_multiplexa_sram:sv
+		errors: 0, warnings: 0
+file: tb_design_multiplexa_sram.sv
+	module worklib.tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.SPRAM256X8_tmax:v <0x3184bd7c>
+			streams:  10, words:  7084
+		worklib.SPRAM256X8:v <0x799aa3b7>
+			streams:  11, words: 14855
+		worklib.design_multiplexa_sram:sv <0x75325ea1>
+			streams:  12, words: 12279
+		worklib.tb:sv <0x74ace3f3>
+			streams:  21, words: 35780
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                  Instances  Unique
+		Modules:                  4       4
+		UDPs:                     3       1
+		Primitives:              48       7
+		Timing outputs:           8       1
+		Registers:               34      35
+		Scalar wires:            35       -
+		Expanded wires:          48       6
+		Always blocks:            8       8
+		Initial blocks:          10      10
+		Parallel blocks:          1       1
+		Pseudo assignments:      30       -
+		Timing checks:           76      21
+		Simulation timescale:  10ps
+	Writing initial simulation snapshot: worklib.tb:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> 
+xcelium> # XM-Sim Command File
+xcelium> # TOOL:	xmsim	22.09-s001
+xcelium> #
+xcelium> #
+xcelium> # You can restore this configuration with:
+xcelium> #
+xcelium> #      xrun -timescale 1ns/10ps -linedebug -access +rw SPRAM256X8.v design_multiplexa_sram.sv tb_design_multiplexa_sram.sv -s -input restore.tcl
+xcelium> #
+xcelium> 
+xcelium> set tcl_prompt1 {puts -nonewline "xcelium> "}
+puts -nonewline "xcelium> "
+xcelium> set tcl_prompt2 {puts -nonewline "> "}
+puts -nonewline "> "
+xcelium> set vlog_format %h
+%h
+xcelium> set vhdl_format %v
+%v
+xcelium> set real_precision 6
+6
+xcelium> set display_unit auto
+auto
+xcelium> set time_unit module
+module
+xcelium> set heap_garbage_size -200
+-200
+xcelium> set heap_garbage_time 0
+0
+xcelium> set assert_report_level note
+note
+xcelium> set assert_stop_level error
+error
+xcelium> set autoscope yes
+yes
+xcelium> set assert_1164_warnings yes
+yes
+xcelium> set pack_assert_off {}
+xcelium> set severity_pack_assert_off {note warning}
+note warning
+xcelium> set assert_output_stop_level failed
+failed
+xcelium> set tcl_debug_level 0
+0
+xcelium> set relax_path_name 1
+1
+xcelium> set vhdl_vcdmap XX01ZX01X
+XX01ZX01X
+xcelium> set intovf_severity_level ERROR
+ERROR
+xcelium> set probe_screen_format 0
+0
+xcelium> set rangecnst_severity_level ERROR
+ERROR
+xcelium> set textio_severity_level ERROR
+ERROR
+xcelium> set vital_timing_checks_on 1
+1
+xcelium> set vlog_code_show_force 0
+0
+xcelium> set assert_count_attempts 1
+1
+xcelium> set tcl_all64 false
+false
+xcelium> set tcl_runerror_exit false
+false
+xcelium> set assert_report_incompletes 0
+0
+xcelium> set show_force 1
+1
+xcelium> set force_reset_by_reinvoke 0
+0
+xcelium> set tcl_relaxed_literal 0
+0
+xcelium> set probe_exclude_patterns {}
+xcelium> set probe_packed_limit 4k
+4k
+xcelium> set probe_unpacked_limit 16k
+16k
+xcelium> set assert_internal_msg no
+no
+xcelium> set svseed 1
+1
+xcelium> set assert_reporting_mode 0
+0
+xcelium> set vcd_compact_mode 0
+0
+xcelium> alias . run
+xcelium> alias quit exit
+xcelium> database -open -vcd -into verilog.dump _verilog.dump1 -timescale fs
+Created VCD database _verilog.dump1
+xcelium> database -open -evcd -into verilog.dump _verilog.dump -timescale fs
+xmsim: *E,FNINUS: File name verilog.dump is already in use as a VCD file.
+xcelium> database -open -shm -into waves.shm waves -default
+Created default SHM database waves
+xcelium> database -open -vcd -into test.vcd _test.vcd1 -timescale fs
+Created VCD database _test.vcd1
+xcelium> probe -create -database waves tb.U1.reset tb.U1.clk tb.U1.w_a tb.U1.r_a tb.U1.d_a tb.U1.a_a tb.U1.pronto_a tb.U1.q_a tb.U1.w_b tb.U1.r_b tb.U1.d_b tb.U1.a_b tb.U1.pronto_b tb.U1.q_b
+Created probe 1
+xcelium> 
+xcelium> simvision -input restore.tcl.svcf
+xcelium> ^C
+xcelium> exit
+xmsim: *W,NORUNCMD: No 'run' command issued.
+...Regained control from SimVision
+-------------------------------------
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 10, 2026 at 08:57:14 -03  (total: 00:00:10)

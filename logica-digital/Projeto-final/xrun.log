@@ -1,0 +1,30 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 10, 2026 at 08:34:22 -03
+xrun
+	-64bit
+	-sv
+	-timescale 1ns/1ps
+	-access +rwc
+	./src/codificador_manchester.sv
+	./tb/tb_codificador.sv
+	-top tb
+	-l xrun.log
+	-gui
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb.TX tb.TX_n tb.bits tb.clk tb.clk_1M tb.gatilho tb.reset tb.sync tb.sync_t
+Created probe 1
+xcelium> run
+Simulation complete via $finish(1) at time 41812500 PS + 0
+./tb/tb_codificador.sv:43         $finish;
+xcelium> ^C
+xcelium> exit
+...Regained control from SimVision
+-------------------------------------
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 10, 2026 at 08:36:42 -03  (total: 00:02:20)

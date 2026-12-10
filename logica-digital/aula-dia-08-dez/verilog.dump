@@ -1,5 +1,5 @@
 $date
-    Dec  8, 2026  09:14:34
+    Dec 10, 2026  09:06:48
 $end
 $version
     TOOL:	xmsim(64)	24.09-s001
@@ -8,6 +8,6 @@ $timescale
     1 fs
 $end
 $enddefinitions $end
-#2000000000
+#0
 $dumpvars
 $end

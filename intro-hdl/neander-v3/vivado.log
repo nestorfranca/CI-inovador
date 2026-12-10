@@ -1,0 +1,1533 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Nov 18 08:42:20 2026
+# Process ID         : 2611715
+# Current directory  : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3
+# Command line       : vivado
+# Log file           : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado.log
+# Journal file       : /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado.jou
+# Running On         : lad-09
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500
+# CPU Frequency      : 976.425 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 16756 MB
+# Total Virtual      : 49866 MB
+# Available Virtual  : 39870 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/nesto/Documents/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER' since last save.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/Tools/vivado/2026.1/data/ip'.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_0' generated file not found '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.gen/sources_1/ip/blk_mem_gen_0/summary.log'. Please regenerate to continue.
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 08:42:58 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/bram_init.coe'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_output_stage(C_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_softecc_output_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_mem_module(C_FA...
+Compiling module blk_mem_gen_v8_4_13.blk_mem_gen_v8_4_13(C_FAMILY="ar...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.REM
+Compiling module xil_defaultlib.RDM
+Compiling module xil_defaultlib.AC
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_behav -key {Behavioral:sim_1:Functional:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+  110 ns | PC=02 AC=80 N=1 Z=0
+  150 ns | PC=03 AC=80 N=1 Z=0
+  230 ns | PC=05 AC=90 N=1 Z=0
+  270 ns | PC=06 AC=90 N=1 Z=0
+  330 ns | PC=60 AC=90 N=1 Z=0
+  390 ns | PC=00 AC=90 N=1 Z=0
+  430 ns | PC=01 AC=90 N=1 Z=0
+  510 ns | PC=03 AC=30 N=0 Z=0
+  550 ns | PC=04 AC=30 N=0 Z=0
+  610 ns | PC=10 AC=30 N=0 Z=0
+  670 ns | PC=84 AC=30 N=0 Z=0
+  750 ns | PC=86 AC=00 N=0 Z=1
+  830 ns | PC=88 AC=00 N=0 Z=1
+  910 ns | PC=8a AC=00 N=0 Z=1
+  990 ns | PC=8c AC=00 N=0 Z=1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 10624.305 ; gain = 64.285 ; free physical = 2716 ; free virtual = 37003
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+run all
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+  110 ns | PC=02 AC=80 N=1 Z=0
+  150 ns | PC=03 AC=80 N=1 Z=0
+  230 ns | PC=05 AC=90 N=1 Z=0
+  270 ns | PC=06 AC=90 N=1 Z=0
+  330 ns | PC=60 AC=90 N=1 Z=0
+  390 ns | PC=00 AC=90 N=1 Z=0
+  430 ns | PC=01 AC=90 N=1 Z=0
+  510 ns | PC=03 AC=30 N=0 Z=0
+  550 ns | PC=04 AC=30 N=0 Z=0
+  610 ns | PC=10 AC=30 N=0 Z=0
+  670 ns | PC=84 AC=30 N=0 Z=0
+  750 ns | PC=86 AC=00 N=0 Z=1
+  830 ns | PC=88 AC=00 N=0 Z=1
+  910 ns | PC=8a AC=00 N=0 Z=1
+  990 ns | PC=8c AC=00 N=0 Z=1
+ 1070 ns | PC=8e AC=00 N=0 Z=1
+ 1150 ns | PC=90 AC=00 N=0 Z=1
+ 1230 ns | PC=92 AC=00 N=0 Z=1
+ 1310 ns | PC=94 AC=00 N=0 Z=1
+ 1390 ns | PC=96 AC=00 N=0 Z=1
+ 1470 ns | PC=98 AC=00 N=0 Z=1
+ 1550 ns | PC=9a AC=00 N=0 Z=1
+ 1630 ns | PC=9c AC=00 N=0 Z=1
+ 1710 ns | PC=9e AC=00 N=0 Z=1
+ 1790 ns | PC=a0 AC=00 N=0 Z=1
+ 1870 ns | PC=a2 AC=00 N=0 Z=1
+ 1950 ns | PC=a4 AC=00 N=0 Z=1
+TIMEOUT: HLT nao encontrado
+
+===== MEMORIA (hex) =====
+     00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+00:  20 80 30 81 10 82 60 90 0b 20 83 50 80 40 81 10 
+10:  84 20 85 a0 17 20 80 90 1b 80 1d 20 83 00 f0 00 
+20:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+30:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+40:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+50:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+60:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+70:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+80:  05 03 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 
+90:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+a0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+b0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+c0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+d0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+e0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+f0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+$finish called at time : 2 us : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 56
+run all
+The current simulation has finished. Please use 'restart' to begin a new simulation.
+$finish called at time : 2 us : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 56
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 611236 KB (Peak: 676772 KB), Simulation CPU Usage: 720 ms
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 08:46:47 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/bram_init.coe'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_output_stage(C_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_softecc_output_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_mem_module(C_FA...
+Compiling module blk_mem_gen_v8_4_13.blk_mem_gen_v8_4_13(C_FAMILY="ar...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.REM
+Compiling module xil_defaultlib.RDM
+Compiling module xil_defaultlib.AC
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_behav -key {Behavioral:sim_1:Functional:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+  110 ns | PC=02 AC=80 N=1 Z=0
+  150 ns | PC=03 AC=80 N=1 Z=0
+  230 ns | PC=05 AC=90 N=1 Z=0
+  270 ns | PC=06 AC=90 N=1 Z=0
+  330 ns | PC=60 AC=90 N=1 Z=0
+  390 ns | PC=00 AC=90 N=1 Z=0
+  430 ns | PC=01 AC=90 N=1 Z=0
+  510 ns | PC=03 AC=30 N=0 Z=0
+  550 ns | PC=04 AC=30 N=0 Z=0
+  610 ns | PC=10 AC=30 N=0 Z=0
+  670 ns | PC=84 AC=30 N=0 Z=0
+  750 ns | PC=86 AC=00 N=0 Z=1
+  830 ns | PC=88 AC=00 N=0 Z=1
+  910 ns | PC=8a AC=00 N=0 Z=1
+  990 ns | PC=8c AC=00 N=0 Z=1
+TIMEOUT: HLT nao encontrado
+
+===== MEMORIA (hex) =====
+     00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+00:  20 80 30 81 10 82 60 90 0b 20 83 50 80 40 81 10 
+10:  84 20 85 a0 17 20 80 90 1b 80 1d 20 83 00 f0 00 
+20:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+30:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+40:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+50:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+60:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+70:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+80:  05 03 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 
+90:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+a0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+b0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+c0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+d0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+e0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+f0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+$finish called at time : 1 us : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 56
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 10709.793 ; gain = 64.883 ; free physical = 3086 ; free virtual = 37013
+current_wave_config {}
+WARNING: [Wavedata 42-16] Error Unable to get wave configuration ''.
+Untitled 2
+add_wave {{/tb_top_level/dut/AC_out}} 
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 611444 KB (Peak: 676980 KB), Simulation CPU Usage: 710 ms
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 08:49:40 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/bram_init.coe'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_output_stage(C_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_softecc_output_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_mem_module(C_FA...
+Compiling module blk_mem_gen_v8_4_13.blk_mem_gen_v8_4_13(C_FAMILY="ar...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.REM
+Compiling module xil_defaultlib.RDM
+Compiling module xil_defaultlib.AC
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_behav -key {Behavioral:sim_1:Functional:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+  110 ns | PC=02 AC=05 N=0 Z=0
+  190 ns | PC=04 AC=08 N=0 Z=0
+  270 ns | PC=06 AC=08 N=0 Z=0
+  310 ns | PC=07 AC=f7 N=1 Z=0
+  370 ns | PC=0b AC=f7 N=1 Z=0
+  450 ns | PC=0d AC=05 N=0 Z=0
+  530 ns | PC=0f AC=07 N=0 Z=0
+  610 ns | PC=11 AC=07 N=0 Z=0
+  690 ns | PC=13 AC=00 N=0 Z=1
+  750 ns | PC=17 AC=00 N=0 Z=1
+  790 ns | PC=19 AC=00 N=0 Z=1
+  850 ns | PC=1d AC=00 N=0 Z=1
+  890 ns | PC=1e AC=00 N=0 Z=1
+
+===== MEMORIA (hex) =====
+     00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+00:  20 80 30 81 10 82 60 90 0b 20 83 50 80 40 81 10 
+10:  84 20 85 a0 17 20 80 90 1b 80 1d 20 83 00 f0 00 
+20:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+30:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+40:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+50:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+60:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+70:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+80:  05 03 08 ff 07 00 00 00 00 00 00 00 00 00 00 00 
+90:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+a0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+b0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+c0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+d0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+e0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+f0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+$finish called at time : 935 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 48
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 10769.824 ; gain = 0.000 ; free physical = 3088 ; free virtual = 37024
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 611444 KB (Peak: 676980 KB), Simulation CPU Usage: 690 ms
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 08:53:40 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/bram_init.coe'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_output_stage(C_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_softecc_output_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_mem_module(C_FA...
+Compiling module blk_mem_gen_v8_4_13.blk_mem_gen_v8_4_13(C_FAMILY="ar...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.REM
+Compiling module xil_defaultlib.RDM
+Compiling module xil_defaultlib.AC
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_behav -key {Behavioral:sim_1:Functional:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+   30 ns | PC=00 AC=00 N=0 Z=0
+  110 ns | PC=02 AC=05 N=0 Z=0
+  190 ns | PC=04 AC=08 N=0 Z=0
+  270 ns | PC=06 AC=08 N=0 Z=0
+  310 ns | PC=07 AC=f7 N=1 Z=0
+  370 ns | PC=0b AC=f7 N=1 Z=0
+  450 ns | PC=0d AC=05 N=0 Z=0
+  530 ns | PC=0f AC=07 N=0 Z=0
+  610 ns | PC=11 AC=07 N=0 Z=0
+  690 ns | PC=13 AC=00 N=0 Z=1
+  750 ns | PC=17 AC=00 N=0 Z=1
+  790 ns | PC=19 AC=00 N=0 Z=1
+  850 ns | PC=1d AC=00 N=0 Z=1
+  890 ns | PC=1e AC=00 N=0 Z=1
+
+===== MEMORIA (hex) =====
+     00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+00:  20 80 30 81 10 82 60 90 0b 20 83 50 80 40 81 10 
+10:  84 20 85 a0 17 20 80 90 1b 80 1d 20 83 00 f0 00 
+20:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+30:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+40:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+50:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+60:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+70:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+80:  05 03 08 ff 07 00 00 00 00 00 00 00 00 00 00 00 
+90:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+a0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+b0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+c0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+d0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+e0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+f0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+$finish called at time : 935 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 47
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 10769.824 ; gain = 0.000 ; free physical = 3154 ; free virtual = 37037
+current_wave_config {Untitled 4}
+Untitled 4
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+run all
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+   30 ns | PC=00 AC=00 N=0 Z=0
+  110 ns | PC=02 AC=05 N=0 Z=0
+  190 ns | PC=04 AC=08 N=0 Z=0
+  270 ns | PC=06 AC=08 N=0 Z=0
+  310 ns | PC=07 AC=f7 N=1 Z=0
+  370 ns | PC=0b AC=f7 N=1 Z=0
+  450 ns | PC=0d AC=05 N=0 Z=0
+  530 ns | PC=0f AC=07 N=0 Z=0
+  610 ns | PC=11 AC=07 N=0 Z=0
+  690 ns | PC=13 AC=00 N=0 Z=1
+  750 ns | PC=17 AC=00 N=0 Z=1
+  790 ns | PC=19 AC=00 N=0 Z=1
+  850 ns | PC=1d AC=00 N=0 Z=1
+  890 ns | PC=1e AC=00 N=0 Z=1
+
+===== MEMORIA (hex) =====
+     00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+00:  20 80 30 81 10 82 60 90 0b 20 83 50 80 40 81 10 
+10:  84 20 85 a0 17 20 80 90 1b 80 1d 20 83 00 f0 00 
+20:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+30:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+40:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+50:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+60:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+70:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+80:  05 03 08 ff 07 00 00 00 00 00 00 00 00 00 00 00 
+90:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+a0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+b0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+c0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+d0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+e0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+f0:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+$finish called at time : 935 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 47
+reset_run blk_mem_gen_0_synth_1
+launch_runs impl_1 -jobs 10
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'blk_mem_gen_0'...
+[Wed Nov 18 08:55:00 2026] Launched blk_mem_gen_0_synth_1, synth_1...
+Run output will be captured here:
+blk_mem_gen_0_synth_1: /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/blk_mem_gen_0_synth_1/runme.log
+synth_1: /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/synth_1/runme.log
+[Wed Nov 18 08:55:01 2026] Launched impl_1...
+Run output will be captured here: /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/impl_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+reset_run synth_1
+launch_runs impl_1 -jobs 10
+[Wed Nov 18 09:11:21 2026] Launched synth_1...
+Run output will be captured here: /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/synth_1/runme.log
+[Wed Nov 18 09:11:21 2026] Launched impl_1...
+Run output will be captured here: /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11156.859 ; gain = 0.000 ; free physical = 2467 ; free virtual = 36243
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11235.680 ; gain = 0.000 ; free physical = 2473 ; free virtual = 36248
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11786.246 ; gain = 0.000 ; free physical = 1949 ; free virtual = 35730
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11786.246 ; gain = 0.000 ; free physical = 1948 ; free virtual = 35729
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11786.246 ; gain = 0.000 ; free physical = 1948 ; free virtual = 35729
+Read placeStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11805.324 ; gain = 19.078 ; free physical = 1948 ; free virtual = 35729
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11805.324 ; gain = 0.000 ; free physical = 1948 ; free virtual = 35729
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11805.324 ; gain = 0.000 ; free physical = 1947 ; free virtual = 35729
+Read Physdb Files: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11805.324 ; gain = 19.078 ; free physical = 1947 ; free virtual = 35729
+Restored from archive | CPU: 0.010000 secs | Memory: 0.137161 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11805.324 ; gain = 19.078 ; free physical = 1947 ; free virtual = 35729
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11805.324 ; gain = 0.000 ; free physical = 1947 ; free virtual = 35729
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:12 ; elapsed = 00:00:07 . Memory (MB): peak = 12199.719 ; gain = 1162.289 ; free physical = 1545 ; free virtual = 35335
+launch_simulation -mode post-implementation -type timing
+Command: launch_simulation  -mode post-implementation -type timing
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 09:13:52 2026
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching post-implementation timing simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-32] write_verilog -mode timesim -nolib -sdf_anno true -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v"
+INFO: [SIM-utils-34] Writing SDF file...
+INFO: [SIM-utils-35] write_sdf -mode timesim -process_corner slow -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf"
+INFO: [SIM-utils-36] Netlist generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v
+INFO: [SIM-utils-37] SDF generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/bram_init.coe'
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13_synth
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-2991] 'inst' is not declared under prefix 'bram_inst' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:23]
+ERROR: [VRFC 10-2991] 'address_out_PC' is not declared under prefix 'pc_inst' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:32]
+ERROR: [VRFC 10-2991] 'N' is not declared under prefix 'ula_inst' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:33]
+ERROR: [VRFC 10-2991] 'HLT' is not declared under prefix 'controler_inst' [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:43]
+WARNING: [VRFC 10-3705] select index 0 into 'time_reg_' is out of bounds [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:30]
+WARNING: [VRFC 10-3705] select index 3 into 'time_reg_' is out of bounds [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:43]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+reset_run impl_1
+launch_runs impl_1 -jobs 10
+[Wed Nov 18 09:18:35 2026] Launched impl_1...
+Run output will be captured here: /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2044 ; free virtual = 34627
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2034 ; free virtual = 34620
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Read placeStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Read Physdb Files: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+Restored from archive | CPU: 0.020000 secs | Memory: 0.133896 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12221.207 ; gain = 0.000 ; free physical = 2046 ; free virtual = 34616
+refresh_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:05 . Memory (MB): peak = 12237.215 ; gain = 16.008 ; free physical = 2012 ; free virtual = 34587
+launch_simulation -mode post-implementation -type timing
+Command: launch_simulation  -mode post-implementation -type timing
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 09:19:43 2026
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching post-implementation timing simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-32] write_verilog -mode timesim -nolib -sdf_anno true -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v"
+INFO: [SIM-utils-34] Writing SDF file...
+INFO: [SIM-utils-35] write_sdf -mode timesim -process_corner slow -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf"
+INFO: [SIM-utils-36] Netlist generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v
+INFO: [SIM-utils-37] SDF generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/bram_init.coe'
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13_synth
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_top_level_time_impl.sdf", for root module "tb_top_level/dut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_top_level_time_impl.sdf", for root module "tb_top_level/dut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module simprims_ver.FDRE_default
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.LUT4
+Compiling module xil_defaultlib.AC
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module xil_defaultlib.RDM
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1(INIT=2'b01)
+Compiling module xil_defaultlib.REM
+Compiling module simprims_ver.BUFG
+Compiling module simprims_ver.IBUF
+Compiling module simprims_ver.LUT6
+Compiling module simprims_ver.MUXF7
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.RB18_INTERNAL_VLOG(RDADDR_COLLIS...
+Compiling module simprims_ver.RAMB18E1(INIT_00=256'b0100000000...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.pc
+Compiling module simprims_ver.CARRY4
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_time_impl
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_time_impl -key {Post-Implementation:sim_1:Timing:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+    6 ns | led = 0
+  386 ns | led = 1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_time_impl' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 12283.059 ; gain = 37.840 ; free physical = 1813 ; free virtual = 34391
+current_wave_config {Untitled 5}
+Untitled 5
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+run all
+    6 ns | led = 0
+  386 ns | led = 1
+fim: led = 1
+$finish called at time : 2207 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 24
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+current_sim simulation_4
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 611232 KB (Peak: 676768 KB), Simulation CPU Usage: 720 ms
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 09:25:25 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim/bram_init.coe'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/AC.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/RDM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/REM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/controler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/pc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/time_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/ula.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L blk_mem_gen_v8_4_13 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_level_behav xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_output_stage(C_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_softecc_output_...
+Compiling module blk_mem_gen_v8_4_13.BLK_MEM_GEN_v8_4_mem_module(C_FA...
+Compiling module blk_mem_gen_v8_4_13.blk_mem_gen_v8_4_13(C_FAMILY="ar...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.REM
+Compiling module xil_defaultlib.RDM
+Compiling module xil_defaultlib.AC
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_behav -key {Behavioral:sim_1:Functional:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+    0 ns | led = 0
+  375 ns | led = 1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 12350.750 ; gain = 0.996 ; free physical = 1598 ; free virtual = 34402
+current_wave_config {Untitled 6}
+Untitled 6
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+run all
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_level.dut.memory_inst.bram_inst.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+    0 ns | led = 0
+  375 ns | led = 1
+fim: led = 1
+$finish called at time : 2207 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 24
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+current_sim simulation_5
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 603984 KB (Peak: 669520 KB), Simulation CPU Usage: 820 ms
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation -mode post-implementation -type timing
+Command: launch_simulation  -mode post-implementation -type timing
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 09:26:11 2026
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching post-implementation timing simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-32] write_verilog -mode timesim -nolib -sdf_anno true -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v"
+INFO: [SIM-utils-34] Writing SDF file...
+INFO: [SIM-utils-35] write_sdf -mode timesim -process_corner slow -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf"
+INFO: [SIM-utils-36] Netlist generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v
+INFO: [SIM-utils-37] SDF generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/bram_init.coe'
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-311] analyzing module top_level
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13_synth
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_level
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_top_level_time_impl.sdf", for root module "tb_top_level/dut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_top_level_time_impl.sdf", for root module "tb_top_level/dut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module simprims_ver.FDRE_default
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.LUT4
+Compiling module xil_defaultlib.AC
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module xil_defaultlib.RDM
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1(INIT=2'b01)
+Compiling module xil_defaultlib.REM
+Compiling module simprims_ver.BUFG
+Compiling module simprims_ver.IBUF
+Compiling module simprims_ver.LUT6
+Compiling module simprims_ver.MUXF7
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.RB18_INTERNAL_VLOG(RDADDR_COLLIS...
+Compiling module simprims_ver.RAMB18E1(INIT_00=256'b0100000000...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.pc
+Compiling module simprims_ver.CARRY4
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_time_impl
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_time_impl -key {Post-Implementation:sim_1:Timing:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+    6 ns | led = 0
+  386 ns | led = 1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_time_impl' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 12350.750 ; gain = 0.000 ; free physical = 1528 ; free virtual = 34313
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 540488 KB (Peak: 598020 KB), Simulation CPU Usage: 760 ms
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation -mode post-implementation -type timing
+Command: launch_simulation  -mode post-implementation -type timing
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Project 1-5737] Running on host lad-09 (64) - Rocky Linux release 8.10 (Green Obsidian)
+INFO: [Vivado 12-28535] Process started - Wed Nov 18 09:26:33 2026
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+INFO: [Vivado 12-12493] Simulation top is 'tb_top_level'
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching post-implementation timing simulation in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/Tools/vivado/2026.1/tps/boost_1_72_0'
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-32] write_verilog -mode timesim -nolib -sdf_anno true -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v"
+INFO: [SIM-utils-34] Writing SDF file...
+INFO: [SIM-utils-35] write_sdf -mode timesim -process_corner slow -force -file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf"
+INFO: [SIM-utils-36] Netlist generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v
+INFO: [SIM-utils-37] SDF generated:/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.sdf
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File '/Tools/vivado/2026.1/data/xsim/xsim.ini' copied to run dir:'/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_level' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/blk_mem_gen_0.mif'
+INFO: [SIM-utils-43] Exported '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/bram_init.coe'
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xvlog --incr --relax -L uvm -prj tb_top_level_vlog.prj
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim/tb_top_level_time_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AC
+INFO: [VRFC 10-311] analyzing module RDM
+INFO: [VRFC 10-311] analyzing module REM
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-311] analyzing module controler
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-311] analyzing module time_reg
+INFO: [VRFC 10-311] analyzing module top_level
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+INFO: [VRFC 10-311] analyzing module ula
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_generic_cstr
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_width
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_prim_wrapper_init
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_top
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0_blk_mem_gen_v8_4_13_synth
+INFO: [VRFC 10-311] analyzing module glbl
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /Tools/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 --maxdelay -L xil_defaultlib -L uvm -L simprims_ver -L secureip --snapshot tb_top_level_time_impl -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_top_level xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "tb_top_level_time_impl.sdf", for root module "tb_top_level/dut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "tb_top_level_time_impl.sdf", for root module "tb_top_level/dut".
+Time Resolution for simulation is 1ps
+Compiling module simprims_ver.x_lut2_mux4
+Compiling module simprims_ver.LUT2
+Compiling module simprims_ver.FDRE_default
+Compiling module simprims_ver.LUT5
+Compiling module simprims_ver.LUT4
+Compiling module xil_defaultlib.AC
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3
+Compiling module xil_defaultlib.RDM
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1(INIT=2'b01)
+Compiling module xil_defaultlib.REM
+Compiling module simprims_ver.BUFG
+Compiling module simprims_ver.IBUF
+Compiling module simprims_ver.LUT6
+Compiling module simprims_ver.MUXF7
+Compiling module xil_defaultlib.time_reg
+Compiling module xil_defaultlib.controler
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.RB18_INTERNAL_VLOG(RDADDR_COLLIS...
+Compiling module simprims_ver.RAMB18E1(INIT_00=256'b0100000000...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.memory
+Compiling module xil_defaultlib.pc
+Compiling module simprims_ver.CARRY4
+Compiling module xil_defaultlib.ula
+Compiling module xil_defaultlib.top_level
+Compiling module xil_defaultlib.tb_top_level
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_level_time_impl
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.sim/sim_1/impl/timing/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_level_time_impl -key {Post-Implementation:sim_1:Timing:tb_top_level} -tclbatch {tb_top_level.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_top_level.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+    6 ns | led = 0
+  386 ns | led = 1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_level_time_impl' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:08 . Memory (MB): peak = 12350.750 ; gain = 0.000 ; free physical = 1608 ; free virtual = 34412
+current_wave_config {Untitled 8}
+Untitled 8
+add_wave {{/tb_top_level/dut/AC_out}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+run all
+    6 ns | led = 0
+  386 ns | led = 1
+fim: led = 1
+$finish called at time : 2207 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 24
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a100tcsg324-1
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+INFO: [Project 1-454] Reading design checkpoint '/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0.dcp' for cell 'memory_inst/bram_inst'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12350.750 ; gain = 0.000 ; free physical = 1484 ; free virtual = 34265
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/constrs_1/new/nexys_a7.xdc]
+Finished Parsing XDC File [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/constrs_1/new/nexys_a7.xdc]
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 2 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12377.746 ; gain = 0.000 ; free physical = 1486 ; free virtual = 34267
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+save_wave_config {/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg}
+add_files -fileset sim_1 -norecurse /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg
+set_property xsim.view /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg [get_filesets sim_1]
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 603988 KB (Peak: 669524 KB), Simulation CPU Usage: 820 ms
+INFO: [Simtcl 6-16] Simulation closed
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/memory.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/NEANDER.srcs/sources_1/new/top_level.sv:]
+save_wave_config {/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_behav.wcfg}
+add_files -fileset sim_1 -norecurse /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_behav.wcfg
+set_property xsim.view {/home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_time_impl.wcfg /home/aluno/njr/CI-inovador/intro-hdl/neander-v3/vivado/NEANDER/tb_top_level_behav.wcfg} [get_filesets sim_1]
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 611228 KB (Peak: 676764 KB), Simulation CPU Usage: 780 ms
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 18 12:00:59 2026...

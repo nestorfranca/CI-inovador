@@ -14,3 +14,47 @@ s6(09Dec2026:21:45:21):  xrun -64bit tb.sv sram-ava3.sv SPRAM256X8.sv
 s7(09Dec2026:21:45:27):  xrun -64bit tb.sv sram-ava3.sv SPRAM256X8.v 
 #e8(09Dec2026:21:45:47): source ./xcelium.d/env.d/env.history.09Dec2026_21_45_47
 s8(09Dec2026:21:45:47):  xrun -64bit tb.sv SPRAM256X8.v sram-ava3.sv 
+#e9(10Dec2026:08:37:11): source ./xcelium.d/env.d/env.history.10Dec2026_08_37_11
+s9(10Dec2026:08:37:11):  xrun -64bit SPRAM256X8.v tb.sv sram-ava3.sv 
+#e10(10Dec2026:08:40:08): source ./xcelium.d/env.d/env.history.10Dec2026_08_40_08
+s10(10Dec2026:08:40:08):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram-ava3.sv 
+#e11(10Dec2026:08:46:05): source ./xcelium.d/env.d/env.history.10Dec2026_08_46_05
+s11(10Dec2026:08:46:05):  xrun -64bit SPRAM256X8.v tb.sv sram-ava3.sv 
+#e12(10Dec2026:09:04:33): source ./xcelium.d/env.d/env.history.10Dec2026_09_04_33
+s12(10Dec2026:09:04:33):  xrun -64bit SPRAM256X8.v tb.sv sram-ava3.sv -access rw -gui 
+#e13(10Dec2026:09:10:18): source ./xcelium.d/env.d/env.history.10Dec2026_09_10_18
+s13(10Dec2026:09:10:18):  xrun -64bit SPRAM256X8.v tb.sv sram-ava3.sv -access rw -gui "-s " 
+#e14(10Dec2026:09:10:37): source ./xcelium.d/env.d/env.history.10Dec2026_09_10_37
+s14(10Dec2026:09:10:37):  xrun -64bit SPRAM256X8.v tb.sv sram-ava3.sv -access rw -gui -s 
+#e15(10Dec2026:09:18:40): source ./xcelium.d/env.d/env.history.10Dec2026_09_18_40
+s15(10Dec2026:09:18:40):  xrun -64bit SPRAM256X8.v tb.sv fsm_SPRAM256X8.sv -access rw -gui 
+#e16(10Dec2026:09:19:09): source ./xcelium.d/env.d/env.history.10Dec2026_09_19_09
+s16(10Dec2026:09:19:09):  xrun -64bit SPRAM256X8.v tb.sv fsm_SPRAM256X8.sv 
+#e17(10Dec2026:09:20:18): source ./xcelium.d/env.d/env.history.10Dec2026_09_20_18
+s17(10Dec2026:09:20:18):  xrun -64bit SPRAM256X8.v tb.sv fsm_SPRAM256X8.sv 
+#e18(10Dec2026:09:22:29): source ./xcelium.d/env.d/env.history.10Dec2026_09_22_29
+s18(10Dec2026:09:22:29):  xrun -64bit SPRAM256X8.v tb_fsm.sv fsm_SPRAM256X8.sv 
+#e19(10Dec2026:09:53:10): source ./xcelium.d/env.d/env.history.10Dec2026_09_53_10
+s19(10Dec2026:09:53:10):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e20(10Dec2026:09:54:07): source ./xcelium.d/env.d/env.history.10Dec2026_09_54_07
+s20(10Dec2026:09:54:07):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e21(10Dec2026:09:55:02): source ./xcelium.d/env.d/env.history.10Dec2026_09_55_02
+s21(10Dec2026:09:55:02):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e22(10Dec2026:09:55:29): source ./xcelium.d/env.d/env.history.10Dec2026_09_55_29
+s22(10Dec2026:09:55:29):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e23(10Dec2026:09:55:56): source ./xcelium.d/env.d/env.history.10Dec2026_09_55_56
+s23(10Dec2026:09:55:56):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e24(10Dec2026:09:57:22): source ./xcelium.d/env.d/env.history.10Dec2026_09_57_22
+s24(10Dec2026:09:57:22):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e25(10Dec2026:09:57:58): source ./xcelium.d/env.d/env.history.10Dec2026_09_57_58
+s25(10Dec2026:09:57:58):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e26(10Dec2026:09:59:41): source ./xcelium.d/env.d/env.history.10Dec2026_09_59_41
+s26(10Dec2026:09:59:41):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e27(10Dec2026:09:59:47): source ./xcelium.d/env.d/env.history.10Dec2026_09_59_47
+s27(10Dec2026:09:59:47):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e28(10Dec2026:10:00:54): source ./xcelium.d/env.d/env.history.10Dec2026_10_00_54
+s28(10Dec2026:10:00:54):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e29(10Dec2026:10:01:09): source ./xcelium.d/env.d/env.history.10Dec2026_10_01_09
+s29(10Dec2026:10:01:09):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 
+#e30(10Dec2026:10:01:27): source ./xcelium.d/env.d/env.history.10Dec2026_10_01_27
+s30(10Dec2026:10:01:27):  xrun -64bit -sv -timescale 1ns/10ps -access +rwc -notimingchecks SPRAM256X8.v tb.sv sram_ava3.sv 

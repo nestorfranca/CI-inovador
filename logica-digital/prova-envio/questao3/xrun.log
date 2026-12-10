@@ -1,0 +1,875 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 24, 2026 at 17:20:25 -03
+xrun
+	-64bit
+	tb_decodificador_uart.sv
+	decodificador_uart_gates.v
+	fast_vdd1v0_basicCells_hvt.v
+Recompiling... reason: file './tb_decodificador_uart.sv' is newer than expected.
+	expected: Tue Nov 24 16:59:07 2026
+	actual:   Tue Nov 24 17:20:24 2026
+file: tb_decodificador_uart.sv
+	module worklib.tb_decodificador_uart:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_decodificador_uart
+		ACHCONX2HVT
+		ADDFHX1HVT
+		ADDFHX2HVT
+		ADDFHX4HVT
+		ADDFHXLHVT
+		ADDFX1HVT
+		ADDFX2HVT
+		ADDFX4HVT
+		ADDFXLHVT
+		ADDHX1HVT
+		ADDHX2HVT
+		ADDHX4HVT
+		ADDHXLHVT
+		AND2X2HVT
+		AND2X4HVT
+		AND2X6HVT
+		AND2X8HVT
+		AND2XLHVT
+		AND3X1HVT
+		AND3X2HVT
+		AND3X4HVT
+		AND3X6HVT
+		AND3X8HVT
+		AND3XLHVT
+		AND4X1HVT
+		AND4X2HVT
+		AND4X4HVT
+		AND4X6HVT
+		AND4X8HVT
+		AND4XLHVT
+		ANTENNAHVT
+		AO21X2HVT
+		AO21X4HVT
+		AO21XLHVT
+		AO22X1HVT
+		AO22X2HVT
+		AO22X4HVT
+		AO22XLHVT
+		AOI211X1HVT
+		AOI211X2HVT
+		AOI211X4HVT
+		AOI211XLHVT
+		AOI21X1HVT
+		AOI21X2HVT
+		AOI21X4HVT
+		AOI21XLHVT
+		AOI221X2HVT
+		AOI221X4HVT
+		AOI221XLHVT
+		AOI222X1HVT
+		AOI222X2HVT
+		AOI222X4HVT
+		AOI222XLHVT
+		AOI22X1HVT
+		AOI22X2HVT
+		AOI22X4HVT
+		AOI22XLHVT
+		AOI2BB1X1HVT
+		AOI2BB1X2HVT
+		AOI2BB1X4HVT
+		AOI2BB1XLHVT
+		AOI2BB2X1HVT
+		AOI2BB2X2HVT
+		AOI2BB2X4HVT
+		AOI2BB2XLHVT
+		AOI31X1HVT
+		AOI31X2HVT
+		AOI31X4HVT
+		AOI31XLHVT
+		AOI32X1HVT
+		AOI32X2HVT
+		AOI32X4HVT
+		AOI32XLHVT
+		AOI33X1HVT
+		AOI33X2HVT
+		AOI33X4HVT
+		AOI33XLHVT
+		BMXIX2HVT
+		BMXIX4HVT
+		BUFX12HVT
+		BUFX16HVT
+		BUFX2HVT
+		BUFX20HVT
+		BUFX3HVT
+		BUFX4HVT
+		BUFX6HVT
+		BUFX8HVT
+		CLKAND2X12HVT
+		CLKAND2X2HVT
+		CLKAND2X3HVT
+		CLKAND2X4HVT
+		CLKAND2X6HVT
+		CLKAND2X8HVT
+		CLKBUFX12HVT
+		CLKBUFX16HVT
+		CLKBUFX2HVT
+		CLKBUFX20HVT
+		CLKBUFX3HVT
+		CLKBUFX4HVT
+		CLKBUFX6HVT
+		CLKBUFX8HVT
+		CLKINVX1HVT
+		CLKINVX12HVT
+		CLKINVX16HVT
+		CLKINVX2HVT
+		CLKINVX20HVT
+		CLKINVX3HVT
+		CLKINVX4HVT
+		CLKINVX6HVT
+		CLKINVX8HVT
+		CLKMX2X12HVT
+		CLKMX2X2HVT
+		CLKMX2X3HVT
+		CLKMX2X4HVT
+		CLKMX2X6HVT
+		CLKMX2X8HVT
+		CLKXOR2X1HVT
+		CLKXOR2X2HVT
+		CLKXOR2X4HVT
+		CLKXOR2X8HVT
+		DFFHQX1HVT
+		DFFHQX2HVT
+		DFFHQX4HVT
+		DFFHQX8HVT
+		DFFNSRX1HVT
+		DFFNSRX2HVT
+		DFFNSRX4HVT
+		DFFNSRXLHVT
+		DFFQX1HVT
+		DFFQX2HVT
+		DFFQX4HVT
+		DFFQXLHVT
+		DFFRHQX2HVT
+		DFFRHQX4HVT
+		DFFRHQX8HVT
+		DFFRX1HVT
+		DFFRX2HVT
+		DFFRX4HVT
+		DFFRXLHVT
+		DFFSHQX1HVT
+		DFFSHQX2HVT
+		DFFSHQX4HVT
+		DFFSHQX8HVT
+		DFFSRHQX1HVT
+		DFFSRHQX2HVT
+		DFFSRHQX4HVT
+		DFFSRHQX8HVT
+		DFFSRX1HVT
+		DFFSRX2HVT
+		DFFSRX4HVT
+		DFFSRXLHVT
+		DFFSX1HVT
+		DFFSX2HVT
+		DFFSX4HVT
+		DFFSXLHVT
+		DFFTRX1HVT
+		DFFTRX2HVT
+		DFFTRX4HVT
+		DFFTRXLHVT
+		DFFX1HVT
+		DFFX2HVT
+		DFFX4HVT
+		DFFXLHVT
+		DLY1X1HVT
+		DLY1X4HVT
+		DLY2X1HVT
+		DLY2X4HVT
+		DLY3X1HVT
+		DLY3X4HVT
+		DLY4X1HVT
+		DLY4X4HVT
+		EDFFHQX1HVT
+		EDFFHQX2HVT
+		EDFFHQX4HVT
+		EDFFHQX8HVT
+		EDFFTRX1HVT
+		EDFFTRX2HVT
+		EDFFTRX4HVT
+		EDFFTRXLHVT
+		EDFFX1HVT
+		EDFFX2HVT
+		EDFFX4HVT
+		EDFFXLHVT
+		HOLDX1HVT
+		INVX1HVT
+		INVX12HVT
+		INVX16HVT
+		INVX2HVT
+		INVX20HVT
+		INVX3HVT
+		INVX4HVT
+		INVX6HVT
+		INVX8HVT
+		MDFFHQX1HVT
+		MDFFHQX2HVT
+		MDFFHQX4HVT
+		MDFFHQX8HVT
+		MX2X1HVT
+		MX2X2HVT
+		MX2X4HVT
+		MX2X6HVT
+		MX2X8HVT
+		MX2XLHVT
+		MX3X1HVT
+		MX3X2HVT
+		MX3X4HVT
+		MX3XLHVT
+		MX4X1HVT
+		MX4X2HVT
+		MX4X4HVT
+		MX4XLHVT
+		MXI2X1HVT
+		MXI2X2HVT
+		MXI2X4HVT
+		MXI2X6HVT
+		MXI2X8HVT
+		MXI2XLHVT
+		MXI3X1HVT
+		MXI3X2HVT
+		MXI3X4HVT
+		MXI3XLHVT
+		MXI4X1HVT
+		MXI4X2HVT
+		MXI4X4HVT
+		MXI4XLHVT
+		NAND2BX1HVT
+		NAND2BX2HVT
+		NAND2BX4HVT
+		NAND2X1HVT
+		NAND2X2HVT
+		NAND2X4HVT
+		NAND2X6HVT
+		NAND2X8HVT
+		NAND3BX1HVT
+		NAND3BX2HVT
+		NAND3BX4HVT
+		NAND3X1HVT
+		NAND3X2HVT
+		NAND3X4HVT
+		NAND3X6HVT
+		NAND3X8HVT
+		NAND4BBX1HVT
+		NAND4BBX2HVT
+		NAND4BBX4HVT
+		NAND4BBXLHVT
+		NAND4BX1HVT
+		NAND4BX2HVT
+		NAND4BX4HVT
+		NAND4BXLHVT
+		NAND4X1HVT
+		NAND4X2HVT
+		NAND4X4HVT
+		NAND4X6HVT
+		NAND4X8HVT
+		NAND4XLHVT
+		NOR2BX2HVT
+		NOR2BX4HVT
+		NOR2BXLHVT
+		NOR2X1HVT
+		NOR2X2HVT
+		NOR2X4HVT
+		NOR2X6HVT
+		NOR2X8HVT
+		NOR3BX1HVT
+		NOR3BX2HVT
+		NOR3BX4HVT
+		NOR3BXLHVT
+		NOR3X1HVT
+		NOR3X2HVT
+		NOR3X4HVT
+		NOR3X6HVT
+		NOR3X8HVT
+		NOR4BBX1HVT
+		NOR4BBX2HVT
+		NOR4BBX4HVT
+		NOR4BBXLHVT
+		NOR4BX1HVT
+		NOR4BX2HVT
+		NOR4BX4HVT
+		NOR4BXLHVT
+		NOR4X1HVT
+		NOR4X2HVT
+		NOR4X4HVT
+		NOR4X6HVT
+		NOR4X8HVT
+		NOR4XLHVT
+		OA21X1HVT
+		OA21X2HVT
+		OA21X4HVT
+		OA21XLHVT
+		OA22X1HVT
+		OA22X2HVT
+		OA22X4HVT
+		OA22XLHVT
+		OAI211X1HVT
+		OAI211X2HVT
+		OAI211X4HVT
+		OAI211XLHVT
+		OAI21X1HVT
+		OAI21X2HVT
+		OAI21X4HVT
+		OAI21XLHVT
+		OAI221X1HVT
+		OAI221X2HVT
+		OAI221X4HVT
+		OAI221XLHVT
+		OAI222X1HVT
+		OAI222X2HVT
+		OAI222X4HVT
+		OAI222XLHVT
+		OAI22X1HVT
+		OAI22X2HVT
+		OAI22X4HVT
+		OAI22XLHVT
+		OAI2BB1X2HVT
+		OAI2BB1X4HVT
+		OAI2BB1XLHVT
+		OAI2BB2X1HVT
+		OAI2BB2X2HVT
+		OAI2BB2X4HVT
+		OAI2BB2XLHVT
+		OAI31X1HVT
+		OAI31X2HVT
+		OAI31X4HVT
+		OAI31XLHVT
+		OAI32X1HVT
+		OAI32X2HVT
+		OAI32X4HVT
+		OAI32XLHVT
+		OAI33X1HVT
+		OAI33X2HVT
+		OAI33X4HVT
+		OAI33XLHVT
+		OR2X1HVT
+		OR2X2HVT
+		OR2X4HVT
+		OR2X6HVT
+		OR2X8HVT
+		OR2XLHVT
+		OR3X1HVT
+		OR3X2HVT
+		OR3X4HVT
+		OR3X6HVT
+		OR3X8HVT
+		OR3XLHVT
+		OR4X1HVT
+		OR4X2HVT
+		OR4X4HVT
+		OR4X6HVT
+		OR4X8HVT
+		OR4XLHVT
+		SDFFHQX1HVT
+		SDFFHQX2HVT
+		SDFFHQX4HVT
+		SDFFHQX8HVT
+		SDFFNSRX1HVT
+		SDFFNSRX2HVT
+		SDFFNSRX4HVT
+		SDFFNSRXLHVT
+		SDFFQX1HVT
+		SDFFQX2HVT
+		SDFFQX4HVT
+		SDFFQXLHVT
+		SDFFRHQX2HVT
+		SDFFRHQX4HVT
+		SDFFRHQX8HVT
+		SDFFRX1HVT
+		SDFFRX2HVT
+		SDFFRX4HVT
+		SDFFRXLHVT
+		SDFFSHQX1HVT
+		SDFFSHQX2HVT
+		SDFFSHQX4HVT
+		SDFFSHQX8HVT
+		SDFFSRHQX1HVT
+		SDFFSRHQX2HVT
+		SDFFSRHQX4HVT
+		SDFFSRHQX8HVT
+		SDFFSRX1HVT
+		SDFFSRX2HVT
+		SDFFSRX4HVT
+		SDFFSRXLHVT
+		SDFFSX1HVT
+		SDFFSX2HVT
+		SDFFSX4HVT
+		SDFFSXLHVT
+		SDFFTRX1HVT
+		SDFFTRX2HVT
+		SDFFTRX4HVT
+		SDFFTRXLHVT
+		SDFFX1HVT
+		SDFFX2HVT
+		SDFFX4HVT
+		SDFFXLHVT
+		SEDFFHQX1HVT
+		SEDFFHQX2HVT
+		SEDFFHQX4HVT
+		SEDFFHQX8HVT
+		SEDFFTRX1HVT
+		SEDFFTRX2HVT
+		SEDFFTRX4HVT
+		SEDFFTRXLHVT
+		SEDFFX1HVT
+		SEDFFX2HVT
+		SEDFFX4HVT
+		SEDFFXLHVT
+		SMDFFHQX1HVT
+		SMDFFHQX2HVT
+		SMDFFHQX4HVT
+		SMDFFHQX8HVT
+		TBUFX1HVT
+		TBUFX12HVT
+		TBUFX16HVT
+		TBUFX2HVT
+		TBUFX20HVT
+		TBUFX3HVT
+		TBUFX4HVT
+		TBUFX6HVT
+		TBUFX8HVT
+		TBUFXLHVT
+		TIEHIHVT
+		TIELOHVT
+		TLATNCAX12HVT
+		TLATNCAX16HVT
+		TLATNCAX2HVT
+		TLATNCAX20HVT
+		TLATNCAX3HVT
+		TLATNCAX4HVT
+		TLATNCAX6HVT
+		TLATNCAX8HVT
+		TLATNSRX1HVT
+		TLATNSRX2HVT
+		TLATNSRX4HVT
+		TLATNSRXLHVT
+		TLATNTSCAX12HVT
+		TLATNTSCAX16HVT
+		TLATNTSCAX2HVT
+		TLATNTSCAX20HVT
+		TLATNTSCAX3HVT
+		TLATNTSCAX4HVT
+		TLATNTSCAX6HVT
+		TLATNTSCAX8HVT
+		TLATNX1HVT
+		TLATNX2HVT
+		TLATNX4HVT
+		TLATNXLHVT
+		TLATSRX1HVT
+		TLATSRX2HVT
+		TLATSRX4HVT
+		TLATSRXLHVT
+		TLATX1HVT
+		TLATX2HVT
+		TLATX4HVT
+		TLATXLHVT
+		XNOR2X2HVT
+		XNOR2X4HVT
+		XNOR2XLHVT
+		XNOR3X1HVT
+		XNOR3XLHVT
+		XOR2X1HVT
+		XOR2X2HVT
+		XOR2X4HVT
+		XOR2XLHVT
+		XOR3X1HVT
+		XOR3XLHVT
+	Reading SDF file from location "decodificador_uart_gates.sdf"
+	Writing compiled SDF file to "decodificador_uart_gates.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     decodificador_uart_gates.sdf.X
+		Log file:              sdf_annotation.log
+		Backannotation scope:  tb_decodificador_uart.dec_inst
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 26>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 68>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 88>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 122>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 146>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 170>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 194>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 248>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 270>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 290>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 314>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 336>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 388>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 468>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 594>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (RECREM (posedge RN) (posedge CK) (-27) (35)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 <./decodificador_uart_gates.sdf, line 638>.
+	Annotation completed with 0 Errors and 16 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 1761    	 No. of Disabled Pathdelays = 0        Annotated = 7.84% (138/1761) 
+		 No. of Tchecks    = 1406    	 No. of Disabled Tchecks    = 0        Annotated = 5.69% (80.00/1406) 
+
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+
+		Path Delays 	          1761	             0	               138	                  7.84
+
+		$hold       	           110	             0	                 0	                  0.00
+
+		$width      	           434	             0	                 0	                  0.00
+
+		$recovery   	           110	             0	                16	                 14.55
+
+		$setuphold  	           752	             0	             64.00	                  8.51
+		      $setup	           752	             0	                64	                  8.51
+		       $hold	           752	             0	                64	                  8.51
+
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.TLATXLHVT:v <0x197a5858>
+			streams:   0, words:     0
+		worklib.TLATX4HVT:v <0x33ea23cd>
+			streams:   0, words:     0
+		worklib.TLATX2HVT:v <0x1c779843>
+			streams:   0, words:     0
+		worklib.TLATX1HVT:v <0x7a5ff516>
+			streams:   0, words:     0
+		worklib.TLATSRXLHVT:v <0x48bbb394>
+			streams:   0, words:     0
+		worklib.TLATSRX4HVT:v <0x076a6377>
+			streams:   0, words:     0
+		worklib.TLATSRX2HVT:v <0x133fef60>
+			streams:   0, words:     0
+		worklib.TLATSRX1HVT:v <0x34adaa4b>
+			streams:   0, words:     0
+		worklib.TLATNXLHVT:v <0x69cca716>
+			streams:   0, words:     0
+		worklib.TLATNX4HVT:v <0x1093be4d>
+			streams:   0, words:     0
+		worklib.TLATNX2HVT:v <0x3fef0615>
+			streams:   0, words:     0
+		worklib.TLATNX1HVT:v <0x30a20270>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX8HVT:v <0x60ce7174>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX6HVT:v <0x2ce61253>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX4HVT:v <0x09a5b004>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX3HVT:v <0x33efb225>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX20HVT:v <0x52b692f0>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX2HVT:v <0x0cf6e02e>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX16HVT:v <0x78cfbba6>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX12HVT:v <0x370af42e>
+			streams:   0, words:     0
+		worklib.TLATNSRXLHVT:v <0x29b633d2>
+			streams:   0, words:     0
+		worklib.TLATNSRX4HVT:v <0x5ce38c47>
+			streams:   0, words:     0
+		worklib.TLATNSRX2HVT:v <0x428e249d>
+			streams:   0, words:     0
+		worklib.TLATNSRX1HVT:v <0x3c5e4062>
+			streams:   0, words:     0
+		worklib.TLATNCAX8HVT:v <0x0ea0212b>
+			streams:   0, words:     0
+		worklib.TLATNCAX6HVT:v <0x18cb71a0>
+			streams:   0, words:     0
+		worklib.TLATNCAX4HVT:v <0x5765df2a>
+			streams:   0, words:     0
+		worklib.TLATNCAX3HVT:v <0x71e8f44f>
+			streams:   0, words:     0
+		worklib.TLATNCAX20HVT:v <0x198a6d87>
+			streams:   0, words:     0
+		worklib.TLATNCAX2HVT:v <0x3f2a4bd1>
+			streams:   0, words:     0
+		worklib.TLATNCAX16HVT:v <0x02613a9b>
+			streams:   0, words:     0
+		worklib.TLATNCAX12HVT:v <0x5c1be87e>
+			streams:   0, words:     0
+		worklib.SMDFFHQX8HVT:v <0x46fe3894>
+			streams:   0, words:     0
+		worklib.SMDFFHQX4HVT:v <0x22f7d7cd>
+			streams:   0, words:     0
+		worklib.SMDFFHQX2HVT:v <0x0cad13d3>
+			streams:   0, words:     0
+		worklib.SMDFFHQX1HVT:v <0x43732995>
+			streams:   0, words:     0
+		worklib.SEDFFXLHVT:v <0x0a0cba12>
+			streams:   0, words:     0
+		worklib.SEDFFX4HVT:v <0x13ba249e>
+			streams:   0, words:     0
+		worklib.SEDFFX2HVT:v <0x1c2a1687>
+			streams:   0, words:     0
+		worklib.SEDFFX1HVT:v <0x5f4f6470>
+			streams:   0, words:     0
+		worklib.SEDFFTRXLHVT:v <0x682c7892>
+			streams:   0, words:     0
+		worklib.SEDFFTRX4HVT:v <0x26ac6f5e>
+			streams:   0, words:     0
+		worklib.SEDFFTRX2HVT:v <0x710399d0>
+			streams:   0, words:     0
+		worklib.SEDFFTRX1HVT:v <0x6b32d205>
+			streams:   0, words:     0
+		worklib.SEDFFHQX8HVT:v <0x3c553451>
+			streams:   0, words:     0
+		worklib.SEDFFHQX4HVT:v <0x48698a07>
+			streams:   0, words:     0
+		worklib.SEDFFHQX2HVT:v <0x5b623df7>
+			streams:   0, words:     0
+		worklib.SEDFFHQX1HVT:v <0x4a14be46>
+			streams:   0, words:     0
+		worklib.SDFFXLHVT:v <0x0fe6cc63>
+			streams:   0, words:     0
+		worklib.SDFFX4HVT:v <0x60216154>
+			streams:   0, words:     0
+		worklib.SDFFX2HVT:v <0x1fb62c21>
+			streams:   0, words:     0
+		worklib.SDFFX1HVT:v <0x24d0e160>
+			streams:   0, words:     0
+		worklib.SDFFTRXLHVT:v <0x040150b7>
+			streams:   0, words:     0
+		worklib.SDFFTRX4HVT:v <0x331232fe>
+			streams:   0, words:     0
+		worklib.SDFFTRX2HVT:v <0x7ef90fb8>
+			streams:   0, words:     0
+		worklib.SDFFTRX1HVT:v <0x311979c0>
+			streams:   0, words:     0
+		worklib.SDFFSXLHVT:v <0x73021692>
+			streams:   0, words:     0
+		worklib.SDFFSX4HVT:v <0x725eac09>
+			streams:   0, words:     0
+		worklib.SDFFSX2HVT:v <0x6df2de5e>
+			streams:   0, words:     0
+		worklib.SDFFSX1HVT:v <0x66898c8e>
+			streams:   0, words:     0
+		worklib.SDFFSRXLHVT:v <0x3f3b8fb2>
+			streams:   0, words:     0
+		worklib.SDFFSRX4HVT:v <0x2a6b87e7>
+			streams:   0, words:     0
+		worklib.SDFFSRX2HVT:v <0x53d52ab5>
+			streams:   0, words:     0
+		worklib.SDFFSRX1HVT:v <0x77f92455>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX8HVT:v <0x58c6a015>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX4HVT:v <0x2b703f6b>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX2HVT:v <0x7bbe980f>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX1HVT:v <0x7acc2366>
+			streams:   0, words:     0
+		worklib.SDFFSHQX8HVT:v <0x55b7d5dd>
+			streams:   0, words:     0
+		worklib.SDFFSHQX4HVT:v <0x36f56f10>
+			streams:   0, words:     0
+		worklib.SDFFSHQX2HVT:v <0x2aecb156>
+			streams:   0, words:     0
+		worklib.SDFFSHQX1HVT:v <0x64e05e75>
+			streams:   0, words:     0
+		worklib.SDFFRXLHVT:v <0x3e141897>
+			streams:   0, words:     0
+		worklib.SDFFRX4HVT:v <0x3f48a20c>
+			streams:   0, words:     0
+		worklib.SDFFRX2HVT:v <0x20e4d05b>
+			streams:   0, words:     0
+		worklib.SDFFRX1HVT:v <0x2b9f828b>
+			streams:   0, words:     0
+		worklib.SDFFRHQX8HVT:v <0x783f4450>
+			streams:   0, words:     0
+		worklib.SDFFRHQX4HVT:v <0x1b7dfe9d>
+			streams:   0, words:     0
+		worklib.SDFFRHQX2HVT:v <0x076420db>
+			streams:   0, words:     0
+		worklib.SDFFQXLHVT:v <0x2f9225a3>
+			streams:   0, words:     0
+		worklib.SDFFQX4HVT:v <0x69f871b3>
+			streams:   0, words:     0
+		worklib.SDFFQX2HVT:v <0x37b509cd>
+			streams:   0, words:     0
+		worklib.SDFFQX1HVT:v <0x69750560>
+			streams:   0, words:     0
+		worklib.SDFFNSRXLHVT:v <0x34fd1b93>
+			streams:   0, words:     0
+		worklib.SDFFNSRX4HVT:v <0x5f8df77e>
+			streams:   0, words:     0
+		worklib.SDFFNSRX2HVT:v <0x44bba2a4>
+			streams:   0, words:     0
+		worklib.SDFFNSRX1HVT:v <0x11d3d000>
+			streams:   0, words:     0
+		worklib.SDFFHQX8HVT:v <0x07264be8>
+			streams:   0, words:     0
+		worklib.SDFFHQX4HVT:v <0x4212738f>
+			streams:   0, words:     0
+		worklib.SDFFHQX2HVT:v <0x7cd65c0e>
+			streams:   0, words:     0
+		worklib.SDFFHQX1HVT:v <0x56ff90a7>
+			streams:   0, words:     0
+		worklib.MDFFHQX8HVT:v <0x3f99ea45>
+			streams:   0, words:     0
+		worklib.MDFFHQX4HVT:v <0x7aadd222>
+			streams:   0, words:     0
+		worklib.MDFFHQX2HVT:v <0x4469fda3>
+			streams:   0, words:     0
+		worklib.MDFFHQX1HVT:v <0x6e40310a>
+			streams:   0, words:     0
+		worklib.EDFFXLHVT:v <0x00589d8c>
+			streams:   0, words:     0
+		worklib.EDFFX4HVT:v <0x2f2f2e53>
+			streams:   0, words:     0
+		worklib.EDFFX2HVT:v <0x042e617e>
+			streams:   0, words:     0
+		worklib.EDFFX1HVT:v <0x5503ad13>
+			streams:   0, words:     0
+		worklib.EDFFTRXLHVT:v <0x09f7388f>
+			streams:   0, words:     0
+		worklib.EDFFTRX4HVT:v <0x1a023e37>
+			streams:   0, words:     0
+		worklib.EDFFTRX2HVT:v <0x7f91743f>
+			streams:   0, words:     0
+		worklib.EDFFTRX1HVT:v <0x3cbe61a9>
+			streams:   0, words:     0
+		worklib.EDFFHQX8HVT:v <0x04758927>
+			streams:   0, words:     0
+		worklib.EDFFHQX4HVT:v <0x4a2f5932>
+			streams:   0, words:     0
+		worklib.EDFFHQX2HVT:v <0x69af5ac3>
+			streams:   0, words:     0
+		worklib.EDFFHQX1HVT:v <0x7cc230c0>
+			streams:   0, words:     0
+		worklib.DFFXLHVT:v <0x7068610a>
+			streams:   0, words:     0
+		worklib.DFFX4HVT:v <0x31d0ec89>
+			streams:   0, words:     0
+		worklib.DFFX2HVT:v <0x7aeecbca>
+			streams:   0, words:     0
+		worklib.DFFX1HVT:v <0x2a3a0302>
+			streams:   0, words:     0
+		worklib.DFFTRXLHVT:v <0x0638f927>
+			streams:   0, words:     0
+		worklib.DFFTRX4HVT:v <0x61224eb3>
+			streams:   0, words:     0
+		worklib.DFFTRX2HVT:v <0x0c30de6a>
+			streams:   0, words:     0
+		worklib.DFFTRX1HVT:v <0x0ff24d6f>
+			streams:   0, words:     0
+		worklib.DFFSXLHVT:v <0x49529ca5>
+			streams:   0, words:     0
+		worklib.DFFSX4HVT:v <0x4331f7fd>
+			streams:   0, words:     0
+		worklib.DFFSX2HVT:v <0x72508001>
+			streams:   0, words:     0
+		worklib.DFFSX1HVT:v <0x721363b6>
+			streams:   0, words:     0
+		worklib.DFFSRXLHVT:v <0x15c3d626>
+			streams:   0, words:     0
+		worklib.DFFSRX4HVT:v <0x53a98236>
+			streams:   0, words:     0
+		worklib.DFFSRX2HVT:v <0x0de4fa48>
+			streams:   0, words:     0
+		worklib.DFFSRX1HVT:v <0x5324f6e5>
+			streams:   0, words:     0
+		worklib.DFFSRHQX8HVT:v <0x134f50a9>
+			streams:   0, words:     0
+		worklib.DFFSRHQX4HVT:v <0x3cbfeb7d>
+			streams:   0, words:     0
+		worklib.DFFSRHQX2HVT:v <0x33b4eede>
+			streams:   0, words:     0
+		worklib.DFFSRHQX1HVT:v <0x686f5fbd>
+			streams:   0, words:     0
+		worklib.DFFSHQX8HVT:v <0x4ee86b3d>
+			streams:   0, words:     0
+		worklib.DFFSHQX4HVT:v <0x19b1c3e9>
+			streams:   0, words:     0
+		worklib.DFFSHQX2HVT:v <0x321d1783>
+			streams:   0, words:     0
+		worklib.DFFSHQX1HVT:v <0x27cb7db6>
+			streams:   0, words:     0
+		worklib.DFFRXLHVT:v <0x0936aa9d>
+			streams:   0, words:     0
+		worklib.DFFRX4HVT:v <0x0355c1c5>
+			streams:   0, words:     0
+		worklib.DFFRX2HVT:v <0x3234b639>
+			streams:   0, words:     0
+		worklib.DFFRX1HVT:v <0x3277558e>
+			streams:   0, words:     0
+		worklib.DFFRHQX8HVT:v <0x5e27999d>
+			streams:   0, words:     0
+		worklib.DFFRHQX4HVT:v <0x097e3149>
+			streams:   0, words:     0
+		worklib.DFFRHQX2HVT:v <0x22d2e523>
+			streams:   0, words:     0
+		worklib.DFFQXLHVT:v <0x2d11b243>
+			streams:   0, words:     0
+		worklib.DFFQX4HVT:v <0x4b5f9247>
+			streams:   0, words:     0
+		worklib.DFFQX2HVT:v <0x7a0aed2d>
+			streams:   0, words:     0
+		worklib.DFFQX1HVT:v <0x1346e20a>
+			streams:   0, words:     0
+		worklib.DFFNSRXLHVT:v <0x034dfd79>
+			streams:   0, words:     0
+		worklib.DFFNSRX4HVT:v <0x3dd23c54>
+			streams:   0, words:     0
+		worklib.DFFNSRX2HVT:v <0x7eff1ab9>
+			streams:   0, words:     0
+		worklib.DFFNSRX1HVT:v <0x4337ba7d>
+			streams:   0, words:     0
+		worklib.DFFHQX8HVT:v <0x0c1f3084>
+			streams:   0, words:     0
+		worklib.DFFHQX4HVT:v <0x6db5acfb>
+			streams:   0, words:     0
+		worklib.DFFHQX2HVT:v <0x282b39ad>
+			streams:   0, words:     0
+		worklib.DFFHQX1HVT:v <0x4ae47306>
+			streams:   0, words:     0
+		worklib.SDFFRHQX1HVT:v <0x00ff9250>
+			streams:   0, words:     0
+		worklib.DFFRHQX1HVT:v <0x7a0ea863>
+			streams:   0, words:     0
+		worklib.tb_decodificador_uart:sv <0x6306d310>
+			streams:   6, words: 12698
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                   529     482
+		UDPs:                      300      14
+		Primitives:              1,955       6
+		Timing outputs:             61       7
+		Registers:                 172     172
+		Scalar wires:              230       -
+		Always blocks:               1       1
+		Initial blocks:              3       3
+		Pseudo assignments:          1       -
+		Timing checks:           2,158      26
+		Interconnect:              154       -
+		Delayed tcheck signals:     48      26
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_decodificador_uart:sv
+Loading snapshot worklib.tb_decodificador_uart:sv .................... Done
+SVSEED default: 1
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb_decodificador_uart.sv, line = 73, pos = 16
+           Scope: tb_decodificador_uart
+            Time: 0 FS + 0
+
+[1151000 ns] Enviando byte: 0x58 (paridade=1)
+[2201000 ns] Enviando byte: 0xa3 (paridade=0)
+[2350000 ns] Byte recebido: 0x58 (paridade=1)
+[3450000 ns] Byte recebido: 0xa3 (paridade=1)
+[4651000 ns] Enviando byte: 0x91 (paridade=1)
+[5701000 ns] Enviando byte: 0x44 (paridade=0)
+[5850000 ns] Byte recebido: 0x91 (paridade=1)
+[6800000 ns] Forca a gerar um 'nao stop' = erro! = nao deve gerar um 'recebido' para 0x44
+[9050000 ns] Fim da simulacao.
+Simulation complete via $finish(1) at time 9050 NS + 0
+./tb_decodificador_uart.sv:113         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 24, 2026 at 17:20:26 -03  (total: 00:00:01)

@@ -1,0 +1,81 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 10, 2026 at 10:01:27 -03
+xrun
+	-64bit
+	-sv
+	-timescale 1ns/10ps
+	-access +rwc
+	-notimingchecks
+	SPRAM256X8.v
+	tb.sv
+	sram_ava3.sv
+Recompiling... reason: file './sram_ava3.sv' is newer than expected.
+	expected: Thu Dec 10 10:01:09 2026
+	actual:   Thu Dec 10 10:01:26 2026
+file: sram_ava3.sv
+	module worklib.sram_ava3:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb:sv <0x1911aff1>
+			streams:  12, words: 10355
+		worklib.sram_ava3:sv <0x341a592e>
+			streams:  10, words:  5513
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                  Instances  Unique
+		Modules:                  4       4
+		UDPs:                     3       1
+		Primitives:              48       7
+		Timing outputs:           8       1
+		Registers:               25      26
+		Scalar wires:            30       -
+		Expanded wires:          24       3
+		Vectored wires:           2       -
+		Always blocks:            7       7
+		Initial blocks:           7       7
+		Parallel blocks:          1       1
+		Pseudo assignments:      17       -
+		Timing checks:           76       -
+		Process Clocks:           4       3
+		Simulation timescale:  10ps
+	Writing initial simulation snapshot: worklib.tb:sv
+Loading snapshot worklib.tb:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+=================Inicio da simulação=================
+1115.00 ns escrita adr=00 dado=e0
+1125.00 ns escrita adr=01 dado=e1
+1135.00 ns escrita adr=02 dado=e2
+1145.00 ns escrita adr=03 dado=e3
+1155.00 ns escrita adr=04 dado=e4
+1165.00 ns escrita adr=05 dado=e5
+1175.00 ns escrita adr=06 dado=e6
+1185.00 ns escrita adr=07 dado=e7
+1195.00 ns escrita adr=08 dado=e8
+1205.00 ns escrita adr=09 dado=e9
+1215.00 ns escrita adr=0a dado=ea
+1225.00 ns escrita adr=0b dado=eb
+1235.00 ns escrita adr=0c dado=ec
+1245.00 ns escrita adr=0d dado=ed
+1255.00 ns escrita adr=0e dado=ee
+1265.00 ns escrita adr=0f dado=ef
+1275.00 ns escrita adr=10 dado=f0
+1285.00 ns escrita adr=11 dado=f1
+1295.00 ns escrita adr=12 dado=f2
+1305.00 ns escrita adr=13 dado=f3
+===================Fim da simulação==================
+
+=====================================================
+Dado lido do endereço 0a = ea
+Quantidade de escritas na memória = 20
+=====================================================
+Simulation complete via $finish(1) at time 1330 NS + 0
+./tb.sv:42         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 10, 2026 at 10:01:28 -03  (total: 00:00:01)

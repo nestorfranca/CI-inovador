@@ -1,0 +1,108 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 26, 2026 at 14:53:48 -03
+xrun
+	-64bit
+	tb_ula32.sv
+	ula32.sv
+Recompiling... reason: file './tb_ula32.sv' is newer than expected.
+	expected: Thu Nov 26 14:52:58 2026
+	actual:   Thu Nov 26 14:53:46 2026
+file: tb_ula32.sv
+	module worklib.tb_ula32:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_ula32
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_ula32:sv <0x71c64cce>
+			streams:  14, words: 32234
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              26      26
+		Scalar wires:            8       -
+		Vectored wires:          5       -
+		Always blocks:           1       1
+		Initial blocks:          5       5
+		Pseudo assignments:      8       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_ula32:sv
+Loading snapshot worklib.tb_ula32:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb_ula32.sv, line = 93, pos = 16
+           Scope: tb_ula32
+            Time: 0 FS + 0
+
+INICIO DA VERIFICACAO
+xmsim: *W,DFSET: $dumpfile has already been set to ula32.vcd.
+            File: ./tb_ula32.sv, line = 231, pos = 16
+           Scope: tb_ula32
+            Time: 0 FS + 0
+
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./tb_ula32.sv, line = 232, pos = 16
+           Scope: tb_ula32
+            Time: 0 FS + 0
+
+INICIO DA VERIFICACAO
+[PASS] CT01 - ADD normal
+[PASS] CT01 - ADD normal
+[PASS] CT02 - ADD com carry
+[PASS] CT02 - ADD com carry
+[PASS] CT03 - ADD overflow positivo
+[PASS] CT03 - ADD overflow positivo
+[PASS] CT04 - ADD overflow negativo
+[PASS] CT04 - ADD overflow negativo
+[PASS] CT05 - SUB resultado positivo
+[PASS] CT05 - SUB resultado positivo
+[PASS] CT06 - SUB resultado negativo
+[PASS] CT06 - SUB resultado negativo
+[PASS] CT07 - SUB resultado zero
+[PASS] CT07 - SUB resultado zero
+[PASS] CT08 - SUB com overflow
+[PASS] CT08 - SUB com overflow
+[PASS] CT09 - AND
+[PASS] CT09 - AND
+[PASS] CT10 - OR
+[PASS] CT10 - OR
+[PASS] CT11 - XOR
+[PASS] CT11 - XOR
+[PASS] CT12 - NOT
+[PASS] CT12 - NOT
+[PASS] CT13 - SLL
+[PASS] CT13 - SLL
+[PASS] CT14 - SRL
+[PASS] CT14 - SRL
+[PASS] CT15 - SLL 31 posicoes
+[PASS] CT15 - SLL 31 posicoes
+[PASS] CT16 - SRL 31 posicoes
+[PASS] CT16 - SRL 31 posicoes
+[PASS] CT17 - SLL zero posicoes
+[PASS] CT17 - SLL zero posicoes
+[PASS] CT18 - SRL zero posicoes
+[PASS] CT18 - SRL zero posicoes
+[FAIL] CT19 - NOT ignora B
+A=a5a5f0f0 B=ffffffff OP=101
+RESULT obtido   = 00000000
+RESULT esperado = 5a5a0f0f
+Flags obtidas   = 1000
+Flags esperadas = 0000
+--------------------------------
+RELATORIO FINAL
+Total de testes : 37
+Testes aprovados: 36
+Testes reprovados: 1
+--------------------------------
+xmsim: *F,FATSEV (./tb_ula32.sv,222): (time 190 NS).
+tb_ula32
+VERIFICACAO REPROVADA
+Simulation terminated via $fatal(1) at time 190 NS + 0
+./tb_ula32.sv:222             $fatal(1, "VERIFICACAO REPROVADA");
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 26, 2026 at 14:53:49 -03  (total: 00:00:01)

@@ -1,0 +1,65 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 16, 2026 at 16:28:28 -03
+xrun
+	-64bit
+	tb.sv
+	seq.sv
+	-access rw
+	-gui
+Recompiling... reason: file './seq.sv' is newer than expected.
+	expected: Mon Nov 16 16:26:10 2026
+	actual:   Mon Nov 16 16:28:21 2026
+file: seq.sv
+	module worklib.seq:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.seq:sv <0x35c0e0e7>
+			streams:   4, words:   918
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                  Instances  Unique
+		Modules:                  2       2
+		Registers:                6       6
+		Scalar wires:             5       -
+		Always blocks:            3       3
+		Initial blocks:           5       5
+		Cont. assignments:        1       1
+		Pseudo assignments:       3       -
+		Process Clocks:           1       1
+		Simulation timescale:  10ps
+	Writing initial simulation snapshot: worklib.tb:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb.clk tb.match tb.reset tb.x
+Created probe 1
+xcelium> run
+Comecou o teste
+Simulation complete via $finish(1) at time 10 US + 0
+./tb.sv:29     #10000 $finish();
+xcelium> probe -create -shm tb.U1.x tb.U1.clk tb.U1.match tb.U1.proxima_sequencia tb.U1.reset tb.U1.sequencia_atual
+Created probe 2
+xcelium> run
+xmsim: *E,RNFNSH: Cannot continue simulation due to a previous $finish.
+xcelium> reset
+SVSEED default: 1
+Loaded snapshot worklib.tb:sv
+xcelium> run
+Comecou o teste
+Simulation complete via $finish(1) at time 10 US + 0
+./tb.sv:29     #10000 $finish();
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 16, 2026 at 16:31:42 -03  (total: 00:03:14)

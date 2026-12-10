@@ -1,0 +1,5101 @@
+$date
+    Dec 10, 2026  08:59:00
+$end
+$version
+    TOOL:	xmsim(64)	24.09-s001
+$end
+$timescale
+    10 ps
+$end
+
+$scope module tb $end
+$var reg       1 !    clk $end
+$var reg       1 "    w_a $end
+$var reg       1 #    r_a $end
+$var reg       1 $    reset $end
+$var reg       8 %    d_a [7:0] $end
+$var reg       8 &    a_a [7:0] $end
+$var reg       1 '    w_b $end
+$var reg       1 (    r_b $end
+$var reg       8 )    d_b [7:0] $end
+$var reg       8 *    a_b [7:0] $end
+$var integer  32 +    i $end
+$var wire      1 ,    pronto_a  $end
+$var wire      1 -    pronto_b  $end
+$var integer  32 .    x $end
+
+$scope module U1 $end
+$var wire      1 /    clk  $end
+$var wire      1 0    reset  $end
+$var wire      1 1    w_a  $end
+$var wire      1 2    r_a  $end
+$var wire      1 3    d_a [7] $end
+$var wire      1 4    d_a [6] $end
+$var wire      1 5    d_a [5] $end
+$var wire      1 6    d_a [4] $end
+$var wire      1 7    d_a [3] $end
+$var wire      1 8    d_a [2] $end
+$var wire      1 9    d_a [1] $end
+$var wire      1 :    d_a [0] $end
+$var wire      1 ;    a_a [7] $end
+$var wire      1 <    a_a [6] $end
+$var wire      1 =    a_a [5] $end
+$var wire      1 >    a_a [4] $end
+$var wire      1 ?    a_a [3] $end
+$var wire      1 @    a_a [2] $end
+$var wire      1 A    a_a [1] $end
+$var wire      1 B    a_a [0] $end
+$var wire      1 C    w_b  $end
+$var wire      1 D    r_b  $end
+$var wire      1 E    d_b [7] $end
+$var wire      1 F    d_b [6] $end
+$var wire      1 G    d_b [5] $end
+$var wire      1 H    d_b [4] $end
+$var wire      1 I    d_b [3] $end
+$var wire      1 J    d_b [2] $end
+$var wire      1 K    d_b [1] $end
+$var wire      1 L    d_b [0] $end
+$var wire      1 M    a_b [7] $end
+$var wire      1 N    a_b [6] $end
+$var wire      1 O    a_b [5] $end
+$var wire      1 P    a_b [4] $end
+$var wire      1 Q    a_b [3] $end
+$var wire      1 R    a_b [2] $end
+$var wire      1 S    a_b [1] $end
+$var wire      1 T    a_b [0] $end
+$var reg       8 U    q_a [7:0] $end
+$var reg       1 V    pronto_a $end
+$var reg       8 W    q_b [7:0] $end
+$var reg       1 X    pronto_b $end
+$var reg       1 Y    web $end
+$var wire      1 Z    q [7] $end
+$var wire      1 [    q [6] $end
+$var wire      1 \    q [5] $end
+$var wire      1 ]    q [4] $end
+$var wire      1 ^    q [3] $end
+$var wire      1 _    q [2] $end
+$var wire      1 `    q [1] $end
+$var wire      1 a    q [0] $end
+$var reg       8 b    d [7:0] $end
+$var reg       8 c    a [7:0] $end
+$var reg       8 d    prox_q_a [7:0] $end
+$var reg       8 e    prox_q_b [7:0] $end
+$var reg       4 f    estado_atual [3:0] $end
+$var reg       4 g    prox_estado [3:0] $end
+
+$scope module U1 $end
+$var wire      1 Z    Q [7] $end
+$var wire      1 [    Q [6] $end
+$var wire      1 \    Q [5] $end
+$var wire      1 ]    Q [4] $end
+$var wire      1 ^    Q [3] $end
+$var wire      1 _    Q [2] $end
+$var wire      1 `    Q [1] $end
+$var wire      1 a    Q [0] $end
+$var wire      1 h    RTEST  $end
+$var wire      1 i    D [7] $end
+$var wire      1 j    D [6] $end
+$var wire      1 k    D [5] $end
+$var wire      1 l    D [4] $end
+$var wire      1 m    D [3] $end
+$var wire      1 n    D [2] $end
+$var wire      1 o    D [1] $end
+$var wire      1 p    D [0] $end
+$var wire      1 q    ADR [7] $end
+$var wire      1 r    ADR [6] $end
+$var wire      1 s    ADR [5] $end
+$var wire      1 t    ADR [4] $end
+$var wire      1 u    ADR [3] $end
+$var wire      1 v    ADR [2] $end
+$var wire      1 w    ADR [1] $end
+$var wire      1 x    ADR [0] $end
+$var wire      1 /    CLK  $end
+$var wire      1 y    ENB  $end
+$var wire      1 z    WEB  $end
+$var wire      1 {    OEB  $end
+$var wire      1 |    ramvdd  $end
+$var wire      1 }    ramgnd  $end
+$var parameter  8 ~    ram_init_file $end
+$var wire      1 !!   QI [7] $end
+$var wire      1 "!   QI [6] $end
+$var wire      1 #!   QI [5] $end
+$var wire      1 $!   QI [4] $end
+$var wire      1 %!   QI [3] $end
+$var wire      1 &!   QI [2] $end
+$var wire      1 '!   QI [1] $end
+$var wire      1 (!   QI [0] $end
+$var wire      1 )!   D_ [7] $end
+$var wire      1 *!   D_ [6] $end
+$var wire      1 +!   D_ [5] $end
+$var wire      1 ,!   D_ [4] $end
+$var wire      1 -!   D_ [3] $end
+$var wire      1 .!   D_ [2] $end
+$var wire      1 /!   D_ [1] $end
+$var wire      1 0!   D_ [0] $end
+$var wire      1 1!   ADR_ [7] $end
+$var wire      1 2!   ADR_ [6] $end
+$var wire      1 3!   ADR_ [5] $end
+$var wire      1 4!   ADR_ [4] $end
+$var wire      1 5!   ADR_ [3] $end
+$var wire      1 6!   ADR_ [2] $end
+$var wire      1 7!   ADR_ [1] $end
+$var wire      1 8!   ADR_ [0] $end
+$var reg       1 9!   NOTIFY_REG $end
+$var reg       1 :!   NOTIFY_ADR $end
+$var reg       1 ;!   NOTIFY_WEB $end
+$var wire      1 <!   OEB_  $end
+$var wire      1 =!   WEB_  $end
+$var wire      1 >!   ENB_  $end
+$var wire      1 ?!   CLK_  $end
+$var wire      1 @!   ramgndi  $end
+$var wire      1 A!   supply_OK  $end
+$var reg       1 B!   RTEST_ $end
+$var reg       1 C!   rt $end
+$var wire      1 D!   cleanWrite_  $end
+$var wire      1 E!   cleanWrite  $end
+$var wire      1 F!   enableMem  $end
+$var wire      1 G!   possRead  $end
+$var wire      1 H!   cleanWriteN  $end
+$var wire      1 I!   RW  $end
+$var wire      1 J!   T_OK_Q  $end
+$var wire      1 K!   T_OK_ADR  $end
+$var wire      1 L!   T_OK_QI  $end
+$var wire      1 M!   RWL  $end
+$var wire      1 N!   TOK  $end
+$var wire      1 O!   NRWL  $end
+$var reg       1 P!   last_CLK_ $end
+
+$scope module sub1 $end
+$var wire      1 !!   QI [7] $end
+$var wire      1 "!   QI [6] $end
+$var wire      1 #!   QI [5] $end
+$var wire      1 $!   QI [4] $end
+$var wire      1 %!   QI [3] $end
+$var wire      1 &!   QI [2] $end
+$var wire      1 '!   QI [1] $end
+$var wire      1 (!   QI [0] $end
+$var wire      1 )!   D [7] $end
+$var wire      1 *!   D [6] $end
+$var wire      1 +!   D [5] $end
+$var wire      1 ,!   D [4] $end
+$var wire      1 -!   D [3] $end
+$var wire      1 .!   D [2] $end
+$var wire      1 /!   D [1] $end
+$var wire      1 0!   D [0] $end
+$var wire      1 1!   ADR [7] $end
+$var wire      1 2!   ADR [6] $end
+$var wire      1 3!   ADR [5] $end
+$var wire      1 4!   ADR [4] $end
+$var wire      1 5!   ADR [3] $end
+$var wire      1 6!   ADR [2] $end
+$var wire      1 7!   ADR [1] $end
+$var wire      1 8!   ADR [0] $end
+$var wire      1 ?!   CLK  $end
+$var wire      1 G!   possRead  $end
+$var wire      1 E!   cleanWrite  $end
+$var wire      1 J!   Q_OK  $end
+$var parameter  8 Q!   ram_init_file $end
+$var reg       8 R!   QR [7:0] $end
+$var reg       8 S!   RAM_matrix[0] [7:0] $end
+$var reg       8 T!   RAM_matrix[1] [7:0] $end
+$var reg       8 U!   RAM_matrix[2] [7:0] $end
+$var reg       8 V!   RAM_matrix[3] [7:0] $end
+$var reg       8 W!   RAM_matrix[4] [7:0] $end
+$var reg       8 X!   RAM_matrix[5] [7:0] $end
+$var reg       8 Y!   RAM_matrix[6] [7:0] $end
+$var reg       8 Z!   RAM_matrix[7] [7:0] $end
+$var reg       8 [!   RAM_matrix[8] [7:0] $end
+$var reg       8 \!   RAM_matrix[9] [7:0] $end
+$var reg       8 ]!   RAM_matrix[10] [7:0] $end
+$var reg       8 ^!   RAM_matrix[11] [7:0] $end
+$var reg       8 _!   RAM_matrix[12] [7:0] $end
+$var reg       8 `!   RAM_matrix[13] [7:0] $end
+$var reg       8 a!   RAM_matrix[14] [7:0] $end
+$var reg       8 b!   RAM_matrix[15] [7:0] $end
+$var reg       8 c!   RAM_matrix[16] [7:0] $end
+$var reg       8 d!   RAM_matrix[17] [7:0] $end
+$var reg       8 e!   RAM_matrix[18] [7:0] $end
+$var reg       8 f!   RAM_matrix[19] [7:0] $end
+$var reg       8 g!   RAM_matrix[20] [7:0] $end
+$var reg       8 h!   RAM_matrix[21] [7:0] $end
+$var reg       8 i!   RAM_matrix[22] [7:0] $end
+$var reg       8 j!   RAM_matrix[23] [7:0] $end
+$var reg       8 k!   RAM_matrix[24] [7:0] $end
+$var reg       8 l!   RAM_matrix[25] [7:0] $end
+$var reg       8 m!   RAM_matrix[26] [7:0] $end
+$var reg       8 n!   RAM_matrix[27] [7:0] $end
+$var reg       8 o!   RAM_matrix[28] [7:0] $end
+$var reg       8 p!   RAM_matrix[29] [7:0] $end
+$var reg       8 q!   RAM_matrix[30] [7:0] $end
+$var reg       8 r!   RAM_matrix[31] [7:0] $end
+$var reg       8 s!   RAM_matrix[32] [7:0] $end
+$var reg       8 t!   RAM_matrix[33] [7:0] $end
+$var reg       8 u!   RAM_matrix[34] [7:0] $end
+$var reg       8 v!   RAM_matrix[35] [7:0] $end
+$var reg       8 w!   RAM_matrix[36] [7:0] $end
+$var reg       8 x!   RAM_matrix[37] [7:0] $end
+$var reg       8 y!   RAM_matrix[38] [7:0] $end
+$var reg       8 z!   RAM_matrix[39] [7:0] $end
+$var reg       8 {!   RAM_matrix[40] [7:0] $end
+$var reg       8 |!   RAM_matrix[41] [7:0] $end
+$var reg       8 }!   RAM_matrix[42] [7:0] $end
+$var reg       8 ~!   RAM_matrix[43] [7:0] $end
+$var reg       8 !"   RAM_matrix[44] [7:0] $end
+$var reg       8 ""   RAM_matrix[45] [7:0] $end
+$var reg       8 #"   RAM_matrix[46] [7:0] $end
+$var reg       8 $"   RAM_matrix[47] [7:0] $end
+$var reg       8 %"   RAM_matrix[48] [7:0] $end
+$var reg       8 &"   RAM_matrix[49] [7:0] $end
+$var reg       8 '"   RAM_matrix[50] [7:0] $end
+$var reg       8 ("   RAM_matrix[51] [7:0] $end
+$var reg       8 )"   RAM_matrix[52] [7:0] $end
+$var reg       8 *"   RAM_matrix[53] [7:0] $end
+$var reg       8 +"   RAM_matrix[54] [7:0] $end
+$var reg       8 ,"   RAM_matrix[55] [7:0] $end
+$var reg       8 -"   RAM_matrix[56] [7:0] $end
+$var reg       8 ."   RAM_matrix[57] [7:0] $end
+$var reg       8 /"   RAM_matrix[58] [7:0] $end
+$var reg       8 0"   RAM_matrix[59] [7:0] $end
+$var reg       8 1"   RAM_matrix[60] [7:0] $end
+$var reg       8 2"   RAM_matrix[61] [7:0] $end
+$var reg       8 3"   RAM_matrix[62] [7:0] $end
+$var reg       8 4"   RAM_matrix[63] [7:0] $end
+$var reg       8 5"   RAM_matrix[64] [7:0] $end
+$var reg       8 6"   RAM_matrix[65] [7:0] $end
+$var reg       8 7"   RAM_matrix[66] [7:0] $end
+$var reg       8 8"   RAM_matrix[67] [7:0] $end
+$var reg       8 9"   RAM_matrix[68] [7:0] $end
+$var reg       8 :"   RAM_matrix[69] [7:0] $end
+$var reg       8 ;"   RAM_matrix[70] [7:0] $end
+$var reg       8 <"   RAM_matrix[71] [7:0] $end
+$var reg       8 ="   RAM_matrix[72] [7:0] $end
+$var reg       8 >"   RAM_matrix[73] [7:0] $end
+$var reg       8 ?"   RAM_matrix[74] [7:0] $end
+$var reg       8 @"   RAM_matrix[75] [7:0] $end
+$var reg       8 A"   RAM_matrix[76] [7:0] $end
+$var reg       8 B"   RAM_matrix[77] [7:0] $end
+$var reg       8 C"   RAM_matrix[78] [7:0] $end
+$var reg       8 D"   RAM_matrix[79] [7:0] $end
+$var reg       8 E"   RAM_matrix[80] [7:0] $end
+$var reg       8 F"   RAM_matrix[81] [7:0] $end
+$var reg       8 G"   RAM_matrix[82] [7:0] $end
+$var reg       8 H"   RAM_matrix[83] [7:0] $end
+$var reg       8 I"   RAM_matrix[84] [7:0] $end
+$var reg       8 J"   RAM_matrix[85] [7:0] $end
+$var reg       8 K"   RAM_matrix[86] [7:0] $end
+$var reg       8 L"   RAM_matrix[87] [7:0] $end
+$var reg       8 M"   RAM_matrix[88] [7:0] $end
+$var reg       8 N"   RAM_matrix[89] [7:0] $end
+$var reg       8 O"   RAM_matrix[90] [7:0] $end
+$var reg       8 P"   RAM_matrix[91] [7:0] $end
+$var reg       8 Q"   RAM_matrix[92] [7:0] $end
+$var reg       8 R"   RAM_matrix[93] [7:0] $end
+$var reg       8 S"   RAM_matrix[94] [7:0] $end
+$var reg       8 T"   RAM_matrix[95] [7:0] $end
+$var reg       8 U"   RAM_matrix[96] [7:0] $end
+$var reg       8 V"   RAM_matrix[97] [7:0] $end
+$var reg       8 W"   RAM_matrix[98] [7:0] $end
+$var reg       8 X"   RAM_matrix[99] [7:0] $end
+$var reg       8 Y"   RAM_matrix[100] [7:0] $end
+$var reg       8 Z"   RAM_matrix[101] [7:0] $end
+$var reg       8 ["   RAM_matrix[102] [7:0] $end
+$var reg       8 \"   RAM_matrix[103] [7:0] $end
+$var reg       8 ]"   RAM_matrix[104] [7:0] $end
+$var reg       8 ^"   RAM_matrix[105] [7:0] $end
+$var reg       8 _"   RAM_matrix[106] [7:0] $end
+$var reg       8 `"   RAM_matrix[107] [7:0] $end
+$var reg       8 a"   RAM_matrix[108] [7:0] $end
+$var reg       8 b"   RAM_matrix[109] [7:0] $end
+$var reg       8 c"   RAM_matrix[110] [7:0] $end
+$var reg       8 d"   RAM_matrix[111] [7:0] $end
+$var reg       8 e"   RAM_matrix[112] [7:0] $end
+$var reg       8 f"   RAM_matrix[113] [7:0] $end
+$var reg       8 g"   RAM_matrix[114] [7:0] $end
+$var reg       8 h"   RAM_matrix[115] [7:0] $end
+$var reg       8 i"   RAM_matrix[116] [7:0] $end
+$var reg       8 j"   RAM_matrix[117] [7:0] $end
+$var reg       8 k"   RAM_matrix[118] [7:0] $end
+$var reg       8 l"   RAM_matrix[119] [7:0] $end
+$var reg       8 m"   RAM_matrix[120] [7:0] $end
+$var reg       8 n"   RAM_matrix[121] [7:0] $end
+$var reg       8 o"   RAM_matrix[122] [7:0] $end
+$var reg       8 p"   RAM_matrix[123] [7:0] $end
+$var reg       8 q"   RAM_matrix[124] [7:0] $end
+$var reg       8 r"   RAM_matrix[125] [7:0] $end
+$var reg       8 s"   RAM_matrix[126] [7:0] $end
+$var reg       8 t"   RAM_matrix[127] [7:0] $end
+$var reg       8 u"   RAM_matrix[128] [7:0] $end
+$var reg       8 v"   RAM_matrix[129] [7:0] $end
+$var reg       8 w"   RAM_matrix[130] [7:0] $end
+$var reg       8 x"   RAM_matrix[131] [7:0] $end
+$var reg       8 y"   RAM_matrix[132] [7:0] $end
+$var reg       8 z"   RAM_matrix[133] [7:0] $end
+$var reg       8 {"   RAM_matrix[134] [7:0] $end
+$var reg       8 |"   RAM_matrix[135] [7:0] $end
+$var reg       8 }"   RAM_matrix[136] [7:0] $end
+$var reg       8 ~"   RAM_matrix[137] [7:0] $end
+$var reg       8 !#   RAM_matrix[138] [7:0] $end
+$var reg       8 "#   RAM_matrix[139] [7:0] $end
+$var reg       8 ##   RAM_matrix[140] [7:0] $end
+$var reg       8 $#   RAM_matrix[141] [7:0] $end
+$var reg       8 %#   RAM_matrix[142] [7:0] $end
+$var reg       8 &#   RAM_matrix[143] [7:0] $end
+$var reg       8 '#   RAM_matrix[144] [7:0] $end
+$var reg       8 (#   RAM_matrix[145] [7:0] $end
+$var reg       8 )#   RAM_matrix[146] [7:0] $end
+$var reg       8 *#   RAM_matrix[147] [7:0] $end
+$var reg       8 +#   RAM_matrix[148] [7:0] $end
+$var reg       8 ,#   RAM_matrix[149] [7:0] $end
+$var reg       8 -#   RAM_matrix[150] [7:0] $end
+$var reg       8 .#   RAM_matrix[151] [7:0] $end
+$var reg       8 /#   RAM_matrix[152] [7:0] $end
+$var reg       8 0#   RAM_matrix[153] [7:0] $end
+$var reg       8 1#   RAM_matrix[154] [7:0] $end
+$var reg       8 2#   RAM_matrix[155] [7:0] $end
+$var reg       8 3#   RAM_matrix[156] [7:0] $end
+$var reg       8 4#   RAM_matrix[157] [7:0] $end
+$var reg       8 5#   RAM_matrix[158] [7:0] $end
+$var reg       8 6#   RAM_matrix[159] [7:0] $end
+$var reg       8 7#   RAM_matrix[160] [7:0] $end
+$var reg       8 8#   RAM_matrix[161] [7:0] $end
+$var reg       8 9#   RAM_matrix[162] [7:0] $end
+$var reg       8 :#   RAM_matrix[163] [7:0] $end
+$var reg       8 ;#   RAM_matrix[164] [7:0] $end
+$var reg       8 <#   RAM_matrix[165] [7:0] $end
+$var reg       8 =#   RAM_matrix[166] [7:0] $end
+$var reg       8 >#   RAM_matrix[167] [7:0] $end
+$var reg       8 ?#   RAM_matrix[168] [7:0] $end
+$var reg       8 @#   RAM_matrix[169] [7:0] $end
+$var reg       8 A#   RAM_matrix[170] [7:0] $end
+$var reg       8 B#   RAM_matrix[171] [7:0] $end
+$var reg       8 C#   RAM_matrix[172] [7:0] $end
+$var reg       8 D#   RAM_matrix[173] [7:0] $end
+$var reg       8 E#   RAM_matrix[174] [7:0] $end
+$var reg       8 F#   RAM_matrix[175] [7:0] $end
+$var reg       8 G#   RAM_matrix[176] [7:0] $end
+$var reg       8 H#   RAM_matrix[177] [7:0] $end
+$var reg       8 I#   RAM_matrix[178] [7:0] $end
+$var reg       8 J#   RAM_matrix[179] [7:0] $end
+$var reg       8 K#   RAM_matrix[180] [7:0] $end
+$var reg       8 L#   RAM_matrix[181] [7:0] $end
+$var reg       8 M#   RAM_matrix[182] [7:0] $end
+$var reg       8 N#   RAM_matrix[183] [7:0] $end
+$var reg       8 O#   RAM_matrix[184] [7:0] $end
+$var reg       8 P#   RAM_matrix[185] [7:0] $end
+$var reg       8 Q#   RAM_matrix[186] [7:0] $end
+$var reg       8 R#   RAM_matrix[187] [7:0] $end
+$var reg       8 S#   RAM_matrix[188] [7:0] $end
+$var reg       8 T#   RAM_matrix[189] [7:0] $end
+$var reg       8 U#   RAM_matrix[190] [7:0] $end
+$var reg       8 V#   RAM_matrix[191] [7:0] $end
+$var reg       8 W#   RAM_matrix[192] [7:0] $end
+$var reg       8 X#   RAM_matrix[193] [7:0] $end
+$var reg       8 Y#   RAM_matrix[194] [7:0] $end
+$var reg       8 Z#   RAM_matrix[195] [7:0] $end
+$var reg       8 [#   RAM_matrix[196] [7:0] $end
+$var reg       8 \#   RAM_matrix[197] [7:0] $end
+$var reg       8 ]#   RAM_matrix[198] [7:0] $end
+$var reg       8 ^#   RAM_matrix[199] [7:0] $end
+$var reg       8 _#   RAM_matrix[200] [7:0] $end
+$var reg       8 `#   RAM_matrix[201] [7:0] $end
+$var reg       8 a#   RAM_matrix[202] [7:0] $end
+$var reg       8 b#   RAM_matrix[203] [7:0] $end
+$var reg       8 c#   RAM_matrix[204] [7:0] $end
+$var reg       8 d#   RAM_matrix[205] [7:0] $end
+$var reg       8 e#   RAM_matrix[206] [7:0] $end
+$var reg       8 f#   RAM_matrix[207] [7:0] $end
+$var reg       8 g#   RAM_matrix[208] [7:0] $end
+$var reg       8 h#   RAM_matrix[209] [7:0] $end
+$var reg       8 i#   RAM_matrix[210] [7:0] $end
+$var reg       8 j#   RAM_matrix[211] [7:0] $end
+$var reg       8 k#   RAM_matrix[212] [7:0] $end
+$var reg       8 l#   RAM_matrix[213] [7:0] $end
+$var reg       8 m#   RAM_matrix[214] [7:0] $end
+$var reg       8 n#   RAM_matrix[215] [7:0] $end
+$var reg       8 o#   RAM_matrix[216] [7:0] $end
+$var reg       8 p#   RAM_matrix[217] [7:0] $end
+$var reg       8 q#   RAM_matrix[218] [7:0] $end
+$var reg       8 r#   RAM_matrix[219] [7:0] $end
+$var reg       8 s#   RAM_matrix[220] [7:0] $end
+$var reg       8 t#   RAM_matrix[221] [7:0] $end
+$var reg       8 u#   RAM_matrix[222] [7:0] $end
+$var reg       8 v#   RAM_matrix[223] [7:0] $end
+$var reg       8 w#   RAM_matrix[224] [7:0] $end
+$var reg       8 x#   RAM_matrix[225] [7:0] $end
+$var reg       8 y#   RAM_matrix[226] [7:0] $end
+$var reg       8 z#   RAM_matrix[227] [7:0] $end
+$var reg       8 {#   RAM_matrix[228] [7:0] $end
+$var reg       8 |#   RAM_matrix[229] [7:0] $end
+$var reg       8 }#   RAM_matrix[230] [7:0] $end
+$var reg       8 ~#   RAM_matrix[231] [7:0] $end
+$var reg       8 !$   RAM_matrix[232] [7:0] $end
+$var reg       8 "$   RAM_matrix[233] [7:0] $end
+$var reg       8 #$   RAM_matrix[234] [7:0] $end
+$var reg       8 $$   RAM_matrix[235] [7:0] $end
+$var reg       8 %$   RAM_matrix[236] [7:0] $end
+$var reg       8 &$   RAM_matrix[237] [7:0] $end
+$var reg       8 '$   RAM_matrix[238] [7:0] $end
+$var reg       8 ($   RAM_matrix[239] [7:0] $end
+$var reg       8 )$   RAM_matrix[240] [7:0] $end
+$var reg       8 *$   RAM_matrix[241] [7:0] $end
+$var reg       8 +$   RAM_matrix[242] [7:0] $end
+$var reg       8 ,$   RAM_matrix[243] [7:0] $end
+$var reg       8 -$   RAM_matrix[244] [7:0] $end
+$var reg       8 .$   RAM_matrix[245] [7:0] $end
+$var reg       8 /$   RAM_matrix[246] [7:0] $end
+$var reg       8 0$   RAM_matrix[247] [7:0] $end
+$var reg       8 1$   RAM_matrix[248] [7:0] $end
+$var reg       8 2$   RAM_matrix[249] [7:0] $end
+$var reg       8 3$   RAM_matrix[250] [7:0] $end
+$var reg       8 4$   RAM_matrix[251] [7:0] $end
+$var reg       8 5$   RAM_matrix[252] [7:0] $end
+$var reg       8 6$   RAM_matrix[253] [7:0] $end
+$var reg       8 7$   RAM_matrix[254] [7:0] $end
+$var reg       8 8$   RAM_matrix[255] [7:0] $end
+$var integer  32 9$   i $end
+$var reg       8 :$   D_X [7:0] $end
+$var integer  32 ;$   addr_cnt $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+b0 Q!
+b0 ~
+0!
+0"
+0#
+1$
+bx %
+bx &
+0'
+0(
+bx )
+bx *
+b0 +
+0,
+0-
+b100000000 .
+0/
+10
+01
+02
+x3
+x4
+x5
+x6
+x7
+x8
+x9
+x:
+x;
+x<
+x=
+x>
+x?
+x@
+xA
+xB
+0C
+0D
+xE
+xF
+xG
+xH
+xI
+xJ
+xK
+xL
+xM
+xN
+xO
+xP
+xQ
+xR
+xS
+xT
+bx U
+0V
+bx W
+0X
+1Y
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+bx b
+bx c
+b0 d
+b0 e
+bx f
+b0 g
+0h
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+0y
+1z
+0{
+1|
+0}
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+x)!
+x*!
+x+!
+x,!
+x-!
+x.!
+x/!
+x0!
+x1!
+x2!
+x3!
+x4!
+x5!
+x6!
+x7!
+x8!
+x9!
+x:!
+x;!
+0<!
+1=!
+0>!
+0?!
+1@!
+1A!
+0B!
+0C!
+0D!
+0E!
+1F!
+1G!
+1H!
+1I!
+xJ!
+xK!
+xL!
+xM!
+xN!
+xO!
+0P!
+bx R!
+bx S!
+bx T!
+bx U!
+bx V!
+bx W!
+bx X!
+bx Y!
+bx Z!
+bx [!
+bx \!
+bx ]!
+bx ^!
+bx _!
+bx `!
+bx a!
+bx b!
+bx c!
+bx d!
+bx e!
+bx f!
+bx g!
+bx h!
+bx i!
+bx j!
+bx k!
+bx l!
+bx m!
+bx n!
+bx o!
+bx p!
+bx q!
+bx r!
+bx s!
+bx t!
+bx u!
+bx v!
+bx w!
+bx x!
+bx y!
+bx z!
+bx {!
+bx |!
+bx }!
+bx ~!
+bx !"
+bx ""
+bx #"
+bx $"
+bx %"
+bx &"
+bx '"
+bx ("
+bx )"
+bx *"
+bx +"
+bx ,"
+bx -"
+bx ."
+bx /"
+bx 0"
+bx 1"
+bx 2"
+bx 3"
+bx 4"
+bx 5"
+bx 6"
+bx 7"
+bx 8"
+bx 9"
+bx :"
+bx ;"
+bx <"
+bx ="
+bx >"
+bx ?"
+bx @"
+bx A"
+bx B"
+bx C"
+bx D"
+bx E"
+bx F"
+bx G"
+bx H"
+bx I"
+bx J"
+bx K"
+bx L"
+bx M"
+bx N"
+bx O"
+bx P"
+bx Q"
+bx R"
+bx S"
+bx T"
+bx U"
+bx V"
+bx W"
+bx X"
+bx Y"
+bx Z"
+bx ["
+bx \"
+bx ]"
+bx ^"
+bx _"
+bx `"
+bx a"
+bx b"
+bx c"
+bx d"
+bx e"
+bx f"
+bx g"
+bx h"
+bx i"
+bx j"
+bx k"
+bx l"
+bx m"
+bx n"
+bx o"
+bx p"
+bx q"
+bx r"
+bx s"
+bx t"
+bx u"
+bx v"
+bx w"
+bx x"
+bx y"
+bx z"
+bx {"
+bx |"
+bx }"
+bx ~"
+bx !#
+bx "#
+bx ##
+bx $#
+bx %#
+bx &#
+bx '#
+bx (#
+bx )#
+bx *#
+bx +#
+bx ,#
+bx -#
+bx .#
+bx /#
+bx 0#
+bx 1#
+bx 2#
+bx 3#
+bx 4#
+bx 5#
+bx 6#
+bx 7#
+bx 8#
+bx 9#
+bx :#
+bx ;#
+bx <#
+bx =#
+bx >#
+bx ?#
+bx @#
+bx A#
+bx B#
+bx C#
+bx D#
+bx E#
+bx F#
+bx G#
+bx H#
+bx I#
+bx J#
+bx K#
+bx L#
+bx M#
+bx N#
+bx O#
+bx P#
+bx Q#
+bx R#
+bx S#
+bx T#
+bx U#
+bx V#
+bx W#
+bx X#
+bx Y#
+bx Z#
+bx [#
+bx \#
+bx ]#
+bx ^#
+bx _#
+bx `#
+bx a#
+bx b#
+bx c#
+bx d#
+bx e#
+bx f#
+bx g#
+bx h#
+bx i#
+bx j#
+bx k#
+bx l#
+bx m#
+bx n#
+bx o#
+bx p#
+bx q#
+bx r#
+bx s#
+bx t#
+bx u#
+bx v#
+bx w#
+bx x#
+bx y#
+bx z#
+bx {#
+bx |#
+bx }#
+bx ~#
+bx !$
+bx "$
+bx #$
+bx $$
+bx %$
+bx &$
+bx '$
+bx ($
+bx )$
+bx *$
+bx +$
+bx ,$
+bx -$
+bx .$
+bx /$
+bx 0$
+bx 1$
+bx 2$
+bx 3$
+bx 4$
+bx 5$
+bx 6$
+bx 7$
+bx 8$
+bx 9$
+bx :$
+bx ;$
+$end
+#500
+1!
+1/
+1?!
+1M!
+1L!
+1K!
+1N!
+0O!
+1J!
+b0 f
+b0 U
+b0 W
+1P!
+#1000
+0!
+0/
+0?!
+0P!
+#1500
+1!
+1/
+1?!
+1P!
+#2000
+0!
+0/
+0?!
+0P!
+#2500
+1!
+1/
+1?!
+1P!
+#3000
+0!
+0/
+0?!
+0P!
+#3500
+1!
+1/
+1?!
+1P!
+#4000
+0!
+0/
+0?!
+0P!
+#4500
+1!
+1/
+1?!
+1P!
+#5000
+0!
+0/
+0?!
+0P!
+#5500
+1!
+1/
+1?!
+1P!
+#5600
+0$
+00
+#6000
+0!
+0/
+0?!
+0P!
+#6500
+1!
+1/
+1?!
+1P!
+#7000
+0!
+0/
+0?!
+0P!
+#7500
+1!
+1/
+1?!
+1P!
+#8000
+0!
+0/
+0?!
+0P!
+#8500
+1!
+1/
+1?!
+1P!
+#9000
+0!
+0/
+0?!
+0P!
+#9500
+1!
+1/
+1?!
+1P!
+#10000
+0!
+0/
+0?!
+0P!
+#10500
+1!
+1/
+1?!
+1P!
+#11000
+0!
+0/
+0?!
+0P!
+#11500
+1!
+1/
+1?!
+1P!
+#12000
+0!
+0/
+0?!
+0P!
+#12500
+1!
+1/
+1?!
+1P!
+#13000
+0!
+0/
+0?!
+0P!
+#13500
+1!
+1/
+1?!
+1P!
+#14000
+0!
+0/
+0?!
+0P!
+#14500
+1!
+1/
+1?!
+1P!
+#15000
+0!
+0/
+0?!
+0P!
+#15500
+1!
+1/
+1?!
+1P!
+#16000
+0!
+0/
+0?!
+0P!
+#16500
+1!
+1/
+1?!
+1P!
+#17000
+0!
+0/
+0?!
+0P!
+#17500
+1!
+1/
+1?!
+1P!
+#18000
+0!
+0/
+0?!
+0P!
+#18500
+1!
+1/
+1?!
+1P!
+#19000
+0!
+0/
+0?!
+0P!
+#19500
+1!
+1/
+1?!
+1P!
+#20000
+0!
+0/
+0?!
+0P!
+#20500
+1!
+1/
+1?!
+1P!
+#21000
+0!
+0/
+0?!
+0P!
+#21500
+1!
+1/
+1?!
+1P!
+#22000
+0!
+0/
+0?!
+0P!
+#22500
+1!
+1/
+1?!
+1P!
+#23000
+0!
+0/
+0?!
+0P!
+#23500
+1!
+1/
+1?!
+1P!
+#24000
+0!
+0/
+0?!
+0P!
+#24500
+1!
+1/
+1?!
+1P!
+#25000
+0!
+0/
+0?!
+0P!
+#25500
+1!
+1/
+1?!
+1P!
+#26000
+0!
+0/
+0?!
+0P!
+#26500
+1!
+1/
+1?!
+1P!
+#27000
+0!
+0/
+0?!
+0P!
+#27500
+1!
+1/
+1?!
+1P!
+#28000
+0!
+0/
+0?!
+0P!
+#28500
+1!
+1/
+1?!
+1P!
+#29000
+0!
+0/
+0?!
+0P!
+#29500
+1!
+1/
+1?!
+1P!
+#30000
+0!
+0/
+0?!
+0P!
+#30500
+1!
+1/
+1?!
+1P!
+#31000
+0!
+0/
+0?!
+0P!
+#31500
+1!
+1/
+1?!
+1P!
+#32000
+0!
+0/
+0?!
+0P!
+#32500
+1!
+1/
+1?!
+1P!
+#33000
+0!
+0/
+0?!
+0P!
+#33500
+1!
+1/
+1?!
+1P!
+#34000
+0!
+0/
+0?!
+0P!
+#34500
+1!
+1/
+1?!
+1P!
+#35000
+0!
+0/
+0?!
+0P!
+#35500
+1!
+1/
+1?!
+1P!
+#36000
+0!
+0/
+0?!
+0P!
+#36500
+1!
+1/
+1?!
+1P!
+#37000
+0!
+0/
+0?!
+0P!
+#37500
+1!
+1/
+1?!
+1P!
+#38000
+0!
+0/
+0?!
+0P!
+#38500
+1!
+1/
+1?!
+1P!
+#39000
+0!
+0/
+0?!
+0P!
+#39500
+1!
+1/
+1?!
+1P!
+#40000
+0!
+0/
+0?!
+0P!
+#40500
+1!
+1/
+1?!
+1P!
+#41000
+0!
+0/
+0?!
+0P!
+#41500
+1!
+1/
+1?!
+1P!
+#42000
+0!
+0/
+0?!
+0P!
+#42500
+1!
+1/
+1?!
+1P!
+#43000
+0!
+0/
+0?!
+0P!
+#43500
+1!
+1/
+1?!
+1P!
+#44000
+0!
+0/
+0?!
+0P!
+#44500
+1!
+1/
+1?!
+1P!
+#45000
+0!
+0/
+0?!
+0P!
+#45500
+1!
+1/
+1?!
+1P!
+#46000
+0!
+0/
+0?!
+0P!
+#46500
+1!
+1/
+1?!
+1P!
+#47000
+0!
+0/
+0?!
+0P!
+#47500
+1!
+1/
+1?!
+1P!
+#48000
+0!
+0/
+0?!
+0P!
+#48500
+1!
+1/
+1?!
+1P!
+#49000
+0!
+0/
+0?!
+0P!
+#49500
+1!
+1/
+1?!
+1P!
+#50000
+0!
+0/
+0?!
+0P!
+#50500
+1!
+1/
+1?!
+1P!
+#51000
+0!
+0/
+0?!
+0P!
+#51500
+1!
+1/
+1?!
+1P!
+#52000
+0!
+0/
+0?!
+0P!
+#52500
+1!
+1/
+1?!
+1P!
+#53000
+0!
+0/
+0?!
+0P!
+#53500
+1!
+1/
+1?!
+1P!
+#54000
+0!
+0/
+0?!
+0P!
+#54500
+1!
+1/
+1?!
+1P!
+#55000
+0!
+0/
+0?!
+0P!
+#55500
+1!
+1/
+1?!
+1P!
+#56000
+0!
+0/
+0?!
+0P!
+#56500
+1!
+1/
+1?!
+1P!
+#57000
+0!
+0/
+0?!
+0P!
+#57500
+1!
+1/
+1?!
+1P!
+#58000
+0!
+0/
+0?!
+0P!
+#58500
+1!
+1/
+1?!
+1P!
+#59000
+0!
+0/
+0?!
+0P!
+#59500
+1!
+1/
+1?!
+1P!
+#60000
+0!
+0/
+0?!
+0P!
+#60500
+1!
+1/
+1?!
+1P!
+#61000
+0!
+0/
+0?!
+0P!
+#61500
+1!
+1/
+1?!
+1P!
+#62000
+0!
+0/
+0?!
+0P!
+#62500
+1!
+1/
+1?!
+1P!
+#63000
+0!
+0/
+0?!
+0P!
+#63500
+1!
+1/
+1?!
+1P!
+#64000
+0!
+0/
+0?!
+0P!
+#64500
+1!
+1/
+1?!
+1P!
+#65000
+0!
+0/
+0?!
+0P!
+#65500
+1!
+1/
+1?!
+1P!
+#66000
+0!
+0/
+0?!
+0P!
+#66500
+1!
+1/
+1?!
+1P!
+#67000
+0!
+0/
+0?!
+0P!
+#67500
+1!
+1/
+1?!
+1P!
+#68000
+0!
+0/
+0?!
+0P!
+#68500
+1!
+1/
+1?!
+1P!
+#69000
+0!
+0/
+0?!
+0P!
+#69500
+1!
+1/
+1?!
+1P!
+#70000
+0!
+0/
+0?!
+0P!
+#70500
+1!
+1/
+1?!
+1P!
+#71000
+0!
+0/
+0?!
+0P!
+#71500
+1!
+1/
+1?!
+1P!
+#72000
+0!
+0/
+0?!
+0P!
+#72500
+1!
+1/
+1?!
+1P!
+#73000
+0!
+0/
+0?!
+0P!
+#73500
+1!
+1/
+1?!
+1P!
+#74000
+0!
+0/
+0?!
+0P!
+#74500
+1!
+1/
+1?!
+1P!
+#75000
+0!
+0/
+0?!
+0P!
+#75500
+1!
+1/
+1?!
+1P!
+#76000
+0!
+0/
+0?!
+0P!
+#76500
+1!
+1/
+1?!
+1P!
+#77000
+0!
+0/
+0?!
+0P!
+#77500
+1!
+1/
+1?!
+1P!
+#78000
+0!
+0/
+0?!
+0P!
+#78500
+1!
+1/
+1?!
+1P!
+#79000
+0!
+0/
+0?!
+0P!
+#79500
+1!
+1/
+1?!
+1P!
+#80000
+0!
+0/
+0?!
+0P!
+#80500
+1!
+1/
+1?!
+1P!
+#81000
+0!
+0/
+0?!
+0P!
+#81500
+1!
+1/
+1?!
+1P!
+#82000
+0!
+0/
+0?!
+0P!
+#82500
+1!
+1/
+1?!
+1P!
+#83000
+0!
+0/
+0?!
+0P!
+#83500
+1!
+1/
+1?!
+1P!
+#84000
+0!
+0/
+0?!
+0P!
+#84500
+1!
+1/
+1?!
+1P!
+#85000
+0!
+0/
+0?!
+0P!
+#85500
+1!
+1/
+1?!
+1P!
+#86000
+0!
+0/
+0?!
+0P!
+#86500
+1!
+1/
+1?!
+1P!
+#87000
+0!
+0/
+0?!
+0P!
+#87500
+1!
+1/
+1?!
+1P!
+#88000
+0!
+0/
+0?!
+0P!
+#88500
+1!
+1/
+1?!
+1P!
+#89000
+0!
+0/
+0?!
+0P!
+#89500
+1!
+1/
+1?!
+1P!
+#90000
+0!
+0/
+0?!
+0P!
+#90500
+1!
+1/
+1?!
+1P!
+#91000
+0!
+0/
+0?!
+0P!
+#91500
+1!
+1/
+1?!
+1P!
+#92000
+0!
+0/
+0?!
+0P!
+#92500
+1!
+1/
+1?!
+1P!
+#93000
+0!
+0/
+0?!
+0P!
+#93500
+1!
+1/
+1?!
+1P!
+#94000
+0!
+0/
+0?!
+0P!
+#94500
+1!
+1/
+1?!
+1P!
+#95000
+0!
+0/
+0?!
+0P!
+#95500
+1!
+1/
+1?!
+1P!
+#96000
+0!
+0/
+0?!
+0P!
+#96500
+1!
+1/
+1?!
+1P!
+#97000
+0!
+0/
+0?!
+0P!
+#97500
+1!
+1/
+1?!
+1P!
+#98000
+0!
+0/
+0?!
+0P!
+#98500
+1!
+1/
+1?!
+1P!
+#99000
+0!
+0/
+0?!
+0P!
+#99500
+1!
+1/
+1?!
+1P!
+#100000
+1C!
+0!
+0/
+0?!
+0P!
+#100500
+1!
+1/
+1?!
+1B!
+1h
+1P!
+#101000
+0!
+0/
+0?!
+0P!
+#101500
+1!
+1/
+1?!
+1P!
+#102000
+0!
+0/
+0?!
+0P!
+#102500
+1!
+1/
+1?!
+1P!
+#103000
+0!
+0/
+0?!
+0P!
+#103500
+1!
+1/
+1?!
+1P!
+#104000
+0!
+0/
+0?!
+0P!
+#104500
+1!
+1/
+1?!
+1P!
+#105000
+0!
+0/
+0?!
+0P!
+#105500
+1!
+1/
+1?!
+1P!
+#106000
+0!
+0/
+0?!
+0P!
+#106500
+1!
+1/
+1?!
+1P!
+#107000
+0!
+0/
+0?!
+0P!
+#107500
+1!
+1/
+1?!
+1P!
+#107600
+b0 &
+b10101011 %
+13
+04
+15
+06
+17
+08
+19
+1:
+0;
+0<
+0=
+0>
+0?
+0@
+0A
+0B
+#108000
+0!
+0/
+0?!
+0P!
+#108500
+1!
+1/
+1?!
+1P!
+#108600
+1"
+11
+b1 g
+#109000
+0!
+0/
+0?!
+0P!
+#109500
+1!
+1/
+1?!
+b1 f
+1P!
+b0 g
+b10101011 b
+b0 c
+0Y
+b111 g
+0z
+0q
+0r
+0s
+0t
+0u
+0v
+0w
+0x
+1i
+0j
+1k
+0l
+1m
+0n
+1o
+1p
+10!
+1/!
+0.!
+1-!
+0,!
+1+!
+0*!
+1)!
+08!
+07!
+06!
+05!
+04!
+03!
+02!
+01!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#109600
+b1 &
+1B
+b0 g
+bx c
+bx b
+1Y
+b10101011 b
+b1 c
+0Y
+b111 g
+1x
+18!
+#110000
+0!
+0/
+0?!
+0P!
+#110500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b10101011 T!
+b111 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1V
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#110600
+b0 &
+0B
+0V
+1V
+#110700
+0"
+01
+0V
+1V
+#111000
+0!
+0/
+0?!
+0P!
+#111500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0V
+0,
+#111600
+b101 +
+b100 +
+#112000
+0!
+0/
+0?!
+0P!
+#112500
+1!
+b11 +
+1/
+1?!
+1P!
+#113000
+0!
+0/
+0?!
+0P!
+#113500
+1!
+b10 +
+1/
+1?!
+1P!
+#114000
+0!
+0/
+0?!
+0P!
+#114500
+1!
+b1 +
+1/
+1?!
+1P!
+#115000
+0!
+0/
+0?!
+0P!
+#115500
+1!
+b0 +
+1/
+1?!
+1P!
+#116000
+0!
+0/
+0?!
+0P!
+#116500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1P!
+#116600
+b1101101 &
+b1111000 %
+03
+14
+16
+09
+0:
+1<
+1=
+1?
+1@
+1B
+#117000
+0!
+0/
+0?!
+0P!
+#117500
+1!
+1/
+1?!
+1P!
+#118000
+0!
+0/
+0?!
+0P!
+#118500
+1!
+1/
+1?!
+1P!
+#118600
+1"
+11
+b1 g
+#119000
+0!
+0/
+0?!
+0P!
+#119500
+1!
+1/
+1?!
+b1 f
+1P!
+b0 g
+b1111000 b
+b1101101 c
+0Y
+b111 g
+0z
+0q
+1r
+1s
+0t
+1u
+1v
+0w
+1x
+0i
+1j
+1k
+1l
+1m
+0n
+0o
+0p
+00!
+0/!
+0.!
+1-!
+1,!
+1+!
+1*!
+0)!
+18!
+07!
+16!
+15!
+04!
+13!
+12!
+01!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#120000
+0!
+0/
+0?!
+0P!
+#120500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b1111000 b"
+b111 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1V
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#120700
+0"
+01
+0V
+1V
+#121000
+0!
+0/
+0?!
+0P!
+#121500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0V
+0,
+#121600
+1#
+12
+b10 g
+#122000
+0!
+0/
+0?!
+0P!
+#122500
+1!
+1/
+1?!
+b10 f
+1P!
+b0 g
+b1101101 c
+b110 g
+0q
+1r
+1s
+0t
+1u
+1v
+0w
+1x
+18!
+07!
+16!
+15!
+04!
+13!
+12!
+01!
+0:!
+xK!
+xN!
+xJ!
+#122600
+b1000 +
+b111 +
+#123000
+0!
+0/
+0?!
+0P!
+#123500
+1!
+b110 +
+1/
+1?!
+1K!
+1N!
+1J!
+b1111000 R!
+0(!
+0'!
+0&!
+1%!
+1$!
+1#!
+1"!
+0!!
+b110 f
+1P!
+b0 g
+bx c
+b111 g
+b1101101 c
+bx d
+#123893
+0a
+0`
+0_
+1^
+1]
+1\
+1[
+0Z
+b0 g
+b0 d
+bx c
+b111 g
+b1101101 c
+b1111000 d
+#124000
+0!
+0/
+0?!
+0P!
+#124500
+1!
+b101 +
+1/
+1?!
+b111 f
+b1111000 U
+1P!
+b0 g
+bx c
+1V
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#124893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0V
+1V
+#124900
+0#
+02
+0V
+1V
+#125000
+0!
+0/
+0?!
+0P!
+#125500
+1!
+b100 +
+1/
+1?!
+1K!
+1N!
+1J!
+0!!
+1"!
+1#!
+1$!
+1%!
+0&!
+0'!
+0(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0V
+0,
+#126000
+0!
+0/
+0?!
+0P!
+#126500
+1!
+b11 +
+1/
+1?!
+1P!
+#127000
+0!
+0/
+0?!
+0P!
+#127500
+1!
+b10 +
+1/
+1?!
+1P!
+#128000
+0!
+0/
+0?!
+0P!
+#128500
+1!
+b1 +
+1/
+1?!
+1P!
+#129000
+0!
+0/
+0?!
+0P!
+#129500
+1!
+b0 +
+1/
+1?!
+1P!
+#130000
+0!
+0/
+0?!
+0P!
+#130500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1P!
+#130600
+b1100 &
+b100 %
+04
+05
+06
+07
+18
+0<
+0=
+0B
+#131000
+0!
+0/
+0?!
+0P!
+#131500
+1!
+1/
+1?!
+1P!
+#132000
+0!
+0/
+0?!
+0P!
+#132500
+1!
+1/
+1?!
+1P!
+#132600
+1"
+11
+b1 g
+#133000
+0!
+0/
+0?!
+0P!
+#133500
+1!
+1/
+1?!
+b1 f
+1P!
+b0 g
+b100 b
+b1100 c
+0Y
+b111 g
+0z
+0q
+0r
+0s
+0t
+1u
+1v
+0w
+0x
+0i
+0j
+0k
+0l
+0m
+1n
+0o
+0p
+00!
+0/!
+1.!
+0-!
+0,!
+0+!
+0*!
+0)!
+08!
+07!
+16!
+15!
+04!
+03!
+02!
+01!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#134000
+0!
+0/
+0?!
+0P!
+#134500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b100 _!
+b111 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1V
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#134700
+0"
+01
+0V
+1V
+#135000
+0!
+0/
+0?!
+0P!
+#135500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0V
+0,
+#135600
+1#
+12
+b10 g
+#136000
+0!
+0/
+0?!
+0P!
+#136500
+1!
+1/
+1?!
+b10 f
+1P!
+b0 g
+b1100 c
+b110 g
+0q
+0r
+0s
+0t
+1u
+1v
+0w
+0x
+08!
+07!
+16!
+15!
+04!
+03!
+02!
+01!
+0:!
+xK!
+xN!
+xJ!
+#136600
+b11 +
+b10 +
+#137000
+0!
+0/
+0?!
+0P!
+#137500
+1!
+b1 +
+1/
+1?!
+1K!
+1N!
+1J!
+b100 R!
+0(!
+0'!
+1&!
+0%!
+0$!
+0#!
+0"!
+0!!
+b110 f
+1P!
+b0 g
+bx c
+b111 g
+b1100 c
+bx d
+#137893
+0a
+0`
+1_
+0^
+0]
+0\
+0[
+0Z
+b0 g
+b1111000 d
+bx c
+b111 g
+b1100 c
+b100 d
+#138000
+0!
+0/
+0?!
+0P!
+#138500
+1!
+b0 +
+1/
+1?!
+b111 f
+b100 U
+1P!
+b0 g
+bx c
+1V
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#138893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0V
+1V
+#138900
+0#
+02
+0V
+1V
+#139000
+0!
+0/
+0?!
+0P!
+#139500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1K!
+1N!
+1J!
+0!!
+0"!
+0#!
+0$!
+0%!
+1&!
+0'!
+0(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0V
+0,
+#139600
+b1100010 &
+b1001 %
+17
+08
+1:
+1<
+1=
+0?
+0@
+1A
+#140000
+0!
+0/
+0?!
+0P!
+#140500
+1!
+1/
+1?!
+1P!
+#141000
+0!
+0/
+0?!
+0P!
+#141500
+1!
+1/
+1?!
+1P!
+#141600
+1"
+11
+b1 g
+#142000
+0!
+0/
+0?!
+0P!
+#142500
+1!
+1/
+1?!
+b1 f
+1P!
+b0 g
+b1001 b
+b1100010 c
+0Y
+b111 g
+0z
+0q
+1r
+1s
+0t
+0u
+0v
+1w
+0x
+0i
+0j
+0k
+0l
+1m
+0n
+0o
+1p
+10!
+0/!
+0.!
+1-!
+0,!
+0+!
+0*!
+0)!
+08!
+17!
+06!
+05!
+04!
+13!
+12!
+01!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#143000
+0!
+0/
+0?!
+0P!
+#143500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b1001 W"
+b111 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1V
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#143700
+0"
+01
+0V
+1V
+#144000
+0!
+0/
+0?!
+0P!
+#144500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0V
+0,
+#144600
+1#
+12
+b10 g
+#145000
+0!
+0/
+0?!
+0P!
+#145500
+1!
+1/
+1?!
+b10 f
+1P!
+b0 g
+b1100010 c
+b110 g
+0q
+1r
+1s
+0t
+0u
+0v
+1w
+0x
+08!
+17!
+06!
+05!
+04!
+13!
+12!
+01!
+0:!
+xK!
+xN!
+xJ!
+#145600
+b11 +
+b10 +
+#146000
+0!
+0/
+0?!
+0P!
+#146500
+1!
+b1 +
+1/
+1?!
+1K!
+1N!
+1J!
+b1001 R!
+1(!
+0'!
+0&!
+1%!
+0$!
+0#!
+0"!
+0!!
+b110 f
+1P!
+b0 g
+bx c
+b111 g
+b1100010 c
+bx d
+#146893
+1a
+0`
+0_
+1^
+0]
+0\
+0[
+0Z
+b0 g
+b100 d
+bx c
+b111 g
+b1100010 c
+b1001 d
+#147000
+0!
+0/
+0?!
+0P!
+#147500
+1!
+b0 +
+1/
+1?!
+b111 f
+b1001 U
+1P!
+b0 g
+bx c
+1V
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#147893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0V
+1V
+#147900
+0#
+02
+0V
+1V
+#148000
+0!
+0/
+0?!
+0P!
+#148500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1K!
+1N!
+1J!
+0!!
+0"!
+0#!
+0$!
+1%!
+0&!
+0'!
+1(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0V
+0,
+#148600
+b10110001 &
+b10001011 %
+13
+19
+1;
+0<
+1>
+0A
+1B
+#149000
+0!
+0/
+0?!
+0P!
+#149500
+1!
+1/
+1?!
+1P!
+#150000
+0!
+0/
+0?!
+0P!
+#150500
+1!
+1/
+1?!
+1P!
+#150600
+1"
+11
+b1 g
+#151000
+0!
+0/
+0?!
+0P!
+#151500
+1!
+1/
+1?!
+b1 f
+1P!
+b0 g
+b10001011 b
+b10110001 c
+0Y
+b111 g
+0z
+1q
+0r
+1s
+1t
+0u
+0v
+0w
+1x
+1i
+0j
+0k
+0l
+1m
+0n
+1o
+1p
+10!
+1/!
+0.!
+1-!
+0,!
+0+!
+0*!
+1)!
+18!
+07!
+06!
+05!
+14!
+13!
+02!
+11!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#152000
+0!
+0/
+0?!
+0P!
+#152500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b10001011 H#
+b111 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1V
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#152700
+0"
+01
+0V
+1V
+#153000
+0!
+0/
+0?!
+0P!
+#153500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0V
+0,
+#153600
+1#
+12
+b10 g
+#154000
+0!
+0/
+0?!
+0P!
+#154500
+1!
+1/
+1?!
+b10 f
+1P!
+b0 g
+b10110001 c
+b110 g
+1q
+0r
+1s
+1t
+0u
+0v
+0w
+1x
+18!
+07!
+06!
+05!
+14!
+13!
+02!
+11!
+0:!
+xK!
+xN!
+xJ!
+#154600
+b111 +
+b110 +
+#155000
+0!
+0/
+0?!
+0P!
+#155500
+1!
+b101 +
+1/
+1?!
+1K!
+1N!
+1J!
+b10001011 R!
+1(!
+1'!
+0&!
+1%!
+0$!
+0#!
+0"!
+1!!
+b110 f
+1P!
+b0 g
+bx c
+b111 g
+b10110001 c
+bx d
+#155893
+1a
+1`
+0_
+1^
+0]
+0\
+0[
+1Z
+b0 g
+b1001 d
+bx c
+b111 g
+b10110001 c
+b10001011 d
+#156000
+0!
+0/
+0?!
+0P!
+#156500
+1!
+b100 +
+1/
+1?!
+b111 f
+b10001011 U
+1P!
+b0 g
+bx c
+1V
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1,
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#156893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0V
+1V
+#156900
+0#
+02
+0V
+1V
+#157000
+0!
+0/
+0?!
+0P!
+#157500
+1!
+b11 +
+1/
+1?!
+1K!
+1N!
+1J!
+1!!
+0"!
+0#!
+0$!
+1%!
+0&!
+1'!
+1(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0V
+0,
+#158000
+0!
+0/
+0?!
+0P!
+#158500
+1!
+b10 +
+1/
+1?!
+1P!
+#159000
+0!
+0/
+0?!
+0P!
+#159500
+1!
+b1 +
+1/
+1?!
+1P!
+#160000
+0!
+0/
+0?!
+0P!
+#160500
+1!
+b0 +
+1/
+1?!
+1P!
+#161000
+0!
+0/
+0?!
+0P!
+#161500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1P!
+#161600
+b10011101 *
+b1110001 )
+0E
+1F
+1G
+1H
+0I
+0J
+0K
+1L
+1M
+0N
+0O
+1P
+1Q
+1R
+0S
+1T
+#162000
+0!
+0/
+0?!
+0P!
+#162500
+1!
+1/
+1?!
+1P!
+#163000
+0!
+0/
+0?!
+0P!
+#163500
+1!
+1/
+1?!
+1P!
+#163600
+1'
+1C
+b11 g
+#164000
+0!
+0/
+0?!
+0P!
+#164500
+1!
+1/
+1?!
+b11 f
+1P!
+b0 g
+b1110001 b
+b10011101 c
+0Y
+b1001 g
+0z
+1q
+0r
+0s
+1t
+1u
+1v
+0w
+1x
+0i
+1j
+1k
+1l
+0m
+0n
+0o
+1p
+10!
+0/!
+0.!
+0-!
+1,!
+1+!
+1*!
+0)!
+18!
+07!
+16!
+15!
+14!
+03!
+02!
+11!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#165000
+0!
+0/
+0?!
+0P!
+#165500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b1110001 4#
+b1001 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1X
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1-
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#165700
+0'
+0C
+0X
+1X
+#166000
+0!
+0/
+0?!
+0P!
+#166500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0X
+0-
+#166600
+1(
+1D
+b100 g
+#167000
+0!
+0/
+0?!
+0P!
+#167500
+1!
+1/
+1?!
+b100 f
+1P!
+b0 g
+b10011101 c
+b1000 g
+1q
+0r
+0s
+1t
+1u
+1v
+0w
+1x
+18!
+07!
+16!
+15!
+14!
+03!
+02!
+11!
+0:!
+xK!
+xN!
+xJ!
+#167600
+b1000 +
+b111 +
+#168000
+0!
+0/
+0?!
+0P!
+#168500
+1!
+b110 +
+1/
+1?!
+1K!
+1N!
+1J!
+b1110001 R!
+1(!
+0'!
+0&!
+0%!
+1$!
+1#!
+1"!
+0!!
+b1000 f
+1P!
+b0 g
+bx c
+bx e
+b10011101 c
+b1001 g
+#168893
+1a
+0`
+0_
+0^
+1]
+1\
+1[
+0Z
+b0 g
+b0 e
+bx c
+b1110001 e
+b10011101 c
+b1001 g
+#169000
+0!
+0/
+0?!
+0P!
+#169500
+1!
+b101 +
+1/
+1?!
+b1001 f
+b1110001 W
+1P!
+b0 g
+bx c
+1X
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1-
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#169893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0X
+1X
+#169900
+0(
+0D
+0X
+1X
+#170000
+0!
+0/
+0?!
+0P!
+#170500
+1!
+b100 +
+1/
+1?!
+1K!
+1N!
+1J!
+0!!
+1"!
+1#!
+1$!
+0%!
+0&!
+0'!
+1(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0X
+0-
+#171000
+0!
+0/
+0?!
+0P!
+#171500
+1!
+b11 +
+1/
+1?!
+1P!
+#172000
+0!
+0/
+0?!
+0P!
+#172500
+1!
+b10 +
+1/
+1?!
+1P!
+#173000
+0!
+0/
+0?!
+0P!
+#173500
+1!
+b1 +
+1/
+1?!
+1P!
+#174000
+0!
+0/
+0?!
+0P!
+#174500
+1!
+b0 +
+1/
+1?!
+1P!
+#175000
+0!
+0/
+0?!
+0P!
+#175500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1P!
+#175600
+b11100 *
+b10010 )
+0F
+0G
+1K
+0L
+0M
+0T
+#176000
+0!
+0/
+0?!
+0P!
+#176500
+1!
+1/
+1?!
+1P!
+#177000
+0!
+0/
+0?!
+0P!
+#177500
+1!
+1/
+1?!
+1P!
+#177600
+1'
+1C
+b11 g
+#178000
+0!
+0/
+0?!
+0P!
+#178500
+1!
+1/
+1?!
+b11 f
+1P!
+b0 g
+b10010 b
+b11100 c
+0Y
+b1001 g
+0z
+0q
+0r
+0s
+1t
+1u
+1v
+0w
+0x
+0i
+0j
+0k
+1l
+0m
+0n
+1o
+0p
+00!
+1/!
+0.!
+0-!
+1,!
+0+!
+0*!
+0)!
+08!
+07!
+16!
+15!
+14!
+03!
+02!
+01!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#179000
+0!
+0/
+0?!
+0P!
+#179500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b10010 o!
+b1001 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1X
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1-
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#179700
+0'
+0C
+0X
+1X
+#180000
+0!
+0/
+0?!
+0P!
+#180500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0X
+0-
+#180600
+1(
+1D
+b100 g
+#181000
+0!
+0/
+0?!
+0P!
+#181500
+1!
+1/
+1?!
+b100 f
+1P!
+b0 g
+b11100 c
+b1000 g
+0q
+0r
+0s
+1t
+1u
+1v
+0w
+0x
+08!
+07!
+16!
+15!
+14!
+03!
+02!
+01!
+0:!
+xK!
+xN!
+xJ!
+#181600
+b10 +
+b1 +
+#182000
+0!
+0/
+0?!
+0P!
+#182500
+1!
+b0 +
+1/
+1?!
+1K!
+1N!
+1J!
+b10010 R!
+0(!
+1'!
+0&!
+0%!
+1$!
+0#!
+0"!
+0!!
+b1000 f
+1P!
+b0 g
+bx c
+bx e
+b11100 c
+b1001 g
+#182893
+0a
+1`
+0_
+0^
+1]
+0\
+0[
+0Z
+b0 g
+b1110001 e
+bx c
+b10010 e
+b11100 c
+b1001 g
+#183000
+0!
+0/
+0?!
+0P!
+#183500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+b1001 f
+b10010 W
+1P!
+b0 g
+bx c
+1X
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1-
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#183600
+b1010 *
+b1011010 )
+1F
+1I
+0P
+0R
+1S
+0X
+1X
+#183893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0X
+1X
+#183900
+0(
+0D
+0X
+1X
+#184000
+0!
+0/
+0?!
+0P!
+#184500
+1!
+1/
+1?!
+1K!
+1N!
+1J!
+0!!
+0"!
+0#!
+1$!
+0%!
+0&!
+1'!
+0(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0X
+0-
+#185000
+0!
+0/
+0?!
+0P!
+#185500
+1!
+1/
+1?!
+1P!
+#185600
+1'
+1C
+b11 g
+#186000
+0!
+0/
+0?!
+0P!
+#186500
+1!
+1/
+1?!
+b11 f
+1P!
+b0 g
+b1011010 b
+b1010 c
+0Y
+b1001 g
+0z
+0q
+0r
+0s
+0t
+1u
+0v
+1w
+0x
+0i
+1j
+0k
+1l
+1m
+0n
+1o
+0p
+00!
+1/!
+0.!
+1-!
+1,!
+0+!
+1*!
+0)!
+08!
+17!
+06!
+15!
+04!
+03!
+02!
+01!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#187000
+0!
+0/
+0?!
+0P!
+#187500
+1!
+1/
+1?!
+0M!
+1K!
+0N!
+1O!
+1J!
+b1011010 ]!
+b1001 f
+1P!
+b0 g
+bx c
+bx b
+1Y
+1X
+1z
+xi
+xj
+xk
+xl
+xm
+xn
+xo
+xp
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1-
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+x0!
+x/!
+x.!
+x-!
+x,!
+x+!
+x*!
+x)!
+1=!
+0D!
+1G!
+0E!
+1H!
+1I!
+1:!
+1;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#187700
+0'
+0C
+0X
+1X
+#188000
+0!
+0/
+0?!
+0P!
+#188500
+1!
+1/
+1?!
+1M!
+1K!
+1N!
+0O!
+1J!
+b0 f
+1P!
+0X
+0-
+#188600
+1(
+1D
+b100 g
+#189000
+0!
+0/
+0?!
+0P!
+#189500
+1!
+1/
+1?!
+b100 f
+1P!
+b0 g
+b1010 c
+b1000 g
+0q
+0r
+0s
+0t
+1u
+0v
+1w
+0x
+08!
+17!
+06!
+15!
+04!
+03!
+02!
+01!
+0:!
+xK!
+xN!
+xJ!
+#189600
+b111 +
+b110 +
+#190000
+0!
+0/
+0?!
+0P!
+#190500
+1!
+b101 +
+1/
+1?!
+1K!
+1N!
+1J!
+b1011010 R!
+0(!
+1'!
+0&!
+1%!
+1$!
+0#!
+1"!
+0!!
+b1000 f
+1P!
+b0 g
+bx c
+bx e
+b1010 c
+b1001 g
+#190893
+0a
+1`
+0_
+1^
+1]
+0\
+1[
+0Z
+b0 g
+b10010 e
+bx c
+b1011010 e
+b1010 c
+b1001 g
+#191000
+0!
+0/
+0?!
+0P!
+#191500
+1!
+b100 +
+1/
+1?!
+b1001 f
+b1011010 W
+1P!
+b0 g
+bx c
+1X
+xq
+xr
+xs
+xt
+xu
+xv
+xw
+xx
+1-
+x8!
+x7!
+x6!
+x5!
+x4!
+x3!
+x2!
+x1!
+1:!
+xK!
+xN!
+xJ!
+x!!
+x"!
+x#!
+x$!
+x%!
+x&!
+x'!
+x(!
+#191893
+xZ
+x[
+x\
+x]
+x^
+x_
+x`
+xa
+0X
+1X
+#191900
+0(
+0D
+0X
+1X
+#192000
+0!
+0/
+0?!
+0P!
+#192500
+1!
+b11 +
+1/
+1?!
+1K!
+1N!
+1J!
+0!!
+1"!
+0#!
+1$!
+1%!
+0&!
+1'!
+0(!
+bx R!
+x(!
+x'!
+x&!
+x%!
+x$!
+x#!
+x"!
+x!!
+b0 f
+1P!
+0X
+0-
+#193000
+0!
+0/
+0?!
+0P!
+#193500
+1!
+b10 +
+1/
+1?!
+1P!
+#194000
+0!
+0/
+0?!
+0P!
+#194500
+1!
+b1 +
+1/
+1?!
+1P!
+#195000
+0!
+0/
+0?!
+0P!
+#195500
+1!
+b0 +
+1/
+1?!
+1P!
+#196000
+0!
+0/
+0?!
+0P!
+#196500
+1!
+b11111111111111111111111111111111 +
+1/
+1?!
+1P!
+#196600
+b11110110 *
+b11111101 )
+1E
+1G
+1J
+0K
+1L
+1M
+1N
+1O
+1P
+0Q
+1R
+#197000
+0!
+0/
+0?!
+0P!
+#197500
+1!
+1/
+1?!
+1P!
+#198000
+0!
+0/
+0?!
+0P!
+#198500
+1!
+1/
+1?!
+1P!
+#198600
+1'
+1C
+b11 g
+#199000
+0!
+0/
+0?!
+0P!
+#199500
+1!
+1/
+1?!
+b11 f
+1P!
+b0 g
+b11111101 b
+b11110110 c
+0Y
+b1001 g
+0z
+1q
+1r
+1s
+1t
+0u
+1v
+1w
+0x
+1i
+1j
+1k
+1l
+1m
+1n
+0o
+1p
+10!
+0/!
+1.!
+1-!
+1,!
+1+!
+1*!
+1)!
+08!
+17!
+16!
+05!
+14!
+13!
+12!
+11!
+0=!
+1D!
+0G!
+0I!
+1E!
+0H!
+0:!
+0;!
+xK!
+xM!
+xN!
+xO!
+xJ!
+#200000

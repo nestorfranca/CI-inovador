@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+led = 1
+$finish called at time : 5125 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 29
+led = 1
+$finish called at time : 5125 ns : File "/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/vivado/NEANDER/NEANDER.srcs/sim_1/new/tb_top_level.sv" Line 29

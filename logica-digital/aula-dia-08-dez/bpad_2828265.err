@@ -1,0 +1,207 @@
+Operating system: Linux
+                  0.0.0 Linux 4.18.0-553.183.1.el8_10.x86_64 #1 SMP Tue Nov 3 13:12:21 UTC 2026 x86_64
+CPU: amd64
+     family 6 model 191 stepping 2
+     1 CPU
+
+GPU: UNKNOWN
+
+Crash reason:  DUMP_REQUESTED
+Crash address: 0x7fa261514406
+Process uptime: not available
+
+Thread 0 (crashed)
+ 0  libcbreakpad.so + 0x36406
+    rax = 0x0000000000000000   rdx = 0x0000000000000000
+    rcx = 0x00007fa261512cb2   rbx = 0x00007ffcc6905370
+    rsi = 0x0000000000000001   rdi = 0x00007ffcc6904cf8
+    rbp = 0x00007ffcc69052b0   rsp = 0x00007ffcc6904c60
+     r8 = 0x0000000000000000    r9 = 0x0000000000000000
+    r10 = 0x00007fa2614e9ff0   r11 = 0x00000000011bc244
+    r12 = 0x000000000493db60   r13 = 0x0000000003ca5de0
+    r14 = 0x00007ffcc69052f0   r15 = 0x00000000071c5910
+    rip = 0x00007fa261514406
+    Found by: given as instruction pointer in context
+ 1  libcbreakpad.so + 0x34672
+    rbp = 0x00007ffcc6905400   rsp = 0x00007ffcc69052c0
+    rip = 0x00007fa261512672
+    Found by: previous frame's frame pointer
+ 2  simvision.exe!svSigHandler + 0xcf
+    rbp = 0x00007ffcc6905430   rsp = 0x00007ffcc6905410
+    rip = 0x000000000059bbc0
+    Found by: previous frame's frame pointer
+ 3  libpthread-2.28.so + 0x12990
+    rbp = 0x0000000000000000   rsp = 0x00007ffcc6905440
+    rip = 0x00007fa2636e8990
+    Found by: call frame info
+ 4  simvision.exe!Stf_NotifierFire + 0x156
+    rsp = 0x00007ffcc69054f0   rip = 0x0000000000c3e867
+    Found by: stack scanning
+
+Loaded modules:
+0x00400000 - 0x013d4fff  simvision.exe  ???  (main)
+0x7fa25ff78000 - 0x7fa25fffafff  libpcre2-8.so.0.7.1  ???
+0x7fa2601fc000 - 0x7fa260222fff  libselinux.so.1  ???
+0x7fa260427000 - 0x7fa26042dfff  libuuid.so.1.3.0  ???
+0x7fa26062f000 - 0x7fa26067bfff  libblkid.so.1.1.0  ???
+0x7fa260882000 - 0x7fa2608d7fff  libmount.so.1.1.0  ???
+0x7fa260adc000 - 0x7fa260b7ffff  libnss_myhostname.so.2  ???
+0x7fa260d88000 - 0x7fa260d8cfff  libXfixes.so.3.1.0  ???
+0x7fa260f8e000 - 0x7fa260f97fff  libXrender.so.1.3.0  ???
+0x7fa261199000 - 0x7fa2611a2fff  libXcursor.so.1.0.2  ???
+0x7fa2614de000 - 0x7fa261531fff  libcbreakpad.so  ???  (WARNING: No symbols, libcbreakpad.so, B7E2589FA42BEAC90FB1C5EEB35368C40)
+0x7fa26154f000 - 0x7fa261562fff  libresolv-2.28.so  ???
+0x7fa261766000 - 0x7fa26176afff  libnss_dns-2.28.so  ???
+0x7fa26196d000 - 0x7fa261977fff  libnss_files-2.28.so  ???
+0x7fa26221c000 - 0x7fa26221efff  libXau.so.6.0.0  ???
+0x7fa262420000 - 0x7fa262447fff  libxcb.so.1.1.0  ???
+0x7fa262649000 - 0x7fa262659fff  libXext.so.6.4.0  ???
+0x7fa26285c000 - 0x7fa262998fff  libX11.so.6.3.0  ???
+0x7fa262ba0000 - 0x7fa262d6cfff  libc-2.28.so  ???
+0x7fa262f76000 - 0x7fa2630f6fff  libm-2.28.so  ???
+0x7fa2632f8000 - 0x7fa2632fafff  libdl-2.28.so  ???
+0x7fa2634fc000 - 0x7fa26367afff  libstdc++.so.6.0.28  ???
+0x7fa2636d6000 - 0x7fa2636f0fff  libpthread-2.28.so  ???  (WARNING: No symbols, libpthread-2.28.so, AB78BEC1D1308EE87D3284CA1165526D0)
+0x7fa2638f6000 - 0x7fa2638fcfff  librt-2.28.so  ???
+0x7fa263afe000 - 0x7fa263b2cfff  ld-2.28.so  ???
+0x7fa263c08000 - 0x7fa263c97fff  libxmjudy.so.1.0.3  ???
+0x7fa263ca6000 - 0x7fa263cb9fff  libgcc_s.so.1  ???
+0x7fa263cc4000 - 0x7fa263ce8fff  lib_cadencehelp.so.2.0.0  ???
+0x7fa263cf5000 - 0x7fa263d0dfff  libcdsCommon_sh.so  ???
+0x7fa263d1b000 - 0x7fa263d2afff  waves.dsn  ???
+0x7ffcc69e8000 - 0x7ffcc69e9fff  linux-gate.so  ???
+
+******BACKTRACE*****
+use_backtrace() (libcbreakpad.so) [0x7fa2615121a3]
+cbpad_generate_dump_on_demand (libcbreakpad.so) [0x7fa261512630]
+svSigHandler (simvision.exe) [0x59bbc0]
+<unknown> (libpthread.so.0) [0x7fa2636e8990]
+Stf_NotifierFire (simvision.exe) [0xc3e867]
+Stf_NotifierFire (simvision.exe) [0xc3ebb0]
+Itcl_EvalMemberCode (simvision.exe) [0x1029829]
+Itcl_ExecMethod (simvision.exe) [0x102a16a]
+Itcl_EvalArgs (simvision.exe) [0x102f7fa]
+Itcl_HandleInstance (simvision.exe) [0x102a9a8]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+Tcl_EvalObjEx (simvision.exe) [0xf23486]
+Tcl_PopCallFrame (simvision.exe) [0xf66cbe]
+Tcl_NamespaceObjCmd (simvision.exe) [0xf68abe]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+Tcl_EvalEx (simvision.exe) [0xf22d08]
+Tcl_InitStubs (simvision.exe) [0xf7716d]
+TclServiceIdle (simvision.exe) [0xf77917]
+Tcl_DoOneEvent (simvision.exe) [0xf6997c]
+Tk_SpinboxObjCmd (simvision.exe) [0xfbaf81]
+TclServiceIdle (simvision.exe) [0xf77917]
+Tcl_DoOneEvent (simvision.exe) [0xf6997c]
+Tk_UpdateObjCmd (simvision.exe) [0xf9f2eb]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+Tcl_EvalObjEx (simvision.exe) [0xf23486]
+Itcl_EvalMemberCode (simvision.exe) [0x10297c7]
+Itcl_ExecMethod (simvision.exe) [0x102a16a]
+Itcl_EvalArgs (simvision.exe) [0x102f7fa]
+Itcl_BiChainCmd (simvision.exe) [0x103029f]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+Tcl_EvalObjEx (simvision.exe) [0xf23486]
+Itcl_EvalMemberCode (simvision.exe) [0x10297c7]
+Itcl_ExecMethod (simvision.exe) [0x102a16a]
+Itcl_EvalArgs (simvision.exe) [0x102f7fa]
+Itcl_HandleInstance (simvision.exe) [0x102a9a8]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+Tcl_EvalObjEx (simvision.exe) [0xf23486]
+Itcl_EvalMemberCode (simvision.exe) [0x10297c7]
+Itcl_ExecMethod (simvision.exe) [0x102a16a]
+Itcl_EvalArgs (simvision.exe) [0x102f7fa]
+Itcl_HandleInstance (simvision.exe) [0x102a9a8]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+Tcl_EvalEx (simvision.exe) [0xf22d08]
+Tcl_EvalObjEx (simvision.exe) [0xf23432]
+Tcl_EvalObjCmd (simvision.exe) [0xf27379]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+Tcl_EvalObjv (simvision.exe) [0xf22781]
+Tcl_EvalObjEx (simvision.exe) [0xf23579]
+Tcl_UplevelObjCmd (simvision.exe) [0xf71e10]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclEvalObjvInternal (simvision.exe) [0xf21678]
+Tcl_EvalEx (simvision.exe) [0xf22d08]
+Tcl_EvalObjEx (simvision.exe) [0xf23432]
+Tcl_EvalObjCmd (simvision.exe) [0xf27379]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+Tcl_EvalObjEx (simvision.exe) [0xf23486]
+Itcl_EvalMemberCode (simvision.exe) [0x10297c7]
+Itcl_ExecProc (simvision.exe) [0x102a291]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+Tcl_EvalObjv (simvision.exe) [0xf22781]
+Tcl_EvalObjEx (simvision.exe) [0xf23579]
+Tcl_UplevelObjCmd (simvision.exe) [0xf71e10]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclEvalObjvInternal (simvision.exe) [0xf21678]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+Tcl_EvalObjEx (simvision.exe) [0xf23486]
+Tcl_SwitchObjCmd (simvision.exe) [0xf31acd]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+Tcl_EvalObjv (simvision.exe) [0xf22781]
+Tcl_EvalObjEx (simvision.exe) [0xf23579]
+Tcl_UplevelObjCmd (simvision.exe) [0xf71e10]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclEvalObjvInternal (simvision.exe) [0xf21678]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+Tcl_EvalObjv (simvision.exe) [0xf22781]
+Tcl_EvalObjEx (simvision.exe) [0xf23579]
+Tcl_UplevelObjCmd (simvision.exe) [0xf71e10]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclExprFloatError (simvision.exe) [0xf488df]
+TclCompEvalObj (simvision.exe) [0xf4c6b0]
+TclObjInterpProc (simvision.exe) [0xf722c9]
+TclEvalObjvInternal (simvision.exe) [0xf214f6]
+TclEvalObjvInternal (simvision.exe) [0xf21678]
+Tcl_EvalEx (simvision.exe) [0xf22d08]
+Tcl_Eval (simvision.exe) [0xf23376]
+Tcl_AppInit (simvision.exe) [0x59cb53]
+Pro_WrapTkMain (simvision.exe) [0x5a604f]
+main (simvision.exe) [0x59988c]
+<unknown> (libc.so.6) [0x7fa262bc35c5]
+_start (simvision.exe) [0x58e826]
+******BACKTRACE END*****

@@ -1,0 +1,185 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 16, 2026 at 14:06:59 -03
+xrun
+	-64bit
+	-sv
+	../tb/counter_tb.sv
+	../outputs/outputs_Nov16-14-01-52/counter_netlist.v
+	../library/gscl45nm.v
+file: ../tb/counter_tb.sv
+	module worklib.counter_tb:sv
+		errors: 0, warnings: 0
+file: ../outputs/outputs_Nov16-14-01-52/counter_netlist.v
+	module worklib.counter:v
+		errors: 0, warnings: 0
+file: ../library/gscl45nm.v
+	module worklib.AND2X1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUF1:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUF2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUF3:v
+		errors: 0, warnings: 0
+	module worklib.DFFNEGX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFPOSX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSR:v
+		errors: 0, warnings: 0
+	module worklib.FAX1:v
+		errors: 0, warnings: 0
+	module worklib.HAX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX2:v
+		errors: 0, warnings: 0
+	module worklib.INVX4:v
+		errors: 0, warnings: 0
+	module worklib.INVX8:v
+		errors: 0, warnings: 0
+	module worklib.LATCH:v
+		errors: 0, warnings: 0
+	module worklib.MUX2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1:v
+		errors: 0, warnings: 0
+	primitive worklib.udp_dff:v
+		errors: 0, warnings: 0
+	primitive worklib.udp_tlat:v
+		errors: 0, warnings: 0
+	primitive worklib.udp_rslat:v
+		errors: 0, warnings: 0
+	primitive worklib.udp_mux2:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		counter_tb
+		AND2X2
+		AOI22X1
+		BUFX4
+		CLKBUF1
+		CLKBUF2
+		CLKBUF3
+		DFFNEGX1
+		DFFPOSX1
+		FAX1
+		INVX2
+		INVX4
+		INVX8
+		LATCH
+		NAND2X1
+		OAI22X1
+		OR2X2
+		TBUFX1
+		TBUFX2
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.LATCH:v <0x2edb1e46>
+			streams:   0, words:     0
+		worklib.DFFPOSX1:v <0x6c312f1e>
+			streams:   0, words:     0
+		worklib.DFFNEGX1:v <0x5f5021db>
+			streams:   0, words:     0
+		worklib.DFFSR:v <0x458f1eea>
+			streams:   0, words:     0
+		worklib.counter:v <0x14451ef5>
+			streams:   0, words:     0
+		worklib.counter_tb:sv <0x2fbe0e9f>
+			streams:   7, words:  6926
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:               136      34
+		UDPs:                   36       4
+		Primitives:            306       6
+		Timing outputs:        117      10
+		Registers:              23      11
+		Scalar wires:          158       -
+		Expanded wires:         16       1
+		Always blocks:           1       1
+		Initial blocks:          2       2
+		Pseudo assignments:      3       -
+		Timing checks:         241      67
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.counter_tb:sv
+Loading snapshot worklib.counter_tb:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+==== Teste do Counter ====
+time | rst | m | count
+0 | 1 | 1 | x
+2000 | 0 | 1 | x
+2000 | 0 | 1 | 0
+32000 | 1 | 1 | 0
+35000 | 1 | 1 | 1
+45000 | 1 | 1 | 0
+45000 | 1 | 1 | 2
+55000 | 1 | 1 | 3
+65000 | 1 | 1 | 0
+65000 | 1 | 1 | 4
+75000 | 1 | 1 | 5
+85000 | 1 | 1 | 4
+85000 | 1 | 1 | 6
+95000 | 1 | 1 | 7
+105000 | 1 | 1 | 0
+105000 | 1 | 1 | 8
+115000 | 1 | 1 | 9
+125000 | 1 | 1 | 8
+125000 | 1 | 1 | 10
+132000 | 1 | 0 | 10
+135000 | 1 | 0 | 8
+135000 | 1 | 0 | 9
+145000 | 1 | 0 | 8
+155000 | 1 | 0 | 0
+155000 | 1 | 0 | 7
+165000 | 1 | 0 | 6
+175000 | 1 | 0 | 4
+175000 | 1 | 0 | 5
+185000 | 1 | 0 | 4
+195000 | 1 | 0 | 0
+195000 | 1 | 0 | 3
+205000 | 1 | 0 | 2
+215000 | 1 | 0 | 0
+215000 | 1 | 0 | 1
+225000 | 1 | 0 | 0
+==== Fim da simulacao ====
+Simulation complete via $finish(1) at time 232 NS + 0
+../tb/counter_tb.sv:48         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 16, 2026 at 14:07:04 -03  (total: 00:00:05)

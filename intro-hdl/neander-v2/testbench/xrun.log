@@ -1,0 +1,61 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 13, 2026 at 15:38:44 -03
+xrun
+	-64bit
+	-sv
+	-access +r
+	-timescale 1ns/1ps
+	-top tb
+	-l xrun.log
+	+HEX=/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/bit_test/program.hex
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/AC.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/controler.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/memory.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/pc.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/RDM.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/REM.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/time_reg.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/top_level.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/src/ula.sv
+	/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/testbench/tb.sv
+
+   User defined plus("+") options:
+	+HEX=/home/aluno/njr/CI-inovador/intro-hdl/neander-v2/bit_test/program.hex
+
+Recompiling... reason: file './tb.sv' is newer than expected.
+	expected: Fri Nov 13 15:38:24 2026
+	actual:   Fri Nov 13 15:38:41 2026
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                10      10
+		Registers:              78      78
+		Scalar wires:           71       -
+		Vectored wires:         40       -
+		Always blocks:          12      12
+		Initial blocks:          4       4
+		Cont. assignments:      30      44
+		Pseudo assignments:     40       -
+		Process Clocks:          8       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb:sv
+Loading snapshot worklib.tb:sv .................... Done
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+   t    | início da instrução (estado antes de executar)
+--------+-------------------------------------------------------
+   20 ns | PC=00 AC=00 N=0 Z=0 | PASSOU
+  100 ns | PC=02 AC=05 N=0 Z=0 | PASSOU
+  180 ns | PC=04 AC=02 N=0 Z=0 | esp: PC=04 AC=08 | FALHOU
+  260 ns | PC=06 AC=02 N=0 Z=0 | esp: PC=06 AC=08 | FALHOU
+TIMEOUT: o programa nunca chegou ao fim (PC=07, T=00001000, RI=x)
+Simulation complete via $finish(1) at time 50 US + 0
+./tb.sv:124     $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 13, 2026 at 15:38:59 -03  (total: 00:00:15)

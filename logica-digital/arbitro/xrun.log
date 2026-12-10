@@ -1,0 +1,44 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Nov 11, 2026 at 14:27:24 -03
+xrun
+	-64bit
+	tb.sv
+	arbitro_sintetizado.v
+	fast_vdd1v0_basicCells_hvt.v
+	-gui
+	-access rw
+	-top tb
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb.arb_dut.available tb.arb_dut.grant tb.arb_dut.grant_num tb.arb_dut.req
+Created probe 1
+xcelium> run
+   0 ns | req = 0001 | grant = 0001 | grant_num = 0 | available = 0
+10000 ns | req = 0010 | grant = 0010 | grant_num = 1 | available = 0
+20000 ns | req = 0011 | grant = 0010 | grant_num = 1 | available = 0
+30000 ns | req = 0100 | grant = 0100 | grant_num = 2 | available = 0
+40000 ns | req = 0101 | grant = 0100 | grant_num = 2 | available = 0
+50000 ns | req = 0110 | grant = 0100 | grant_num = 2 | available = 0
+60000 ns | req = 0111 | grant = 0100 | grant_num = 2 | available = 0
+70000 ns | req = 1000 | grant = 1000 | grant_num = 3 | available = 0
+80000 ns | req = 1001 | grant = 1000 | grant_num = 3 | available = 0
+90000 ns | req = 1010 | grant = 1000 | grant_num = 3 | available = 0
+100000 ns | req = 1011 | grant = 1000 | grant_num = 3 | available = 0
+110000 ns | req = 1100 | grant = 1000 | grant_num = 3 | available = 0
+120000 ns | req = 1101 | grant = 1000 | grant_num = 3 | available = 0
+130000 ns | req = 1110 | grant = 1000 | grant_num = 3 | available = 0
+140000 ns | req = 1111 | grant = 1000 | grant_num = 3 | available = 0
+150000 ns | req = 0000 | grant = 0000 | grant_num = x | available = 1
+Simulation complete via $finish(1) at time 160 NS + 0
+./tb.sv:17         $finish();
+xcelium> run
+xmsim: *E,RNFNSH: Cannot continue simulation due to a previous $finish.
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Nov 11, 2026 at 14:28:37 -03  (total: 00:01:13)
