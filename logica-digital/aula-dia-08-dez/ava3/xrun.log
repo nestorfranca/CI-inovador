@@ -1,5 +1,5 @@
 xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	24.09-s001: Started on Dec 10, 2026 at 10:01:27 -03
+TOOL:	xrun(64)	24.09-s001: Started on Dec 11, 2026 at 16:22:06 -03
 xrun
 	-64bit
 	-sv
@@ -9,9 +9,11 @@ xrun
 	SPRAM256X8.v
 	tb.sv
 	sram_ava3.sv
+	-gui
+	-s
 Recompiling... reason: file './sram_ava3.sv' is newer than expected.
-	expected: Thu Dec 10 10:01:09 2026
-	actual:   Thu Dec 10 10:01:26 2026
+	expected: Fri Dec 11 16:05:02 2026
+	actual:   Fri Dec 11 16:21:58 2026
 file: sram_ava3.sv
 	module worklib.sram_ava3:sv
 		errors: 0, warnings: 0
@@ -45,9 +47,21 @@ file: sram_ava3.sv
 		Process Clocks:           4       3
 		Simulation timescale:  10ps
 	Writing initial simulation snapshot: worklib.tb:sv
-Loading snapshot worklib.tb:sv .................... Done
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xcelium> 
 xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> 
+-------------------------------------
+Relinquished control to SimVision...
+# Restoring simulation environment...
+xcelium> input -quiet .reinvoke.sim
+xcelium> file delete .reinvoke.sim
 xcelium> run
+xmsim: *W,DFUSE: $dumpfile waves.vcd is already in use (VCD file).
+            File: ./tb.sv, line = 24, pos = 16
+           Scope: tb
+            Time: 0 FS + 0
+
 =================Inicio da simulação=================
 1115.00 ns escrita adr=00 dado=e0
 1125.00 ns escrita adr=01 dado=e1
@@ -77,5 +91,6 @@ Quantidade de escritas na memória = 20
 =====================================================
 Simulation complete via $finish(1) at time 1330 NS + 0
 ./tb.sv:42         $finish;
+xcelium> ^C
 xcelium> exit
-TOOL:	xrun(64)	24.09-s001: Exiting on Dec 10, 2026 at 10:01:28 -03  (total: 00:00:01)
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 11, 2026 at 16:22:51 -03  (total: 00:00:45)
