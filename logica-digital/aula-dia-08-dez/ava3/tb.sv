@@ -15,7 +15,7 @@ module tb;
     always @(posedge clk)
         if (!reset && (dut.estado_atual == 3'd1)) begin
             $display("%t escrita adr=%h dado=%h", $time, dut.address_memory, dut.data_memory);
-            if (dut.address_memory != escritas || dut.data_memory != 8'hE0 + escritas)
+            if (dut.address_memory != 8'hE0 + escritas || dut.data_memory != 8'hE0 + escritas)
                 $error("escrita incorreta");
             escritas <= escritas + 1;
         end

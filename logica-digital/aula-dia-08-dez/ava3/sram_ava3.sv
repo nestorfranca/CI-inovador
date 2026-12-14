@@ -2,7 +2,7 @@
  
 module sram_ava3
 #(
-    parameter logic [7:0] LEITURA = 8'h0A
+    parameter logic [7:0] LEITURA = 8'hEA
 )(
     //Entradas
 	input logic clk,
@@ -53,7 +53,7 @@ always_comb begin
 
         ESCREVE: begin
             web = 0; // habilita escrever na memoria
-            address_memory = {3'b000, count};
+            address_memory = 8'hE0 + {3'b000, count};
             data_memory = 8'hE0 + {3'd0, count};
             if (count == 5'd19) begin
                 prox_estado = LE;
