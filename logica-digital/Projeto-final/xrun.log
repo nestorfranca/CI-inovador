@@ -1,12 +1,12 @@
 xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	24.09-s001: Started on Dec 14, 2026 at 08:38:36 -03
+TOOL:	xrun(64)	24.09-s001: Started on Dec 15, 2026 at 13:53:16 -03
 xrun
 	-64bit
 	-sv
 	-timescale 1ns/1ps
 	-access +rwc
-	./src/codificador_manchester.sv
-	./tb/tb_codificador.sv
+	./src/decodificador_manchester.sv
+	./tb/tb_decoder.sv
 	-top tb
 	-l xrun.log
 	-gui
@@ -15,16 +15,18 @@ xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mod
 -------------------------------------
 Relinquished control to SimVision...
 xcelium> 
-xcelium> source /usr/local/cds/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> source /Tools/cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
 xcelium> database -open waves -into waves.shm -default
 Created default SHM database waves
-xcelium> probe -create -shm tb.clk tb.reset tb.clk_1M tb.bits tb.gatilho tb.sync tb.sync_t tb.TX tb.TX_n
+xcelium> probe -create -shm tb.clk tb.reset tb.clk_1M tb.TX tb.TX_n tb.dec.RX tb.dec.RX_n tb.gatilho tb.bits tb.dado tb.dado_valido tb.paridade_ok tb.sync_cod tb.sync_dec tb.sync_t
 Created probe 1
 xcelium> run
-Simulation complete via $finish(1) at time 41812500 PS + 0
-./tb/tb_codificador.sv:43         $finish;
-xcelium> ^C
-xcelium> exit
-...Regained control from SimVision
--------------------------------------
-TOOL:	xrun(64)	24.09-s001: Exiting on Dec 14, 2026 at 08:43:57 -03  (total: 00:05:21)
+            20688000 palavra=a5c3 tipo=1 -> dado=a5c3 sync=1 paridade_ok=1 (323 ciclos)
+            41625000 palavra=a5c3 tipo=0 -> dado=a5c3 sync=0 paridade_ok=1 (323 ciclos)
+            62563000 palavra=0000 tipo=1 -> dado=0000 sync=1 paridade_ok=1 (323 ciclos)
+            83500000 palavra=ffff tipo=0 -> dado=ffff sync=0 paridade_ok=1 (323 ciclos)
+           104438000 palavra=1234 tipo=1 -> dado=1234 sync=1 paridade_ok=1 (323 ciclos)
+PASSOU: nenhum erro
+Simulation complete via $finish(1) at time 105062500 PS + 0
+./tb/tb_decoder.sv:103         $finish;
+xcelium> 
