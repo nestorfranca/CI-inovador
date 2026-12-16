@@ -24,6 +24,105 @@ module milstd_1553_topo (
     output tx_pronto // sinaliza que terminou a transmissão de todas as palavras, ativo por 1 ciclo de clk_d
     );
 
+    localparam DATA_WIDTH = 20;
+    localparam DEPTH = 16;
+    localparam ADDR_WIDTH = 4;
+
+
+    // Inuput COD
+    logic [DATA_WIDTH-1:0] palavra;
+
+    // Permite escrita e leitura na fifo
+    logic wr_en = tx_dv;
+    logic rd_en;
+    
+    // Entrada e Saída da FIFO
+    logic [DATA_WIDTH-1:0] fifo_in, fifo_out;
+
+    // Informa se a FIFO está cheia ou vazia 
+    logic full, empty;
+
+    // Ponteiros de escrita e leitura da FIFO
+    logic [ADDR_WIDTH-1:0] wr_ptr, rd_ptr;
+
+    // FIFO de 16 palavras de 20 bits
+    logic [DATA_WIDTH-1:0] FIFO [0:DEPTH-1];
+
+    // Contador de elementos na FIFO
+    logic [ADDR_WIDTH:0] count;
+
+    // Flags
+    assign empty = (count == 0);
+    assign full  = (count == DEPTH);
+
+
+    // Escrita na FIFO
+    always_ff @( posedge clk_d ) begin : block_write_FIFO
+        if (reset_d) begin
+            wr_ptr <= '0;
+        end else begin
+            if(wr_en && !full) begin
+                FIFO[wr_ptr] <= dados_tx;
+
+                // atualização do ponteiro de escrita
+                if (wr_ptr == DEPTH) begin
+                    wr_ptr <= '0;
+                end else begin
+                    wr_ptr <= wr_ptr + 1;
+                end
+            end
+        end
+    end
+
+    assign tx_pronto = empty;
+
+    // Leitura na FIFO
+    always_ff @( posedge clk_d ) begin : block_read_FIFO
+        if (reset_d) begin
+            rd_ptr <= '0;
+            palavra <= 20'd0;
+        end else begin
+            if (!tx_dv && tx_inicia) begin
+                rd_en <= '1;
+            end else if (tx_pronto) begin
+                rd_en <= '0;
+            end
+
+            if(rd_en && !empty) begin
+                palavra <= FIFO[rd_ptr];
+
+                // atualização do ponteiro de leitura
+                if(rd_ptr == DEPTH) begin
+                    rd_ptr <= '0;
+                end else begin
+                    rd_ptr <= rd_ptr + 1;
+                end
+            end
+        end
+    end
+
+    // Contagem de elementos
+    always_ff @( posedge clk_d ) begin : block_counter
+        if (reset_d) begin
+            count <= '0;
+        end else begin
+            if(wr_ptr && !full)begin
+                count <= count + 1;
+            end else if (rd_ptr && !empty) begin
+                count <= count - 1;
+            end else begin
+                count <= count;
+            end
+        end
+    end
+
+
+    // Codificador
+    codificador_manchester dut_cod (
+        .clk(clk_m),
+        .reset(reset_m),
+        .bits(palavra[])
+    );
 
 
 endmodule

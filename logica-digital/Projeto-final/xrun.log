@@ -29,4 +29,4 @@ xcelium> run
 PASSOU: nenhum erro
 Simulation complete via $finish(1) at time 105062500 PS + 0
 ./tb/tb_decoder.sv:103         $finish;
-xcelium> 
+xcelium> TOOL:	xrun(64)	24.09-s001: Exiting on Dec 15, 2026 at 17:23:38 -03  (total: 03:30:22)
