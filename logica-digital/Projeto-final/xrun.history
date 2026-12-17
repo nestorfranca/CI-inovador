@@ -42,3 +42,7 @@ s20(15Dec2026:09:05:44):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/
 s21(15Dec2026:09:06:19):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/decodificador_manchester.sv ./tb/tb_decoder.sv -top tb -l xrun.log -gui 
 #e22(15Dec2026:13:53:16): source ./xcelium.d/env.d/env.history.15Dec2026_13_53_16
 s22(15Dec2026:13:53:16):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/decodificador_manchester.sv ./tb/tb_decoder.sv -top tb -l xrun.log -gui 
+#e23(17Dec2026:10:29:55): source ./xcelium.d/env.d/env.history.17Dec2026_10_29_55
+s23(17Dec2026:10:29:55):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui 
+#e24(17Dec2026:11:30:54): source ./xcelium.d/env.d/env.history.17Dec2026_11_30_54
+s24(17Dec2026:11:30:54):  xrun -64bit -sv -timescale 1ns/1ps -access +rwc ./src/codificador_manchester.sv ./tb/tb_codificador.sv -top tb -l xrun.log -gui "-s " 

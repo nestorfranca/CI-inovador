@@ -1,0 +1,12 @@
+#e1(17Dec2026:15:48:13): source ./xcelium.d/env.d/env.history.17Dec2026_15_48_13
+s1(17Dec2026:15:48:13):  xrun -64bit -sv design.sv testbench.sv -coverage all -covtest exp1 
+#e2(17Dec2026:15:49:14): source ./xcelium.d/env.d/env.history.17Dec2026_15_49_14
+s2(17Dec2026:15:49:14):  xrun -64bit -sv design.sv testbench.sv -coverage all -covtest exp1 
+#e3(17Dec2026:15:49:38): source ./xcelium.d/env.d/env.history.17Dec2026_15_49_38
+s3(17Dec2026:15:49:38):  xrun -64bit -sv design.sv testbench.sv -coverage all -covtest exp1 
+#e4(17Dec2026:15:50:29): source ./xcelium.d/env.d/env.history.17Dec2026_15_50_29
+s4(17Dec2026:15:50:29):  xrun -64bit -sv design.sv testbench.sv -coverage all -covtest exp1 
+#e5(17Dec2026:15:50:59): source ./xcelium.d/env.d/env.history.17Dec2026_15_50_59
+s5(17Dec2026:15:50:59):  xrun -64bit -sv design.sv testbench.sv -coverage all -covtest exp1 
+#e6(17Dec2026:15:51:43): source ./xcelium.d/env.d/env.history.17Dec2026_15_51_43
+s6(17Dec2026:15:51:43):  xrun -64bit -sv design.sv testbench.sv -coverage all -covtest exp2 

@@ -23,11 +23,11 @@ module tb;
 
     // envia uma palavra: entradas mudam no negedge
     task automatic envia(input [15:0] dado, input tipo);
-        @(negedge clk);
+        @(posedge clk);
         bits = dado; sync_t = tipo; gatilho = 1;
-        @(negedge clk);
+        @(posedge clk);
         gatilho = 0;
-        repeat (330) @(negedge clk);   // 320 ciclos da palavra + folga
+        repeat (330) @(posedge clk);   // 320 ciclos da palavra + folga
     endtask
 
     initial begin

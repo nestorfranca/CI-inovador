@@ -1,32 +1,63 @@
 xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	24.09-s001: Started on Dec 15, 2026 at 13:53:16 -03
+TOOL:	xrun(64)	24.09-s001: Started on Dec 17, 2026 at 11:30:54 -03
 xrun
 	-64bit
 	-sv
 	-timescale 1ns/1ps
 	-access +rwc
-	./src/decodificador_manchester.sv
-	./tb/tb_decoder.sv
+	./src/codificador_manchester.sv
+	./tb/tb_codificador.sv
 	-top tb
 	-l xrun.log
 	-gui
+	-s
+Recompiling... reason: file './tb/tb_codificador.sv' is newer than expected.
+	expected: Wed Dec  9 20:02:27 2026
+	actual:   Thu Dec 17 11:30:48 2026
+file: ./tb/tb_codificador.sv
+	module worklib.tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb:sv <0x34fe497a>
+			streams:  19, words:  9674
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              22      22
+		Scalar wires:           10       -
+		Vectored wires:          1       -
+		Always blocks:           8       8
+		Initial blocks:          6       6
+		Pseudo assignments:      8       -
+		Process Clocks:          3       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb:sv
 xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
-
--------------------------------------
-Relinquished control to SimVision...
 xcelium> 
 xcelium> source /Tools/cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
-xcelium> database -open waves -into waves.shm -default
-Created default SHM database waves
-xcelium> probe -create -shm tb.clk tb.reset tb.clk_1M tb.TX tb.TX_n tb.dec.RX tb.dec.RX_n tb.gatilho tb.bits tb.dado tb.dado_valido tb.paridade_ok tb.sync_cod tb.sync_dec tb.sync_t
-Created probe 1
+xcelium> 
+-------------------------------------
+Relinquished control to SimVision...
+# Restoring simulation environment...
+xcelium> input -quiet .reinvoke.sim
+xcelium> file delete .reinvoke.sim
 xcelium> run
-            20688000 palavra=a5c3 tipo=1 -> dado=a5c3 sync=1 paridade_ok=1 (323 ciclos)
-            41625000 palavra=a5c3 tipo=0 -> dado=a5c3 sync=0 paridade_ok=1 (323 ciclos)
-            62563000 palavra=0000 tipo=1 -> dado=0000 sync=1 paridade_ok=1 (323 ciclos)
-            83500000 palavra=ffff tipo=0 -> dado=ffff sync=0 paridade_ok=1 (323 ciclos)
-           104438000 palavra=1234 tipo=1 -> dado=1234 sync=1 paridade_ok=1 (323 ciclos)
-PASSOU: nenhum erro
-Simulation complete via $finish(1) at time 105062500 PS + 0
-./tb/tb_decoder.sv:103         $finish;
-xcelium> TOOL:	xrun(64)	24.09-s001: Exiting on Dec 15, 2026 at 17:23:38 -03  (total: 03:30:22)
+xmsim: *W,DFUSE: $dumpfile waves.vcd is already in use (VCD file).
+            File: ./tb/tb_codificador.sv, line = 34, pos = 16
+           Scope: tb
+            Time: 0 FS + 0
+
+Simulation complete via $finish(1) at time 41781250 PS + 0
+./tb/tb_codificador.sv:43         $finish;
+xcelium> ^C
+xcelium> exit
+...Regained control from SimVision
+-------------------------------------
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 17, 2026 at 15:45:38 -03  (total: 04:14:44)
